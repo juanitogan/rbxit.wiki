@@ -1,0 +1,37 @@
+### [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
+
+#### Game Install
+
+- [ ] Copy the `CSTORM` folder from the CD to your hard drive.
+- [ ] _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).
+- [ ] Set the compatibility mode for `CSTORM.EXE` to:
+  - [x] Reduced color mode `8-bit (256) color`
+- [ ] _Optional._  Set the compatibility mode for `CSTORM.EXE` to:
+  - [x] Run in 640 x 480 screen resolution
+- [ ] _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
+  - [x] Run this program in compatibility mode for `Windows 95` (more or less)
+    - If you are getting a disk space message from the game on startup, then setting this will get rid of that message.  What this will also do, however, is cause Windows to always ask you if you want to allow the game to modify Windows (unless you know how to get around this).  So, basically, you exchange one message (that doesn't always appear, depending on the modulo math of your disk space) for another.
+- [ ] Download (linked below) and run the RBXIT Win7 Patch from your `CSTORM` folder.
+
+#### Sierra Updates
+
+v1.0 to v1.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html)
+
+#### RBXIT Win7 Patches
+
+:red_circle: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.0/CyberStorm-10-11-Win7fix.exe)
+
+#### Outstanding Issues
+
+- The videos on the help menu don't play from the menu.  You can find the AVI files in the DATA folder.
+- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660639) and [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335).
+
+----
+
+### [CyberStorm 2: Corporate Wars](https://en.wikipedia.org/wiki/CyberStorm_2:_Corporate_Wars)
+
+_on the way_
+
+#### Sierra Updates
+
+v2.0 to v2.1.0.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html)
