@@ -1,0 +1,55 @@
+### [3·D Ultra MiniGolf](http://sierrachest.com/index.php?a=g&id=108&fld=s)
+
+#### Game Install
+
+ _on the way_
+
+#### Sierra Updates
+
+v1.0 to v1.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
+
+#### RBXIT Win7 Patches
+
+v1.0: _on the way_
+
+v1.1: _on the way_
+
+#### Outstanding Issues
+
+- Very few GFX on the Preferences screen work.  Same on various other UI screens.  More of a Sierra issue than a Windows issue, I believe.
+- Mouse clicks can carry past one screen and into the next, probably due to fast processors these days and poor event handling.  Thus, the intro screens to the holes are often not seen and the voice overs for them get piled up on the putter announcement voice overs.  More of a Sierra issue than a Windows issue, I believe.
+- Other issues same as listed for MiniGolf Deluxe below.  Get a copy of Deluxe if you can.  It cleans up the above issues.
+
+----
+
+### [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
+
+#### Game Install
+
+- [ ] Copy the `MiniGolf` folder from the CD to your hard drive.
+- [ ] _Optional._  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
+- [ ] _Optional._  Set the compatibility mode for `minigolf.exe` to:
+  - [x] Run in 640 x 480 screen resolution
+- [ ] Download (linked below) and run the RBXIT Win7 Patch from your `MiniGolf` folder.
+
+#### RBXIT Win7 Patches
+
+:red_circle: v2.0: [3DUltraMiniGolfDeluxe-20-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-20.0/3DUltraMiniGolfDeluxe-20-Win7fix.exe)
+
+#### Outstanding Issues
+
+- The videos on the help menu don't play from the menu.  You can find the AVI files in the DATA folder.
+- The help program may not load.  See info on Windows Help below.
+- MIDI music does not respond to the music volume settings.  If your audio driver has a volume slider for FM Synth then you can control MIDI volume that way (this is becoming less common).  For other options see info on MIDIVOL below.
+- MP3 music is loud and does not quiet much with the volume settings.  Volume for an MP3 file can be changed without rewriting the audio data.  See info on MP3Gain below.  (I dropped my MiniGolf MP3 files by 6dB across the set.  These files are unusually loud for today's codecs.)
+
+----
+
+### 3·D Ultra MiniGolf Deluxe Demo
+
+#### Install Game
+
+- [ ] We have the whole thing here already unpacked and patched: :large_blue_circle: [3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip)
+- [ ] Unzip it on your hard drive and play.
+
+We have the original installer here if you want it: [3DUltraMiniGolfDeluxeDemo-original-installer.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-original-installer.zip)
