@@ -49,7 +49,8 @@ v1.1: _on the way_
 
 #### Install Game
 
-- [ ] We have the whole thing here already unpacked and patched: :large_blue_circle: [3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip)
+- [ ] We have the whole thing here already unpacked and patched:
+    - :large_blue_circle: [3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip)
 - [ ] Unzip it on your hard drive and play.
 
-We have the original installer here if you want it: [3DUltraMiniGolfDeluxeDemo-original-installer.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-original-installer.zip)
+We have the original installer here if you really really want it: [3DUltraMiniGolfDeluxeDemo-original-installer.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-original-installer.zip)
