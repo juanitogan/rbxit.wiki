@@ -1,5 +1,7 @@
 ### :warning: [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
 
+> #### PLEASE READ: This patch fixes the in-game issues only. It does not fix the load and save problem. It was released anyway in hopes to help things along.
+
 #### Game Install
 
 - [ ] Copy the `CSTORM` folder from the CD to your hard drive.
