@@ -19,7 +19,7 @@ v1.0 to v1.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrah
 
 #### RBXIT Win7 Patches
 
-:red_circle: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.0/CyberStorm-10-11-Win7fix.exe)
+:warning: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.0/CyberStorm-10-11-Win7fix.exe)
 
 #### Outstanding Issues
 
