@@ -23,7 +23,7 @@ v1.0 to v1.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrah
 
 #### Outstanding Issues
 
-- :x: The load and save functions crash the game immediately!  Argh!  I suppose I should release this anyway in case this patch helps things along for figuring that next step out.
+- :x: **The load and save functions crash the game immediately!  Argh!**  I suppose I should release this anyway in case this patch helps things along for figuring that next step out.
 - The videos on the help menu don't play from the menu.  You can find the AVI files in the DATA folder.
 - The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660639) and [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335).
 
