@@ -1,6 +1,6 @@
 ### :warning: [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
 
-> #### PLEASE READ: This patch fixes the in-game issues only. It does not fix the load and save problem. It was released anyway in hopes to help things along.
+> #### PLEASE READ: This patch fixes the in-game issues only. It does not fix the load and save problem. It was released anyway in hopes to help things along.  _Also, it does work for single- and multi-player games done in a day._  So there is that.
 
 #### Game Install
 
@@ -8,6 +8,7 @@
 - [ ] _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).
 - [ ] Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Reduced color mode `8-bit (256) color`
+    - If you forget to do this on XP, you might have to reboot to get it to work.
 - [ ] _Optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
 - [ ] _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
@@ -25,9 +26,36 @@ v1.0 to v1.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrah
 
 #### Outstanding Issues
 
-- :x: **The load and save functions crash the game immediately!  Argh!**  I suppose I should release this anyway in case this patch helps things along for figuring that next step out.  I suspect something in `CWARSDLL.DLL`.
-- The videos on the help menu don't play from the menu.  You can find the AVI files in the DATA folder.
-- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608) and [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335).
+- :x: **The load and save functions crash the game immediately!  Argh!**  I am releasing this anyway in case this patch helps things along for figuring that next step out.
+  - Part of the problem is that the game quits without logging an error with Windows.  This makes it harder to track down.  By hacking up `CWARSDLL.DLL` I have been able to see that `CSTORM.EXE` calls `CWARSDLL.DLL` calls `comdlg32.dll`.  I do this by forcing CWARSDLL to call a local copy of comdlg32, which may then error or simply die, depending on the version.  The ones that error show comdlg32 to have the fault.  But I don't really know if the fault is in comdlg32 or one of its dependencies (being:
+`ole32.dll
+VERSION.dll
+IMM32.dll
+MPR.dll
+WINSPOOL.DRV
+UxTheme.dll
+msvcrt.dll
+ntdll.dll
+SHLWAPI.dll
+KERNEL32.dll
+USER32.dll
+GDI32.dll
+ADVAPI32.dll
+COMCTL32.dll
+SHELL32.dll`).
+  - I have noticed that `comctl32.dll` is suspiciously missing from the loaded DLLs when testing the above hack (along with a few firewall and network DLLs).  I should hack a copy of that in as well and see what happens.
+  - I have also noticed on XP that these DLLs load and unload when opening and closing a file dialog:
+`browseui.dll
+cryptui.dll
+iertutil.dll
+normalize.dll
+shdocvw.dll
+urlmon.dll
+wininet.dll
+wldap32.dll`. 
+Only two of those appear in the crash reports on Win10 (iertutil and urlmon) but those two are always loaded for this game on Win10 so I doubt that makes those two suspicious.
+- The videos on the help menu don't play from the menu.  You can find the AVI files in the `CSTORM\DATA` folder.
+- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608) and [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335).  [I have tested an plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
 
 ----
 
