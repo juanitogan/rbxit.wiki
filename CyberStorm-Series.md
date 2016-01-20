@@ -27,6 +27,7 @@
 #### Outstanding Issues
 
 - :x: **The load and save functions crash the game immediately!  Argh!**  I am releasing this anyway in case this patch helps things along for figuring that next step out.
+  - The game is compiled with Watcom C/C++ in case anyone has some decompiling skills and wants to help out.
   - Part of the problem is that the game quits without logging an error with Windows.  This makes it harder to track down.  By hacking up `CWARSDLL.DLL` I have been able to see that `CSTORM.EXE` calls `CWARSDLL.DLL` calls `comdlg32.dll`.  I do this by forcing CWARSDLL to call a local copy of comdlg32, which may then error or simply die, depending on the version.  The ones that error show comdlg32 to have the fault.  But I don't really know if the fault is in comdlg32 or one of its dependencies (being:
 `ole32.dll
 VERSION.dll
