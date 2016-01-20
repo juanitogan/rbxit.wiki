@@ -20,6 +20,7 @@ _coming soon_
 
 - :white_check_mark: Copy the `Thrillride` folder from the CD to your hard drive.
   - Note: The CD must be in the drive to verify and play the game.  This is not a cracks project.
+- :large_blue_diamond: _Optional._ :+1:  Download (linked below) and run Sierra's v1.0.1 update (from any folder).
 - :large_blue_diamond: _Optional._  If you want to see the intro video and the Pinball Vault videos, you need to install an Indeo 5 video codec.  The installer on the CD will likely not work on later systems.
   - [[Indeo Video codec install]]
 - :large_blue_diamond: _Optional._ :+1:  Turn on 16-bit audio.
@@ -31,7 +32,7 @@ _coming soon_
 
 #### Sierra Updates
 
-:white_check_mark: v1.0 to v1.01: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
+:white_check_mark: v1.0 to v1.0.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
 
 #### RBXIT Win7 Patches
 
