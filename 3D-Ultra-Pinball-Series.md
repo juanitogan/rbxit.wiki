@@ -22,7 +22,7 @@ _coming soon_
   - Note: The CD must be in the drive to verify and play the game.  This is not a cracks project.
 - :large_blue_diamond: _Optional._  If you want to see the intro video and the Pinball Vault videos, you need to install an Indeo 5 video codec.  The installer on the CD will likely not work on later systems.
   - [[Indeo Video codec install]]
-- :large_blue_diamond: _Optional._  Turn on 16-bit audio.
+- :large_blue_diamond: _Optional._ :+1:  Turn on 16-bit audio.
   - From in game: Main Menu >> Preferences >> Advanced >> Sound Quality.
 - :small_blue_diamond: _Very optional._  Turn on windowed mode (to get around errors when exiting the game).
   - From in game: Main Menu >> Preferences >> Display mode.
