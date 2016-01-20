@@ -6,7 +6,7 @@
 
 #### Sierra Updates
 
-v1.0 to v1.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
+:white_check_mark: v1.0 to v1.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
 
 #### RBXIT Win7 Patches
 
@@ -26,15 +26,15 @@ v1.1: _on the way_
 
 #### Game Install
 
-- [ ] Copy the `MiniGolf` folder from the CD to your hard drive.
-- [ ] _Optional._  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
-- [ ] _Optional._  Set the compatibility mode for `minigolf.exe` to:
+- :white_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
+- :large_blue_diamond: _Optional._  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
+- :large_blue_diamond: _Optional._  Set the compatibility mode for `minigolf.exe` to:
   - [x] Run in 640 x 480 screen resolution
-- [ ] Download (linked below) and run the RBXIT Win7 Patch from your `MiniGolf` folder.
+- :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `MiniGolf` folder.
 
 #### RBXIT Win7 Patches
 
-:red_circle: v2.0: [3DUltraMiniGolfDeluxe-20-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-20.0/3DUltraMiniGolfDeluxe-20-Win7fix.exe)
+:white_check_mark: v2.0: [3DUltraMiniGolfDeluxe-20-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-20.0/3DUltraMiniGolfDeluxe-20-Win7fix.exe)
 
 #### Outstanding Issues
 
@@ -49,8 +49,8 @@ v1.1: _on the way_
 
 #### Install Game
 
-- [ ] We have the whole thing here already unpacked and patched:
-    - :large_blue_circle: [3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip)
-- [ ] Unzip it on your hard drive and play.
+- :white_check_mark: We have the whole thing here already unpacked (not easy to do) and patched:
+    - :point_right: [3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip)
+- :white_check_mark: Unzip it on your hard drive and play.
 
-We have the original installer here if you really really want it: [3DUltraMiniGolfDeluxeDemo-original-installer.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-original-installer.zip)
+:small_blue_diamond: We have the original installer here if you really really want it: [3DUltraMiniGolfDeluxeDemo-original-installer.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-original-installer.zip)
