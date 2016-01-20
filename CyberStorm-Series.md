@@ -4,21 +4,21 @@
 
 #### Game Install
 
-- [ ] Copy the `CSTORM` folder from the CD to your hard drive.
-- [ ] _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).
-- [ ] Set the compatibility mode for `CSTORM.EXE` to:
+- :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
+- :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).
+- :white_check_mark: Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Reduced color mode `8-bit (256) color`
     - If you forget to do this on XP, you might have to reboot to get it to work.
-- [ ] _Optional._  Set the compatibility mode for `CSTORM.EXE` to:
+- :large_blue_diamond: _Optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
-- [ ] _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
+- :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run this program in compatibility mode for `Windows 95` (more or less)
     - If you are getting a disk space message from the game on startup, then setting this will get rid of that message.  What this will also do, however, is cause Windows to always ask you if you want to allow the game to modify Windows (unless you know how to get around this).  So, basically, you exchange one message (that doesn't always appear, depending on the modulo math of your disk space) for another.
-- [ ] Download (linked below) and run the RBXIT Win7 Patch from your `CSTORM` folder.
+- :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `CSTORM` folder.
 
 #### Sierra Updates
 
-v1.0 to v1.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html)
+:large_blue_diamond: v1.0 to v1.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html)
 
 #### RBXIT Win7 Patches
 
