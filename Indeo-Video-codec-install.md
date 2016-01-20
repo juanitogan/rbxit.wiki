@@ -8,7 +8,7 @@ Indeo 5 has been included in Windows since XP SP2 but not enabled (nor updated) 
   - On 32-bit Windows run: `regsvr32 /u %SystemRoot%\system32\ir50_32.dll`
   - On 64-bit Windows run: `regsvr32 /u %SystemRoot%\SysWOW64\ir50_32.dll`
 
-A more modern solution is to install _ffdshow_ (now called [_ffdshow tryouts_](http://ffdshow-tryout.sourceforge.net/)).  This open-source codec collection (based on [_FFmpeg_](http://ffmpeg.org/)), however, comes with an intimidating interface:
+A more modern solution is to install _ffdshow_ (now called [_ffdshow tryouts_](http://ffdshow-tryout.sourceforge.net/)).  This open-source codec collection (based on [_FFmpeg_](http://ffmpeg.org/)) comes, however, with an intimidating interface:
 - [Download](https://sourceforge.net/projects/ffdshow-tryout/files/latest/download?source=files) and run the ffdshow installer with the default settings
 - Run the "VFW configuration" app
 - Decoder tab >> Codecs item on left >> find Indeo 5 on right
