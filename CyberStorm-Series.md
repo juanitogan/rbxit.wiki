@@ -56,7 +56,7 @@ wldap32.dll`.
 Only two of those appear in the crash reports on Win10 (iertutil and urlmon) but those two are always loaded for this game on Win10 so I doubt that makes those two suspicious.
 - :x: Hotseat multiplayer games work as long as you don't select autosave (so no email games) but online multiplayer games fail when reaching the network page.
 - The videos on the help menu don't play from the menu.  You can find the AVI files in the `CSTORM\DATA` folder.
-- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608) and [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
+- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608), [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
 
 ----
 
