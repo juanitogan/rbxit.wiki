@@ -27,7 +27,7 @@ v1.1: _on the way_
 #### Game Install
 
 - :white_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
-- :large_blue_diamond: _Optional._  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
+- :large_blue_diamond: _Optional._ :+1:  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `minigolf.exe` to:
   - [x] Run in 640 x 480 screen resolution
 - :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `MiniGolf` folder.
