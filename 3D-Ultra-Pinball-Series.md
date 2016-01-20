@@ -19,7 +19,7 @@ _coming soon_
 #### Game Install
 
 - :white_check_mark: Copy the `Thrillride` folder from the CD to your hard drive.
-  - Note: The CD must be in the drive to verify and play the game.  This is not a cracks project so I can't help you there.  Albeit, because this project is about running old games on new machines, and because some new machines don't have CD drives, if you have the CD and another machine with a CD drive, [this application](http://sourceforge.net/projects/iso-creator-cs/) might be able to help you create a virtual CD drive to help your situation.
+  - Note: The CD must be in the drive to verify and play the game.  This is not a cracks project so I can't help you there.  Albeit, because this project is about running old games on new machines, and because some new machines don't have CD drives, if you have the CD and another machine with a CD drive, [this application](http://sourceforge.net/projects/iso-creator-cs/) might be able to help you create a mountable virtual CD drive to help your situation.
 - :large_blue_diamond: _Optional._ :+1:  Download (linked below) and run Sierra's v1.0.1 update (from any folder).
 - :large_blue_diamond: _Optional._  If you want to see the intro video and the Pinball Vault videos, you need to install an Indeo 5 video codec.  The installer on the CD will likely not work on later systems.
   - [[Indeo Video codec install]]
