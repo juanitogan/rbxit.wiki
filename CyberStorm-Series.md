@@ -9,17 +9,17 @@
 - :white_check_mark: Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Reduced color mode `8-bit (256) color`
     - If you forget to do this on XP, you might have to reboot to get it to work.
-- :large_blue_diamond: _Optional._  Set the compatibility mode for `CSTORM.EXE` to:
+- :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
+  - But why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger (but not the menu screens)? :+1:  That is, all except 1366 x 768 for some reason (the size of a standard wide-screen monitor). :-1:  Yet, it can use 136**0** x 768.  Even full 1080p at 1920 x 1080!  To take advantage of this feature:
+    - Run in windowed mode and maximize the window before launching a mission, or
+    - Run in full-screen mode with the following in-game preference set (requires game restart):
+      - [x] Use extra screen real-estate for battle terrain
+  - To automatically work around the 1366x768 caveat [[see this|Screen resolution batch files]].
 - :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run this program in compatibility mode for `Windows 95` (more or less)
     - If you are getting a disk space message from the game on startup, then setting this will get rid of that message.  What this will also do, however, is cause Windows to always ask you if you want to allow the game to modify Windows (unless you know how to get around this).  So, basically, you exchange one message (that doesn't always appear, depending on the modulo math of your disk space) for another.
 - :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `CSTORM` folder.
-- :large_blue_diamond: _Optional._ :+1:  Run in 1024 x 768 resolution (and maybe larger 4:3).
-  - If you are not running in a 4:3 resolution go into your Windows display settings and switch to one.  For example, if currently in widescreen at 1366 x 768, switch to 1024 x 768.
-  - Then, go into the game >> Preferences >> Windows:
-    - [x] Use extra screen real-estate for battle terrain
-  - Restart the game for it to take effect.
 
 #### Sierra Updates
 
