@@ -15,6 +15,10 @@
   - [x] Run this program in compatibility mode for `Windows 95` (more or less)
     - If you are getting a disk space message from the game on startup, then setting this will get rid of that message.  What this will also do, however, is cause Windows to always ask you if you want to allow the game to modify Windows (unless you know how to get around this).  So, basically, you exchange one message (that doesn't always appear, depending on the modulo math of your disk space) for another.
 - :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `CSTORM` folder.
+- :large_blue_diamond: _Optional._ :+1:  Run in 1024 x 768 resolution (and maybe larger 4:3).
+  - If you are not running in a 4:3 resolution go into your Windows display settings and switch to one.  For example, if currently in widescreen at 1366 x 768, switch to 1024 x 768.
+  - Then, go into the game >> Preferences >> Windows:
+    - [x] Use extra screen real-estate for battle terrain
 
 #### Sierra Updates
 
