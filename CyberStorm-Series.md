@@ -19,6 +19,7 @@
   - If you are not running in a 4:3 resolution go into your Windows display settings and switch to one.  For example, if currently in widescreen at 1366 x 768, switch to 1024 x 768.
   - Then, go into the game >> Preferences >> Windows:
     - [x] Use extra screen real-estate for battle terrain
+  - Restart the game for it to take effect.
 
 #### Sierra Updates
 
