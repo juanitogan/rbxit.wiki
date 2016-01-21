@@ -5,7 +5,7 @@
 #### Game Install
 
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
-- :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).
+- :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (A few are not a fan of the game changes in this update.)
 - :white_check_mark: Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Reduced color mode `8-bit (256) color`
     - If you forget to do this on XP, you might have to reboot to get it to work.
