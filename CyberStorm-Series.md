@@ -5,7 +5,7 @@
 #### Game Install
 
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
-- :large_blue_diamond: _Optional._  If you want to play networked games, copy the DirectPlay DLLs to the system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
+- :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\SysWOW64\`
   - 64-bit Windows: `\Windows\System32\` (yeah, it seems backwards)
 - :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (A few are not a fan of the game changes in this update.)
@@ -24,7 +24,7 @@
 
 #### RBXIT Win7 Patches
 
-:warning: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r2/CyberStorm-10-11-Win7fix.r2.exe)
+:white_check_mark: : v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r2/CyberStorm-10-11-Win7fix.r2.exe)
 
 #### Outstanding Issues
 
