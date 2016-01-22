@@ -36,6 +36,8 @@ v1.1: _on the way_
 
 :white_check_mark: v2.0: [3DUltraMiniGolfDeluxe-20-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-20.0/3DUltraMiniGolfDeluxe-20-Win7fix.exe)
 
+A note on this patcher: I failed to make it spaces proof (_yikes_) so run it in a path without spaces and then move it where you want after patching.
+
 #### Outstanding Issues
 
 - The videos on the help menu don't play from the menu.  You can find the AVI files in the DATA folder.
