@@ -1,16 +1,14 @@
-### :warning: [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
+### [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
 
-> #### PLEASE READ: This patch fixes the in-game issues only. It does not fix the load and save problem. It was released anyway in hopes to help things along.  _Also, it does work for single- and hotseat-multi-player games done in a day._  So there is that.
-
-> ### :sparkles: All issues fixed!  New release on the way.  Stay tuned for updates.
+> "Using Stem-gland, you can increase your Bioderm's performance in battle, at the risk of making him genetically unstable."
 
 #### Game Install
 
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
+- :large_blue_diamond: _Optional._  If you want to play networked games, copy the DirectPlay DLLs to the system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
+  - 32-bit Windows: `\Windows\SysWOW64\`
+  - 64-bit Windows: `\Windows\System32\` (yeah, it seems backwards)
 - :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (A few are not a fan of the game changes in this update.)
-- :white_check_mark: Set the compatibility mode for `CSTORM.EXE` to:
-  - [x] Reduced color mode `8-bit (256) color`
-    - If you forget to do this on XP, you might have to reboot to get it to work.
 - :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
   - But why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger (but not the menu screens)? :+1:  That is, all except 1366 x 768 for some reason (the size of a standard wide-screen monitor). :-1:  Yet, it can use 136**0** x 768.  Even full 1080p at 1920 x 1080!  To take advantage of this feature:
@@ -18,9 +16,6 @@
     - Run in full-screen mode with the following in-game preference set (requires game restart):
       - [x] Use extra screen real-estate for battle terrain
   - To automatically work around the 1366x768 caveat [[see this|Screen resolution batch files]].
-- :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
-  - [x] Run this program in compatibility mode for `Windows 95` (more or less)
-    - If you are getting a disk space message from the game on startup, then setting this will get rid of that message.  What this will also do, however, is cause Windows to always ask you if you want to allow the game to modify Windows (unless you know how to get around this).  So, basically, you exchange one message (that doesn't always appear, depending on the modulo math of your disk space) for another.
 - :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `CSTORM` folder.
 
 #### Sierra Updates
@@ -29,7 +24,7 @@
 
 #### RBXIT Win7 Patches
 
-:warning: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r2/CyberStorm-10-11-Win7fix.r2.exe) **(this link is disabled until new release is published)**
+:warning: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r2/CyberStorm-10-11-Win7fix.r2.exe)
 
 #### Outstanding Issues
 
