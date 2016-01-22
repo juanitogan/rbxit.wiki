@@ -2,6 +2,8 @@
 
 > #### PLEASE READ: This patch fixes the in-game issues only. It does not fix the load and save problem. It was released anyway in hopes to help things along.  _Also, it does work for single- and hotseat-multi-player games done in a day._  So there is that.
 
+> ### :sparkles: All issues fixed!  New release on the way.  Stay tuned for updates.
+
 #### Game Install
 
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
@@ -27,7 +29,7 @@
 
 #### RBXIT Win7 Patches
 
-:warning: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.0/CyberStorm-10-11-Win7fix.exe)
+:warning: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r2/CyberStorm-10-11-Win7fix.r2.exe) **(this link is disabled until new release is published)**
 
 #### Outstanding Issues
 
@@ -63,7 +65,7 @@ Only two of those appear in the crash reports on Win10 (iertutil and urlmon) but
   - http://www.tenforums.com/general-discussion/21639-32-bit-common-dialogs-not-working-64-bit-os.html
   - http://owlnext.sourceforge.net/old/_kbase/00000007.htm
   - http://www.ceeke.be/blog/eac-crashes-on-open-file-dialog/
-- :x: Hotseat multiplayer games work as long as you don't select autosave (so no email games) but online multiplayer games fail when reaching the network page.
+- FIXED! :x: Hotseat multiplayer games work as long as you don't select autosave (so no email games) but online multiplayer games fail when reaching the network page.
 - The videos on the help menu don't play from the menu.  You can find the AVI files in the `CSTORM\DATA` folder.
 - The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608), [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
 
