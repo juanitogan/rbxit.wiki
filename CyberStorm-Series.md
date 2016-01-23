@@ -8,7 +8,7 @@
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
-  - Not sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the DP*X.DLL files which don't work for this game).
+  - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
 - :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (A few are not a fan of the game changes in this update.)
 - :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
