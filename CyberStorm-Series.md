@@ -26,7 +26,15 @@
 
 :white_check_mark: : v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r2/CyberStorm-10-11-Win7fix.r2.exe)
 
+#### Homebrew Mods
+
+:question: v1.2: There was a mod known as "V1.2" that appeared on [The Junkyard](http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-%28Now-it-actually-works!%29) forums.  If you have it, please contact me so that I may host it possibly.
+
 #### Outstanding Issues
+
+- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608), [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
+
+##### stuff to file away later
 
 - **FIXED: Please stand by!!!** :x: **The load and save functions crash the game immediately!  Argh!**  I am releasing this anyway in case this patch helps things along for figuring that next step out.
   - The game is compiled with Watcom C/C++ in case anyone has some decompiling skills and wants to help out.
@@ -61,7 +69,7 @@ Only two of those appear in the crash reports on Win10 (iertutil and urlmon) but
   - http://owlnext.sourceforge.net/old/_kbase/00000007.htm
   - http://www.ceeke.be/blog/eac-crashes-on-open-file-dialog/
 - FIXED! :x: Hotseat multiplayer games work as long as you don't select autosave (so no email games) but online multiplayer games fail when reaching the network page.
-- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608), [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
+
 
 ----
 
