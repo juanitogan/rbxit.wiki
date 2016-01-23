@@ -5,9 +5,10 @@
 #### Game Install
 
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
-- :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
-  - 32-bit Windows: `\Windows\SysWOW64\`
-  - 64-bit Windows: `\Windows\System32\` (yeah, it seems backwards)
+- :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
+  - 32-bit Windows: `\Windows\System32\`
+  - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
+  - Not sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the DP*X.DLL files which don't work for this game).
 - :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (A few are not a fan of the game changes in this update.)
 - :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
@@ -33,43 +34,6 @@
 #### Outstanding Issues
 
 - The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608), [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
-
-##### stuff to file away later
-
-- **FIXED: Please stand by!!!** :x: **The load and save functions crash the game immediately!  Argh!**  I am releasing this anyway in case this patch helps things along for figuring that next step out.
-  - The game is compiled with Watcom C/C++ in case anyone has some decompiling skills and wants to help out.
-  - Part of the problem is that the game quits without logging an error with Windows.  This makes it harder to track down.  By hacking up `CWARSDLL.DLL` I have been able to see that `CSTORM.EXE` calls `CWARSDLL.DLL` calls `comdlg32.dll`.  I do this by forcing CWARSDLL to call a local copy of comdlg32, which may then error or simply die, depending on the version.  The ones that error show comdlg32 to have the fault.  But I don't really know if the fault is in comdlg32 or one of its dependencies (being:
-`ole32.dll
-VERSION.dll
-IMM32.dll
-MPR.dll
-WINSPOOL.DRV
-UxTheme.dll
-msvcrt.dll
-ntdll.dll
-SHLWAPI.dll
-KERNEL32.dll
-USER32.dll
-GDI32.dll
-ADVAPI32.dll
-COMCTL32.dll
-SHELL32.dll`).
-  - I have noticed that `comctl32.dll` is suspiciously missing from the loaded DLLs when testing the above hack (along with a few firewall and network DLLs).  I should hack a copy of that in as well and see what happens.
-  - I have also noticed on XP that these DLLs load and unload when opening and closing a file dialog:
-`browseui.dll
-cryptui.dll
-iertutil.dll
-normalize.dll
-shdocvw.dll
-urlmon.dll
-wininet.dll
-wldap32.dll`. 
-Only two of those appear in the crash reports on Win10 (iertutil and urlmon) but those two are always loaded for this game on Win10 so I doubt that makes those two suspicious.
-  - http://www.tenforums.com/general-discussion/21639-32-bit-common-dialogs-not-working-64-bit-os.html
-  - http://owlnext.sourceforge.net/old/_kbase/00000007.htm
-  - http://www.ceeke.be/blog/eac-crashes-on-open-file-dialog/
-- FIXED! :x: Hotseat multiplayer games work as long as you don't select autosave (so no email games) but online multiplayer games fail when reaching the network page.
-
 
 ----
 
