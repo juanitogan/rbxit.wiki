@@ -225,3 +225,5 @@ PowerShell.exe -NoProfile -ExecutionPolicy Bypass -File "%CD%\SetRes.ps1" %Resto
 set RestoreRes=
 del "%TEMP%\SetResCurrentRes.txt"
 ```
+
+From here it's not hard to go crazy, add some parameters, and build a reusable tool like MultiRes... but I'm trying to keep these installs modular and independent so I'll stop here, for now.
