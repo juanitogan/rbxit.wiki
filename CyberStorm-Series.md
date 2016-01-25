@@ -16,7 +16,7 @@
     - Run in windowed mode and maximize the window before launching a mission, or
     - Run in full-screen mode with the following in-game preference set (requires game restart):
       - [x] Use extra screen real-estate for battle terrain
-  - To automatically work around the 1366x768 caveat [[see this|Screen resolution batch files]].
+  - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].
 - :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `CSTORM` folder.
 
 #### Sierra Updates
