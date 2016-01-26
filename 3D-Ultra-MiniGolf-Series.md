@@ -18,6 +18,8 @@ v1.1: _on the way_
 
 - Very few GFX on the Preferences screen work.  Same on various other UI screens.  More of a Sierra issue than a Windows issue, I believe.
 - Mouse clicks can carry past one screen and into the next, probably due to fast processors these days and poor event handling.  Thus, the intro screens to the holes are often not seen and the voice overs for them get piled up on the putter announcement voice overs.  More of a Sierra issue than a Windows issue, I believe.
+- v1.1: No music.  ???  Pretty strange this gets broken with the v1.1 update.
+- v1.1: If you lose the game screens while attempting to set up networking, hit Alt+Tab to bring hidden dialogs back to the front to regain control.
 - Other issues same as listed for MiniGolf Deluxe below.  Get a copy of Deluxe if you can.  It cleans up the above issues.
 
 ----
