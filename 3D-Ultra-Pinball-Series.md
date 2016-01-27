@@ -14,7 +14,7 @@ _coming soon_
 
 _coming soon_
 
-### [3·D Ultra Pinball: Thrillride](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
+### ![3D Ultra Pinball: Thrillride icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPThrillride.png) [3·D Ultra Pinball: Thrillride](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
 #### Game Install
 
