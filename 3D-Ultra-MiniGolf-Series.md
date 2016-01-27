@@ -1,4 +1,4 @@
-### [3·D Ultra MiniGolf](http://sierrachest.com/index.php?a=g&id=108&fld=s)
+### ![3D Ultra MiniGolf icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) [3·D Ultra MiniGolf](http://sierrachest.com/index.php?a=g&id=108&fld=s)
 
 #### Game Install
 
@@ -26,7 +26,7 @@
 
 ----
 
-### [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
+### ![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png) [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
 
 #### Game Install
 
@@ -49,7 +49,7 @@
 
 ----
 
-### 3·D Ultra MiniGolf Deluxe Demo
+### ![3D Ultra MiniGolf Deluxe Demo icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) 3·D Ultra MiniGolf Deluxe Demo
 
 #### Install Game
 
