@@ -1,4 +1,4 @@
-### [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
+### ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png) [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
 
 > "Using Stem-gland, you can increase your Bioderm's performance in battle, at the risk of making him genetically unstable."
 
