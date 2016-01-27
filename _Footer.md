@@ -1,5 +1,5 @@
-![3D Ultra Minigolf icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png)
-![3D Ultra Minigolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png)
+![3D Ultra MiniGolf icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png)
+![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png)
 ![3D Ultra Pinball: Thrillride icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPThrillride.png)
 ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png)
 
