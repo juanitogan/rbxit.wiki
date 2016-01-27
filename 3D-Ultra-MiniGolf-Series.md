@@ -2,23 +2,25 @@
 
 #### Game Install
 
- _on the way_
+- :white_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
+- :small_blue_diamond: _Very optional._  Download (linked below) and run Sierra's v1.1 update (from any folder).  This adds the network play feature but I also lost background music.
+- :large_blue_diamond: _Optional._  Set the compatibility mode for `MINIGOLF.EXE` to:
+  - [x] Run in 640 x 480 screen resolution
+- :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `MINIGOLF` folder.
 
 #### Sierra Updates
 
-:white_check_mark: v1.0 to v1.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
+:large_blue_diamond: : v1.0 to v1.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
 
 #### RBXIT Win7 Patches
 
-v1.0: _on the way_
-
-v1.1: _on the way_
+:white_check_mark: v1.0 and v1.1: [3DUltraMiniGolf-10-11-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-10-11.r1/3DUltraMiniGolf-10-11-Win7fix.exe)
 
 #### Outstanding Issues
 
 - Very few GFX on the Preferences screen work.  Same on various other UI screens.  More of a Sierra issue than a Windows issue, I believe.
 - Mouse clicks can carry past one screen and into the next, probably due to fast processors these days and poor event handling.  Thus, the intro screens to the holes are often not seen and the voice overs for them get piled up on the putter announcement voice overs.  More of a Sierra issue than a Windows issue, I believe.
-- v1.1: No music.  ???  Pretty strange this gets broken with the v1.1 update.  (Although, with v1.0 it appears if you rename the `MINIGOLF` folder or place it under a path with spaces in it, you might lose sound as well.  Possibly related but a quick browse through the EXE didn't reveal any path problems.)
+- v1.1: No music.  ???  Pretty strange this gets broken with the v1.1 update.  (Although, with v1.0 it appears if you rename the `MINIGOLF` folder or place it under a path with spaces in it, you will lose music as well.  Possibly related but a quick browse through the EXE didn't reveal any path problems.)
 - v1.1: If you lose the game screens while attempting to set up networking, hit Alt+Tab to bring hidden dialogs back to the front to regain control.
 - Other issues same as listed for MiniGolf Deluxe below.  Get a copy of Deluxe if you can.  It cleans up the above issues.
 
@@ -41,9 +43,9 @@ v1.1: _on the way_
 #### Outstanding Issues
 
 - The videos on the help menu don't play from the menu.  You can find the AVI files in the DATA folder.
-- The help program may not load.  See info on Windows Help below.
-- MIDI music does not respond to the music volume settings.  If your audio driver has a volume slider for FM Synth then you can control MIDI volume that way (this is becoming less common).  For other options see info on MIDIVOL below.
-- MP3 music is loud and does not quiet much with the volume settings.  Volume for an MP3 file can be changed without rewriting the audio data.  See info on MP3Gain below.  (I dropped my MiniGolf MP3 files by 6dB across the set.  These files are unusually loud for today's codecs.)
+- The help program may not load.  [See info on Windows Help](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).
+- MIDI music does not respond to the music volume settings.  If your audio driver has a volume slider for FM Synth then you can control MIDI volume that way (this is becoming less common).  For other options [see info on MIDIVOL](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).
+- MP3 music is loud and does not quiet much with the volume settings.  Volume for an MP3 file can be changed without rewriting the audio data.  [See info on MP3Gain](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).  (I dropped my MiniGolf MP3 files by 6dB across the set.  These files are unusually loud for today's codecs.)
 
 ----
 
