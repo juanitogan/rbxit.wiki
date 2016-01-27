@@ -10,6 +10,9 @@
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
 - :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (A few are not a fan of the game changes in this update.)
+- :white_check_mark: Set the compatibility mode for `CSTORM.EXE` to:
+  - [x] Run this program as an administrator
+  - Hopefully, the next release will set this for you in the registry or provide some other fix.
 - :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
   - But why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger (but not the menu screens)? :+1:  That is, all except 1366 x 768 for some reason (the size of a standard wide-screen monitor). :-1:  Yet, it can use 136**0** x 768.  Even full 1080p at 1920 x 1080!  To take advantage of this feature:
