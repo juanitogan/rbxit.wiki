@@ -4,15 +4,14 @@
 
 #### Game Install
 
+**NOTE:** This game must run under a user with admin privileges (most personal computers) for the save and load fixes to work without crashing the game (ask Microsoft why).  "Standard users" can still play single and multi-player games without save and load (network games cannot be saved anyhow).  I hope to find a solution for that as well some day but I doubt there will be enough demand for it to bother with it too much.
+
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
 - :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (A few are not a fan of the game changes in this update.)
-- :white_check_mark: Set the compatibility mode for `CSTORM.EXE` to:
-  - [x] Run this program as an administrator
-  - Hopefully, the next release will set this for you in the registry or provide some other fix.
 - :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
   - But why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger (but not the menu screens)? :+1:  That is, all except 1366 x 768 for some reason (the size of a standard wide-screen monitor). :-1:  Yet, it can use 136**0** x 768.  Even full 1080p at 1920 x 1080!  To take advantage of this feature:
@@ -28,7 +27,7 @@
 
 #### RBXIT Win7 Patches
 
-:white_check_mark: : v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r2/CyberStorm-10-11-Win7fix.r2.exe)
+:white_check_mark: : v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r3/CyberStorm-10-11-Win7fix.r3.exe)
 
 #### Homebrew Mods
 
@@ -36,6 +35,7 @@
 
 #### Outstanding Issues
 
+- :grey_question: While save and load will now work for most of us on our personal machines, for some reason the Windows Compatibility workaround requires admin privs.  Thus, installing at the office in a "standard user" account will likely not work for saving and loading games.  If you are a "standard user" and will always have an admin nearby to enter their password then, of course, set the game to run as an admin and you'll be fine.
 - The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608), [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
 
 ----
