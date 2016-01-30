@@ -4,6 +4,7 @@
 
 - :white_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
 - :small_blue_diamond: _Very optional._  Download (linked below) and run Sierra's v1.1 update (from any folder).  This adds the network play feature but I also lost background music.
+- :large_blue_diamond: _Optional.  MiniGolf v1.1.  Windows 10._  Install DirectPlay for network gaming: [Windows Key] >> start typing "Turn Windows features on or off" and select it when the Start menu finds it >> Legacy Components >> DirectPlay >> OK.
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `MINIGOLF.EXE` to:
   - [x] Run in 640 x 480 screen resolution
 - :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `MINIGOLF` folder.
@@ -32,6 +33,7 @@
 
 - :white_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
 - :large_blue_diamond: _Optional._ :+1:  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
+- :large_blue_diamond: _Optional.  Windows 10._  Install DirectPlay for network gaming: [Windows Key] >> start typing "Turn Windows features on or off" and select it when the Start menu finds it >> Legacy Components >> DirectPlay >> OK.
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `minigolf.exe` to:
   - [x] Run in 640 x 480 screen resolution
 - :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `MiniGolf` folder.
