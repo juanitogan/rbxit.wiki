@@ -1,18 +1,47 @@
 ### [3·D Ultra Pinball](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball) ([Outpost](https://en.wikipedia.org/wiki/Outpost_%28video_game%29))
 
-_coming soon_
+#### Game Install
+
+- :white_check_mark: Copy the `UPINBALL` folder from the CD to your hard drive.
+- :small_blue_diamond: _Very optional._  If you want to see the intro and finale videos (instead of just hear them) set the compatibility mode for `PINBALL.EXE` to:
+  - [x] Run this program in compatibility mode for `Windows 98` (or earlier)
+
+#### RBXIT Win7 Patches
+
+_(none needed)_ :+1:
+
+#### Outstanding Issues
+
+- The background music (MIDI) gets stuck in really slooooow play at the start of the second table, _Mine_.  To work around it, keep music off or go to Preferences and toggle music off and back on.
+- At program launch, a message box pops up with: ":warning: Running SETUP first, will ensure optimum performance of this demo."  Select OK and ignore it.  The game runs just fine and not in a demo mode as far as I can tell.  (This should be an easy one to solve.  Probably just looking for a file somewhere.)
+- The help program is 16-bit and will not run on 64-bit era Windows.
+- The credits scroll way too fast in the "About" screen.
+
+----
 
 ### [3·D Ultra Pinball: Creep Night](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
-_coming soon_
+#### Game Install
+
+:white_check_mark: WinXP +: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
+
+- Requires compatibility settings after install.  Details coming eventually.
+
+http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html
+
+----
 
 ### [3·D Ultra Pinball: The Lost Continent](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
 _coming soon_
 
+----
+
 ### [3·D Ultra Pinball: NASCAR®](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
 _coming soon_
+
+----
 
 ### ![3D Ultra Pinball: Thrillride icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPThrillride.png) [3·D Ultra Pinball: Thrillride](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
