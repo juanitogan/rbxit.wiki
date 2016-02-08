@@ -15,7 +15,7 @@ _(none needed)_ :+1:
 - The background music (MIDI) gets stuck in really slooooow play at the start of the second table, _Mine_.  To work around it, keep music off or go to Preferences and toggle music off and back on.
 - At program launch, a message box pops up with: ":warning: Running SETUP first, will ensure optimum performance of this demo."  Select OK and ignore it.  The game runs just fine and not in a demo mode as far as I can tell.  (This should be an easy one to solve.  Probably just looking for a file somewhere.)
 - The help program is 16-bit and will not run on 64-bit era Windows.
-- The credits scroll way too fast in the "About" screen.
+- The credits scroll way too fast in the "About" screen.  The horror!:scream: 
 
 ----
 
