@@ -1,4 +1,4 @@
-### [3·D Ultra Pinball](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball) ([Outpost](https://en.wikipedia.org/wiki/Outpost_%28video_game%29))
+### ![3D Ultra Pinball icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPinball.png) [3·D Ultra Pinball](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball) ([Outpost](https://en.wikipedia.org/wiki/Outpost_%28video_game%29))
 
 #### Game Install
 
@@ -19,7 +19,7 @@ _(none needed)_ :+1:
 
 ----
 
-### [3·D Ultra Pinball: Creep Night](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
+### ![3D Ultra Pinball: Creep Night icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPCreepNight.png) [3·D Ultra Pinball: Creep Night](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
 #### Game Install
 
@@ -31,13 +31,13 @@ http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html
 
 ----
 
-### [3·D Ultra Pinball: The Lost Continent](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
+### ![3D Ultra Pinball: The Lost Continent icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPTheLostContinent.png) [3·D Ultra Pinball: The Lost Continent](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
 _coming soon_
 
 ----
 
-### [3·D Ultra Pinball: NASCAR®](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
+### ![3D Ultra Pinball: NASCAR icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPNASCAR.png) [3·D Ultra Pinball: NASCAR®](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
 _coming soon_
 
