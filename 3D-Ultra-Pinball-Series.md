@@ -27,8 +27,6 @@ _(none needed)_ :+1:
 
 - Requires compatibility settings after install.  Details coming eventually.
 
-http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html
-
 ----
 
 ### ![3D Ultra Pinball: The Lost Continent icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPTheLostContinent.png) [3·D Ultra Pinball: The Lost Continent](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
