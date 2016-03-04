@@ -11,10 +11,10 @@
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
-- :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (A few are not a fan of the game changes in this update.)
+- :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (Optional because some are not a fan of the game changes in this update.)
 - :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
-  - But why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger (but not the menu screens)? :+1:  That is, all except 1366 x 768 for some reason (the size of a standard wide-screen monitor). :-1:  Yet, it can use 136**0** x 768.  Even full 1080p at 1920 x 1080!  To take advantage of this feature:
+  - But, why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger? :+1:  (Well, all except 1366 x 768 for some reason :-1: [the size of a standard wide-screen monitor].  Yet, it _can_ work with 136**0** x 768.  Even full 1080p at 1920 x 1080!)  To take advantage of this feature:
     - Run in windowed mode and maximize the window before launching a mission, or
     - Run in full-screen mode with the following in-game preference set (requires game restart):
       - [x] Use extra screen real-estate for battle terrain
@@ -27,7 +27,9 @@
 
 #### RBXIT Win7 Patches
 
-:white_check_mark: : v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r3/CyberStorm-10-11-Win7fix.r3.exe)
+:white_check_mark: v1.0 and v1.1, **USA**: [CyberStorm-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r3/CyberStorm-10-11-Win7fix.r3.exe)
+
+:white_check_mark: v1.0 and v1.1, **Europe**: [CyberStorm-10-11-Win7fix.r3.eu.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r3.eu/CyberStorm-10-11-Win7fix.r3.eu.exe)
 
 #### Homebrew Mods
 
