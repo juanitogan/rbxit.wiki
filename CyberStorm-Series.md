@@ -18,7 +18,7 @@
     - Run in windowed mode and maximize the window before launching a mission, or
     - Run in full-screen mode with the following in-game preference set (requires game restart):
       - [x] Use extra screen real-estate for battle terrain
-  - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].
+  - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].  (The latest Win7 Patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 - :white_check_mark: Download and run the RBXIT Win7 Patch from your `CSTORM` folder.
 
 #### Sierra Updates
@@ -33,7 +33,7 @@
 
 #### Homebrew Mods
 
-:question: v1.2: There was a mod known as "V1.2" that appeared on [The Junkyard](http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-%28Now-it-actually-works!%29) forums.  If you have it, please contact me so that I may host it possibly.
+:question::question::question: v1.2: There was a mod known as "V1.2" that appeared on [The Junkyard](http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-%28Now-it-actually-works!%29) forums.  If you have it, please contact me so that I may host it possibly.
 
 #### Outstanding Issues
 
