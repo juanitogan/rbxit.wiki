@@ -28,7 +28,7 @@ SOMEGAME.EXE
 "%ProgramFiles(x86)%\MultiRes\MultiRes.exe" /restore /exit
 ```
 
-Color depth and refresh rate can also be set with a third and fourth number after the width and height.  Multiple monitors can be set different ways.  The `\exit` parameter is to avoid loading the system tray tool, if it is desired to keep it unloaded.  See their website for more details.
+Color depth and refresh rate can also be set with a third and fourth number after the width and height.  Multiple monitors can be set different ways.  The `/exit` parameter is to avoid loading the system tray tool, if it is desired to keep it unloaded.  See their website for more details.
 
 #### Call a PowerShell Script from a Batch File
 
@@ -200,7 +200,7 @@ Add-Type $pinvokeCode -ErrorAction SilentlyContinue
 [Resolution.PrmaryScreenResolution]::ChangeResolution($width,$height) 
 ```
 
-You can this call this script from a batch or command file (the following assumes SetRes.ps1 is in the same folder as the calling batch file):
+You can then call this script from a batch or command file (the following assumes SetRes.ps1 is in the same folder as the calling batch file):
 
 ##### `SOMEGAME-1024x768.bat`
 ```
