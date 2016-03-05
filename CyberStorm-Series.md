@@ -11,15 +11,15 @@
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
-- :large_blue_diamond: _Optional._  Download (linked below) and run Sierra's CSTORM11 update (from any folder).  (Optional because some are not a fan of the game changes in this update.)
+- :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update (from any folder).  (Optional because some are not a fan of the game changes in this update.)
 - :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
-  - But, why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger? :+1:  (Well, all except 1366 x 768 for some reason :-1: [the size of a standard wide-screen monitor].  Yet, it _can_ work with 136**0** x 768.  Even full 1080p at 1920 x 1080!)  To take advantage of this feature:
+  - But, why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  (Well, it can't do 1366&nbsp;x&nbsp;768 for some reason :-1: the size of a standard wide-screen monitor.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768 [see next bullet].)  To take advantage of larger screens:
     - Run in windowed mode and maximize the window before launching a mission, or
     - Run in full-screen mode with the following in-game preference set (requires game restart):
       - [x] Use extra screen real-estate for battle terrain
   - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].
-- :white_check_mark: Download (linked below) and run the RBXIT Win7 Patch from your `CSTORM` folder.
+- :white_check_mark: Download and run the RBXIT Win7 Patch from your `CSTORM` folder.
 
 #### Sierra Updates
 
