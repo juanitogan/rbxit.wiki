@@ -40,6 +40,10 @@
 - :grey_question: While save and load will now work for most of us on our personal machines, for some reason the Windows Compatibility workaround requires admin privs.  Thus, installing at the office in a "standard user" account will likely not work for saving and loading games.  If you are a "standard user" and will always have an admin nearby to enter their password then, of course, set the game to run as an admin and you'll be fine.
 - The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608), [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
 
+##### Acknowledgments
+
+Thank you to Carel de Bruin for helping to get the Europe patch built and tested.
+
 ----
 
 ### [CyberStorm 2: Corporate Wars](https://en.wikipedia.org/wiki/CyberStorm_2:_Corporate_Wars)
