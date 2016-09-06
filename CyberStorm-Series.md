@@ -51,6 +51,7 @@
 ##### Acknowledgments
 
 Thank you to Carel de Bruin for helping to get the Europe patch built and tested.
+
 Thank you to Hybrid for finding the DxWnd workaround.
 
 ----
