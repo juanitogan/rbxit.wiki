@@ -20,6 +20,11 @@
       - [x] Use extra screen real-estate for battle terrain
   - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].  (The latest Win7 Patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 - :white_check_mark: Download and run the RBXIT Win7 Patch from your `CSTORM` folder.
+- :warning: Note to Windows 7 users: It has become apparent that not all of the compatibility settings installed by this patch are effective in Windows 7 (and probably Windows Vista as well).  Until I can find the cause and fix for this, the current workaround is to still install the patch but to also launch the game with [DxWnd](https://sourceforge.net/projects/dxwnd/).  My apologies for this inconvenience and I hope to correct this once I get a working Windows 7 test laptop (donations accepted).  The minimum DxWnd settings needed to run CS with good color are still being debated but give these a try (from default):
+  - Main >> Name: CyberStorm
+  - Main >> Path: \<your path to CSTORM.exe\>
+  - Input >> Cursor handling >> uncheck: [_] Correct mouse position
+  - Video >> Initial virtual color setting >> try: 8 BPP, or 16 BPP, or ??? something else on this tab
 
 #### Sierra Updates
 
@@ -38,11 +43,13 @@
 #### Outstanding Issues
 
 - :grey_question: While save and load will now work for most of us on our personal machines, for some reason the Windows Compatibility workaround requires admin privs.  Thus, installing at the office in a "standard user" account will likely not work for saving and loading games.  If you are a "standard user" and will always have an admin nearby to enter their password then, of course, set the game to run as an admin and you'll be fine.
+- Save and load do not appear to be working on Windows 7 (some or all versions?) without the DxWnd workaround.  This appears to be related to a report that `DisableUserCallbackException` is not effective on Windows 7 (even though the flag dates back that far).  More investigation is needed when time and resources permit.
 - The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608), [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
 
 ##### Acknowledgments
 
 Thank you to Carel de Bruin for helping to get the Europe patch built and tested.
+Thank you to Hybrid for finding the DxWnd workaround.
 
 ----
 
