@@ -4,7 +4,7 @@
 
 #### Game Install
 
-**NOTE:** This game must run under a user with _admin privileges_ for the save and load fixes to work without crashing the game (ask Microsoft why only admins can enable compatibility settings).  Accounts on most personal computers are admin accounts.  Accounts on most work computers, however, are not.  "Standard users" can still play single and multi-player games without save and load (network games are not savable in CyberStorm anyway).  I hope to find a solution for standard users some day but I doubt there will be enough demand for it to bother with it too much.
+**NOTE:** This game must run under a user with _admin privileges_ for the save and load fixes to work without crashing the game (ask Microsoft why only admins can enable compatibility settings).  Accounts on most personal computers are admin accounts.  You should be fine.  Accounts on most work computers, however, are not.  "Standard users" can still play single and multi-player games without save and load (network games are not savable in CyberStorm anyway).  I hope to find a solution for standard users some day but I doubt there will be enough demand for it to bother with it too much.
 
 **NOTE ALSO:** This does not mean you should go into the compatibility tab for CSTORM.exe and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
 
