@@ -4,14 +4,16 @@
 
 #### Game Install
 
-**NOTE:** This game must run under a user with admin privileges (most personal computers) for the save and load fixes to work without crashing the game (ask Microsoft why).  "Standard users" can still play single and multi-player games without save and load (network games cannot be saved anyhow).  I hope to find a solution for that as well some day but I doubt there will be enough demand for it to bother with it too much.
+**NOTE:** This game must run under a user with _admin privileges_ for the save and load fixes to work without crashing the game (ask Microsoft why only admins can enable compatibility settings).  Accounts on most personal computers are admin accounts.  Accounts on most work computers, however, are not.  "Standard users" can still play single and multi-player games without save and load (network games are not savable in CyberStorm anyway).  I hope to find a solution for standard users some day but I doubt there will be enough demand for it to bother with it too much.
+
+**NOTE ALSO:** This does not mean you should go into the compatibility tab for CSTORM.exe and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
 
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
-- :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update (from any folder).  (Optional because some are not a fan of the game changes in this update.)
+- :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update (from any folder).  (Optional because some players are not a fan of the game changes in this update.)
 - :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
   - But, why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  (Well, it can't do 1366&nbsp;x&nbsp;768 for some reason :-1: the size of a standard wide-screen monitor.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768 [see next bullet].)  To take advantage of larger screens:
