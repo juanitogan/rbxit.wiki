@@ -52,7 +52,7 @@
 
 Thank you to Carel de Bruin for helping to get the Europe patch built and tested.
 
-Thank you to Hybrid for finding the DxWnd workaround.
+Thank you to Hybrid for finding the DxWnd workaround for Windows 7.
 
 ----
 
@@ -62,4 +62,4 @@ _on the way_
 
 #### Sierra Updates
 
-v2.0 to v2.1.0.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html)
+v1.0 to v1.0.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html) (Appears to be a 16-bit patch program. Cannot run on a 64-bit OS.)
