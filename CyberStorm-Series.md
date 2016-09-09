@@ -22,11 +22,14 @@
       - [x] Use extra screen real-estate for battle terrain
   - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].  (The latest Win7 Patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 - :white_check_mark: Download and run the RBXIT Win7 Patch from your `CSTORM` folder.
-- :warning: Note to Windows 7 users: It has become apparent that not all of the compatibility settings installed by this patch are effective in Windows 7 (and probably Windows Vista as well).  Until I can find the cause and fix for this, the current workaround is to still install the patch but to also launch the game with [DxWnd](https://sourceforge.net/projects/dxwnd/).  My apologies for this inconvenience and I hope to correct this once I get a working Windows 7 test laptop (donations accepted).  The minimum DxWnd settings needed to run CS with good color are still being debated but give these a try (from default):
+- :warning: Note to 64-bit Windows 7 users: It has become apparent that not all of the compatibility settings installed by this patch are effective in Windows 7 (and probably Windows Vista as well).  Until I can find the cause and fix for this, the current workaround is to still install the patch but to also launch the game with [DxWnd](https://sourceforge.net/projects/dxwnd/).  My apologies for this inconvenience and I hope to correct this once I get a working Windows 7 test laptop (donations accepted).  The minimum DxWnd settings needed to run CS with good color are still being debated but give these a try (from default):
   - Main >> Name: CyberStorm
   - Main >> Path: \<your path to CSTORM.exe\>
-  - Input >> Cursor handling >> uncheck: [_] Correct mouse position
-  - Video >> Initial virtual color setting >> try: 8 BPP, or 16 BPP, or ??? something else on this tab
+  - To fix the mouse-alignment issue, try one of:
+    - Main >> Generic >> uncheck: [_] Run in Window
+    - Input >> Cursor handling >> uncheck: [_] Correct mouse position
+  - To fix the color and/or video issues:
+    - Video >> Initial virtual color setting >> try: 8 BPP, or 16 BPP, or ??? something else on this tab
 
 #### Sierra Updates
 
