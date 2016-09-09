@@ -76,7 +76,7 @@ The most common [and understandable] situation here relates to one of the notes 
 
 Also, try removing that troublesome copy of CSTORM after reverting your compatibility settings and try fresh in a new path.  There is some logic to this with how the Windows Registry works, but it's also a long shot.
 
-To be clear, this is what my Compatibility tab looks like for CSTORM.EXE and running the game on 64-bit Windows 10:
+To be clear, this is what my Compatibility tab looks like for CSTORM.EXE and running the game on 64-bit Windows 10 with the patch (not a thing set):
 
 ![CSTORM.EXE Properties Compatibility tab](https://github.com/juanitogan/rbxit/blob/master/wiki-images/CSTORM.CompatibilityTab.png)
 
