@@ -14,16 +14,6 @@
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
 - :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update (from any folder).  (Optional because some players are not a fan of the game changes in this update.)
-- :small_blue_diamond: _Very optional._  Set the compatibility mode for `CSTORM.EXE` to:
-  - [x] Run in 640 x 480 screen resolution
-  - But, why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  (Well, it can't do 1366&nbsp;x&nbsp;768 for some reason :-1: the size of a standard wide-screen monitor.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768 [see next bullet].)  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
-    - Run in windowed mode and maximize the window before launching a mission (risky because only certain window sizes will render correctly):
-      - [ ] Game always fills entire screen
-        - [x] _Use extra screen real-estate for battle terrain_
-    - Run in full-screen mode:
-      - [x] Game always fills entire screen
-        - [x] Use extra screen real-estate for battle terrain
-  - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].  (The latest Win7 Patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 - :white_check_mark: Download and run the RBXIT Win7 Patch from your `CSTORM` folder.
 - :warning: **Note to Windows 7 users:** It has become apparent that not all of the compatibility settings installed by this patch are effective in Windows 7 (and probably Windows Vista as well).  Until I can find the cause and fix for this, the current workaround is to still install the patch but to also launch the game with [DxWnd](https://sourceforge.net/projects/dxwnd/).  **This workaround appears to only be working for 64-bit Windows 7 and not 32-bit Windows 7.**  My apologies for this inconvenience and I hope to correct this once I get a working Windows 7 test setup.  The minimum DxWnd settings needed to run CS with good color are still being debated but give these a try (from default):
   - Main >> Name: CyberStorm
@@ -33,6 +23,16 @@
     - Input >> Cursor handling >> uncheck: [_] Correct mouse position
   - To fix the color and/or video issues:
     - Video >> Initial virtual color setting >> try: 8 BPP, or 16 BPP, or ??? something else on this tab
+- :small_blue_diamond: _Very optional._  After making sure the patch is working, set the compatibility mode for `CSTORM.EXE` to:
+  - [x] Run in 640 x 480 screen resolution
+  - But, why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  (Well, it can't do 1366&nbsp;x&nbsp;768 for some reason :-1: the size of a standard wide-screen monitor.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768 [see next bullet].)  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
+    - Run in windowed mode and maximize the window before launching a mission (risky because only certain window sizes will render correctly):
+      - [ ] Game always fills entire screen
+        - [x] _Use extra screen real-estate for battle terrain_
+    - Run in full-screen mode:
+      - [x] Game always fills entire screen
+        - [x] Use extra screen real-estate for battle terrain
+  - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].  (The latest Win7 Patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 
 #### Sierra Updates
 
@@ -66,11 +66,43 @@ Thank you to Hybrid for finding the DxWnd workaround for Windows 7.
 
 :point_right::point_right::point_right: Please uses the [Issues](https://github.com/juanitogan/rbxit/issues) feature on GitHub (findable at the top of this page) for reporting issues.  It should work much better here than trying to converse on my Wordpress blog or YouTube.
 
+Also, please report Windows version and 32 or 64 bit.  Copying in any error text from the DOS install window would also be helpful.
+
 #### First, The Obvious
 
 The patch must run from the same folder as CSTORM.EXE.  If you aren't technical enough to understand this then please find someone near you to help you.
 
-#### Save/Load Crashing
+#### Second, Did the Patch Finish Successfully?
+
+Many people ignore the messages in the DOS patch window and simply complain that the game isn't working without any further detail.  Don't be one of these people.
+
+If you read the bottom few lines of the DOS window, it's usually not hard to tell if it completed successfully or not.  Note, however, that I did not take time to build too much smarts into the installer, so if you run it successfully once, it will fail each time after that unless you have recopied the RBX files from the CD.  This is normal.
+
+Some of the known error messages (not a complete list):
+
+    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    !!! Error during audio file patching                      !!!
+    !!! Maybe already patched, wrong region, or unknown print !!!
+    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+See the _Random Crashing After Start_ section below for more details on file specs and why or why not you may be getting this message.  (more to come)
+
+    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    !!! Error during file copying !!!
+    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Doubtful anyone will ever see this one.  If you do, check permissions on the CSTORM folder and such things.  This means at least one of the 5 files the patch adds to CSTORM (listed in _Random Crashing After Start_) failed to copy into the CSTORM folder from the temp SFX location.
+
+    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    !!! Error during compatibility database install   !!!
+    !!! Please report any message seen above          !!!
+    !!! Perhaps sdbinst.exe does not exist on this OS !!!
+    !!!   or it was blocked from executing            !!!
+    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+I don't have much to say yet on what may cause this message other than what it already says.  Unlikely it will be seen.
+
+#### Save/Load Still Crashing After Patching
 
 The most common [and understandable] situation here relates to one of the notes at the top of the Game Install instructions.  If you have messed with the compatibility settings for CSTORM.EXE before applying this patch, you _may_ be in for a world of hurt.  In the ideal world, this should not be a problem, just turn them back off and you should be good to go.  I have, however, experienced inexplicable behavior on occasion where turning these settings back off does not return CSTORM.EXE to default behavior.  I have also heard reports of this from others.  Yet, if you persist with the mantra mentioned above "clean, reboot, clean again, reboot" you _should_ recover.  If you also toyed with the "Change settings for all users" button, clean those setting out as well if you can -- that is, clean with the same button.  Some have given up and are never heard from again (one person decided his machine was too powerful :no_mouth:... whatever).  Those who persist have succeeded (unless you're on Windows 7, then that's another story as noted above under both Game Install and Outstanding Issues).
 
@@ -88,7 +120,16 @@ Conversely, running this will redo this part of the patch (without needing to re
 
     CSTORM-Compatibility-Set.bat
 
-##### Save/Load Crashing on Windows 7
+My latest recovery theory for correcting from compatibility issues after a successful patch install:
+
+1. Run `CSTORM-Compatibility-Unset.bat`
+2. Clean out the compatibility tab settings
+3. Reboot
+4. Make sure the compatibility tab settings are still clean, otherwise, goto step 2
+5. Run `CSTORM-Compatibility-Set.bat`
+6. Run `CSTORM.EXE` and good luck!
+
+##### Save/Load Still Crashing on Windows 7
 
 As mentioned earlier, Windows 7 is still an outstanding case to fix.  In theory, the patch contains settings that are valid back to Windows 7 and, possibly, Windows Vista.  Yet, in practice, this theory seems to have failed.  I am working on getting a Windows 7 test setup to work on this issue.  In the meantime, 64-bit Windows 7 has the DxWnd workaround described in Game Install.  32-bit Windows 7 is still out of luck.  (Audio crashing should be fixed on all Windows versions.)
 
@@ -130,7 +171,7 @@ The patch also adds these files to the CSTORM folder:
     CSTORM-Compatibility-Set.bat
     CSTORM-Compatibility-Unset.bat
     CyberStorm1AppCompatibilityDB.sdb
-    SetRes.ps1`
+    SetRes.ps1
 
 If they are missing then the patch didn't finish for some reason.  Try again and copy and report any errors you see in the DOS window.
 
