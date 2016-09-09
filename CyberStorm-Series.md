@@ -37,9 +37,9 @@
 
 #### RBXIT Win7 Patches
 
-:white_check_mark: v1.0 and v1.1 **(USA copies)**: [CyberStorm-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r3/CyberStorm-10-11-Win7fix.r3.exe)
+:white_check_mark: v1.0 and v1.1 **(USA copies)**: [CyberStorm-10-11-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/all.r1/CyberStorm-10-11-Win7fix.r4.exe)
 
-:white_check_mark: v1.0 and v1.1 **(Europe copies)**: [CyberStorm-10-11-Win7fix.r3.eu.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.cyberstorm-10-11.r3.eu/CyberStorm-10-11-Win7fix.r3.eu.exe)
+:white_check_mark: v1.0 and v1.1 **(Europe copies)**: [CyberStorm-10-11-Win7fix.r4.eu.exe](https://github.com/juanitogan/rbxit/releases/download/all.r1/CyberStorm-10-11-Win7fix.r4.eu.exe)
 
 #### Homebrew Mods
 
