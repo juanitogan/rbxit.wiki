@@ -19,7 +19,7 @@
 
 #### RBXIT Win7 Patches
 
-:white_check_mark: v1.0 and v1.1: [3DUltraMiniGolf-10-11-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-10-11.r1/3DUltraMiniGolf-10-11-Win7fix.exe)
+:white_check_mark: v1.0 and v1.1: [3DUltraMiniGolf-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/all.r1/3DUltraMiniGolf-10-11-Win7fix.r2.exe)
 
 #### Outstanding Issues
 
@@ -48,7 +48,7 @@
 
 #### RBXIT Win7 Patches
 
-:white_check_mark: v2.0: [3DUltraMiniGolfDeluxe-20-Win7fix.exe](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-20.r1/3DUltraMiniGolfDeluxe-20-Win7fix.exe)
+:white_check_mark: v2.0: [3DUltraMiniGolfDeluxe-20-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/all.r1/3DUltraMiniGolfDeluxe-20-Win7fix.r2.exe)
 
 #### Outstanding Issues
 
