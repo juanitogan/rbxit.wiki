@@ -90,7 +90,7 @@ Conversely, running this will redo this part of the patch (without needing to re
 
 ##### Save/Load Crashing on Windows 7
 
-As mentioned earlier, Windows 7 is still an outstanding case to fix.  In theory, the patch contains settings that are valid back to Windows 7 and, possibly, Windows Vista.  Yet, in practice, this theory has failed.  I am working on getting a Windows 7 test setup to work on this issue.  In the meantime, 64-bit Windows 7 has the DxWnd workaround described in Game Install.  32-bit Windows 7 is still out of luck.  Audio crashing should be fixed on all later Windows versions.
+As mentioned earlier, Windows 7 is still an outstanding case to fix.  In theory, the patch contains settings that are valid back to Windows 7 and, possibly, Windows Vista.  Yet, in practice, this theory seems to have failed.  I am working on getting a Windows 7 test setup to work on this issue.  In the meantime, 64-bit Windows 7 has the DxWnd workaround described in Game Install.  32-bit Windows 7 is still out of luck.  (Audio crashing should be fixed on all Windows versions.)
 
 #### Random Crashing After Start
 
