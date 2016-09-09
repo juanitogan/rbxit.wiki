@@ -96,6 +96,8 @@ As mentioned earlier, Windows 7 is still an outstanding case to fix.  In theory,
 
 All crashing after game start that I have seen -- either right away after the intro AVI, or later in the menus or in a game -- are due to an audio-decoder bug.  This was the first fix I made and this is why some of the RBX files are patched.  I simply re-encoded the audio to the more stable (but bulkier) format.
 
+Please be aware that some machines are **much** more prone to this crash than others.  Yet, even on a seemingly stable machine, without this patch, I can get it to crash on this bug if I poke it long enough.  Thus, always use this audio fix -- even if you think you don't need it.  In the grand scheme of things, this is an extremely stable mod.
+
 Before the patch runs, these are the relevant file specs (file size and not "size on disk"):
 
     USA copies
