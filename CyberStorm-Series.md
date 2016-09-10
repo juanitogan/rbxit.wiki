@@ -78,20 +78,28 @@ Many people ignore the messages in the DOS patch window and simply complain that
 
 If you read the bottom few lines of the DOS window, it's usually not hard to tell if it completed successfully or not.  Note, however, that I did not take time to build too much smarts into the installer, so if you run it successfully once, it will fail each time after that unless you have recopied the RBX files from the CD.  This is normal.
 
-Some of the known error messages (not a complete list):
+Below are the three exit error messages created by the patch's script.  What needs to be reported, however, are the messages before these -- the messages output by the tools that triggered the error.
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error during audio file patching                      !!!
     !!! Maybe already patched, wrong region, or unknown print !!!
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-See the _Random Crashing After Start_ section below for more details on file specs and why or why not you may be getting this message.  (more to come)
+Regarding the above message, see the _Random Crashing After Start_ section below for more details on file specs and why or why not you may be getting this message.  It could be any of the reasons the message indicates.  The most common is that you have run the patch a second time when you didn't need to and the files are already patched.  This message is typically preceded with a message like this:
+
+    xdelta3: source C:\Games\Sierra\CSTORM\CYBDATA2.RBX source size 20.1 MiB [21107994] blksize 64.0 MiB window 64.0 MiB
+    xdelta3: 0: in 941 B: out 8.00 MiB: total in 941 B: out 8.00 MiB: 347 ms
+    xdelta3: target window checksum mismatch: XD3_INVALID_INPUT
+    xdelta3: normally this indicates that the source file is incorrect
+    xdelta3: please verify the source file with sha1sum or equivalent
+
+Other causes are choosing the right patcher (USA vs Europe) or, possibly, you have another unknown print.  If other prints are indeed found, I will hopefully work up a universal patcher.
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error during file copying !!!
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-Doubtful anyone will ever see this one.  If you do, check permissions on the CSTORM folder and such things.  This means at least one of the 5 files the patch adds to CSTORM (listed in _Random Crashing After Start_) failed to copy into the CSTORM folder from the temp SFX location.
+Regarding the above message, it is doubtful anyone will ever see this one.  If you do, check permissions on the CSTORM folder and such things.  This means at least one of the 5 files the patch adds to CSTORM (listed in _Random Crashing After Start_) failed to copy into the CSTORM folder from the temp SFX location.
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error during compatibility database install   !!!
@@ -100,7 +108,7 @@ Doubtful anyone will ever see this one.  If you do, check permissions on the CST
     !!!   or it was blocked from executing            !!!
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-I don't have much to say yet on what may cause this message other than what it already says.  Unlikely it will be seen.
+Regarding the above message, I don't have much to say yet on what may cause such an error other than what it already says.  Unlikely it will be seen.
 
 #### Save/Load Still Crashing After Patching
 
@@ -161,7 +169,7 @@ After the patch, they should now be:
     CYBDATA3.rbx,  35,168,363 bytes, <patch date>
     CYBDATA4.rbx, 171,410,526 bytes, <patch date>
 
-Report any differences.  Report also, if you see any CYBDATA*.WIN7FIX files left behind.
+Report any differences (there are rumors of something beside these known USA and Europe copies).  Report also, if you see any CYBDATA*.WIN7FIX files left behind.
 
 If the above RBX files appear to be correctly patched and you are still experiencing crashing, report it.
 
