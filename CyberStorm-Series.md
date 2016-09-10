@@ -64,7 +64,7 @@ Thank you to Hybrid for finding the DxWnd workaround for Windows 7.
 
 ### MissionForce: CyberStorm - Troubleshooting
 
-:point_right::point_right::point_right: Please uses the [Issues](https://github.com/juanitogan/rbxit/issues) feature on GitHub (findable at the top of this page) for reporting issues.  It should work much better here than trying to converse on my Wordpress blog or YouTube.
+:point_right::point_right::point_right: Please use the [Issues](https://github.com/juanitogan/rbxit/issues) feature on GitHub (findable at the top of this page) for reporting issues.  It should work much better here than trying to converse on my Wordpress blog or YouTube.
 
 Also, please report Windows version and 32 or 64 bit.  Copying in any error text from the DOS install window would also be helpful.
 
@@ -75,6 +75,14 @@ The patch must run from the same folder as CSTORM.EXE.  If you aren't technical 
 #### Second, Did the Patch Finish Successfully?
 
 Many people ignore the messages in the DOS patch window and simply complain that the game isn't working without any further detail.  Don't be one of these people.
+
+This is what patch failure looks like:
+
+![Patch error screenshot](https://github.com/juanitogan/rbxit/blob/master/wiki-images/CSTORM.PatchError.png)
+
+This is what patch success looks like:
+
+![Patch success screenshot](https://github.com/juanitogan/rbxit/blob/master/wiki-images/CSTORM.PatchSuccess.png)
 
 If you read the bottom few lines of the DOS window, it's usually not hard to tell if it completed successfully or not.  Note, however, that I did not take time to build too much smarts into the installer, so if you run it successfully once, it will fail each time after that unless you have recopied the RBX files from the CD.  This is normal.
 
@@ -187,7 +195,7 @@ If they are missing then the patch didn't finish for some reason.  Try again and
 
 Unless you need 640x480 for personal reasons, if you aren't filling the screen like this...
 
-![MissionForce: CyberStorm 1924x1084 screenshot](https://github.com/juanitogan/rbxit/blob/master/wiki-images/CSTORM.1924x1084.Screenshot.png)
+![CyberStorm 1924x1084 screenshot](https://github.com/juanitogan/rbxit/blob/master/wiki-images/CSTORM.1924x1084.Screenshot.png)
 
 ... you are missing out.
 
