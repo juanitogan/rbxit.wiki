@@ -60,6 +60,8 @@ Thank you to Carel de Bruin for helping to get the Europe patch built and tested
 
 Thank you to Hybrid for finding the DxWnd workaround for Windows 7.
 
+Thank you to Khell for reporting my 32-bit mistake and testing the fix.
+
 ----
 
 ### MissionForce: CyberStorm - Troubleshooting
@@ -72,7 +74,7 @@ Also, please report Windows version and 32 or 64 bit.  Copying in any error text
 
 The patch must run from the same folder as CSTORM.EXE.  If you aren't technical enough to understand this then please find someone near you to help you.
 
-#### Second, Did the Patch Finish Successfully?
+#### Second, Did the patch finish successfully?
 
 Many people ignore the messages in the DOS patch window and simply complain that the game isn't working without any further detail.  Don't be one of these people.
 
@@ -86,7 +88,7 @@ This is what patch success looks like:
 
 If you read the bottom few lines of the DOS window, it's usually not hard to tell if it completed successfully or not.  Note, however, that I did not take time to build too much smarts into the installer, so if you run it successfully once, it will fail each time after that unless you have recopied the RBX files from the CD.  This is normal.
 
-Below are the three exit error messages created by the patch's script.  What needs to be reported, however, are the messages before these -- the messages output by the tools that triggered the error.
+Below are the three exit error messages created by the patch's script.  What needs to be reported, however, are the messages before these -- that is, report the messages output by the tools that triggered the error.
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error during audio file patching                      !!!
@@ -101,7 +103,7 @@ Regarding the above message, see the _Random Crashing After Start_ section below
     xdelta3: normally this indicates that the source file is incorrect
     xdelta3: please verify the source file with sha1sum or equivalent
 
-Other causes are choosing the right patcher (USA vs Europe) or, possibly, you have another unknown print.  If other prints are indeed found, I will hopefully work up a universal patcher.
+Other causes are not choosing the right patcher (USA vs Europe) or, possibly, you have another unknown print.  If other prints are indeed found, I will hopefully work up a universal patcher.
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error during file copying !!!
@@ -136,7 +138,7 @@ Conversely, running this will redo this part of the patch (without needing to re
 
     CSTORM-Compatibility-Set.bat
 
-My latest recovery theory for correcting from compatibility issues after a successful patch install:
+:boom: My latest recovery ***theory*** for correcting from compatibility issues after a successful patch install:
 
 1. Run `CSTORM-Compatibility-Unset.bat`
 2. Clean out the compatibility tab settings
@@ -147,7 +149,7 @@ My latest recovery theory for correcting from compatibility issues after a succe
 
 ##### Save/Load Still Crashing on Windows 7
 
-As mentioned earlier, Windows 7 is still an outstanding case to fix.  In theory, the patch contains settings that are valid back to Windows 7 and, possibly, Windows Vista.  Yet, in practice, this theory seems to have failed.  I am working on getting a Windows 7 test setup to work on this issue.  In the meantime, 64-bit Windows 7 has the DxWnd workaround described in Game Install.  32-bit Windows 7 is still out of luck.  (Audio crashing should be fixed on all Windows versions.)
+As mentioned earlier, Windows 7 is still an outstanding case to fix.  In theory, the patch contains settings that are valid back to Windows 7 and, possibly, Windows Vista.  Yet, in practice, this theory seems to have failed.  I am working on acquiring a Windows 7 test machine to explore this issue.  In the meantime, 64-bit Windows 7 has the DxWnd workaround described in Game Install.  32-bit Windows 7 is still out of luck.  (Audio crashing should be fixed on all Windows versions.)
 
 #### Random Crashing After Start
 
@@ -169,13 +171,15 @@ Before the patch runs, these are the relevant file specs (file size and not "siz
     CYBDATA3.RBX,  16,805,969 bytes, 8/28/1996 ‏‎8:40:12 AM
     CYBDATA4.RBX, 165,223,668 bytes, 8/28/1996 ‏‎8:55:06 AM
 
+(Times are in EST [UTC-5:00], adjust for your time zone.)
+
 After the patch, they should now be:
 
     USA and Europe copies
     ------------------------------------------------------
-    CYBDATA2.rbx,  21,107,994 bytes, <patch date>
-    CYBDATA3.rbx,  35,168,363 bytes, <patch date>
-    CYBDATA4.rbx, 171,410,526 bytes, <patch date>
+    CYBDATA2.rbx,  21,107,994 bytes, <patch run date>
+    CYBDATA3.rbx,  35,168,363 bytes, <patch run date>
+    CYBDATA4.rbx, 171,410,526 bytes, <patch run date>
 
 Report any differences (there are rumors of something beside these known USA and Europe copies).  Report also, if you see any CYBDATA*.WIN7FIX files left behind.
 
@@ -203,10 +207,12 @@ Read the Game Install instructions again.
 
 ----
 
-### [CyberStorm 2: Corporate Wars](https://en.wikipedia.org/wiki/CyberStorm_2:_Corporate_Wars)
+### ![CyberStorm 2: Corporate Wars icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm2.png) [CyberStorm 2: Corporate Wars](https://en.wikipedia.org/wiki/CyberStorm_2:_Corporate_Wars)
 
-_on the way_
+_on the way ???_
+
+Update: The 1.01 version from Sierra seems stable (1.0 runs animation and play too quickly) -- I may create a 32-bit patcher for it... and patch the audio anyway.  Not sure yet where to go with it.
 
 #### Sierra Updates
 
-v1.0 to v1.0.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html) (Appears to be a 16-bit patch program. Cannot run on a 64-bit OS.)
+v1.0 to v1.01: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html) (Appears to be a 16-bit patch program. Cannot run on a 64-bit OS.)
