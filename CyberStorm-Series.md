@@ -1,14 +1,14 @@
-### ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png) [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
+## ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png) [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
 
-**Due to great demand for fixes to this beloved game -- and its lengthy troubleshooting section -- _MissionForce: CyberStorm_ has been promoted to its own page here:**
+**Due to great demand for fixes to this beloved game -- and the lengthy troubleshooting section I've written -- _MissionForce: CyberStorm_ has been promoted to its own page here:**
 
-## :boom: [[CyberStorm 1]] :boom:
+## [[:boom: CyberStorm 1 :boom:|CyberStorm 1]]
 
 ----
 
-### ![CyberStorm 2: Corporate Wars icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm2.png) [CyberStorm 2: Corporate Wars](https://en.wikipedia.org/wiki/CyberStorm_2:_Corporate_Wars)
+## ![CyberStorm 2: Corporate Wars icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm2.png) [CyberStorm 2: Corporate Wars](https://en.wikipedia.org/wiki/CyberStorm_2:_Corporate_Wars)
 
-#### Game Install
+### Game Install
 
 - :white_check_mark: Copy the `Storm` folder from the CD to your hard drive.
   - :warning: Don't create a path with a space in it or else the AVI videos will not play.
@@ -16,17 +16,17 @@
 - :white_check_mark: Download and run one of the v1.01 patchers (Sierra's or mine) from your `Storm` folder.  This patch fixes the fast-animation/fast-game-play issues -- that herc is supposed to hovering and not vibrating!
 - :information_source: No compatibility settings needed on `Storm.exe` (as tested on Windows 7 and 10).
 
-#### Sierra Updates
+### Sierra Updates
 
 :x: v1.0 to v1.01 (16-bit program for Windows XP and earlier): [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html)
 
 :white_check_mark: v1.0 to v1.01 (my own 32-bit version of Sierra's patch): [CyberStorm2-101-Patch.exe](https://github.com/juanitogan/rbxit/releases/download/cs2.patch.r1/CyberStorm2-101-Patch.exe)
 
-#### RBXIT Win7 Patches
+### RBXIT Win7 Patches
 
 _(none needed)_ :+1:
 
-#### Outstanding Issues
+### Outstanding Issues
 
 - Network gaming not yet tested.  See [[CyberStorm 1|CyberStorm 1#game-install]] for possible hints.
 - The audio data in this game indicates that it should need the same audio fixes I applied to MiniGolf and CS1 and, yet, I cannot get the game to crash due to this audio issue.  If you find any mysterious repeatable crash, report it and I'll try to see if it is related to this audio issue... in which case, I'll fix it.
