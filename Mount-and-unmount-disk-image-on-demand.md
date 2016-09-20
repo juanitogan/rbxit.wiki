@@ -1,7 +1,7 @@
-Here's how to mount and unmount an image in the current folder from a command/batch file without loading anything extra onto Windows 7+:
+Here's how to mount and unmount an image in the current folder from a command/batch file without loading anything extra onto Windows 7 and higher:
 ```
 PowerShell Mount-DiskImage \"%CD%\image.iso\"
 notepad
 PowerShell Dismount-DiskImage \"%CD%\image.iso\"
 ```
-Replace "image.iso" and "notepad" with whatever is needed.  (The path must be quoted in case of spaces in it and the quotes must be escaped with a backwack to be passed to PowerShell.)
+Replace `image.iso` and `notepad` with whatever is needed (such as your game ISO and game EXE).  The path must be quoted in case of spaces in it and the quotes must be escaped with a backwack to be passed to PowerShell.
