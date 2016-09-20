@@ -95,7 +95,7 @@ Below are the three exit error messages created by the patch's script.  What nee
     !!! Maybe already patched, wrong region, or unknown print !!!
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-Regarding the above message, see the _Random Crashing After Start_ section below for more details on file specs and why or why not you may be getting this message.  It could be any of the reasons the message indicates.  The most common is that you have run the patch a second time when you didn't need to and the files are already patched.  This message is typically preceded with a message like this:
+Regarding the above message, see the [[Random Crashing After Start|CyberStorm 1#random-crashing-after-start]] section below for more details on file specs and why or why not you may be getting this message.  It could be any of the reasons the message indicates.  The most common is that you have run the patch a second time when you didn't need to and the files are already patched.  This message is typically preceded with a message like this:
 
     xdelta3: source C:\Games\Sierra\CSTORM\CYBDATA2.RBX source size 20.1 MiB [21107994] blksize 64.0 MiB window 64.0 MiB
     xdelta3: 0: in 941 B: out 8.00 MiB: total in 941 B: out 8.00 MiB: 347 ms
@@ -109,7 +109,7 @@ Other causes are not choosing the right patcher (USA vs Europe) or, possibly, yo
     !!! Error during file copying !!!
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-Regarding the above message, it is doubtful anyone will ever see this one.  If you do, check permissions on the CSTORM folder and such things.  This means at least one of the 5 files the patch adds to CSTORM (listed in _Random Crashing After Start_) failed to copy into the CSTORM folder from the temp SFX location.
+Regarding the above message, it is doubtful anyone will ever see this one.  If you do, check permissions on the CSTORM folder and such things.  This means at least one of the 5 files the patch adds to CSTORM (listed in [[Random Crashing After Start|CyberStorm 1#random-crashing-after-start]] below) failed to copy into the CSTORM folder from the temp SFX location.
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error during compatibility database install   !!!
@@ -203,7 +203,7 @@ Unless you need 640x480 for personal reasons, if you aren't filling the screen l
 
 ... you are missing out.
 
-Read the Game Install instructions again.
+Read the [[Game Install|CyberStorm 1#game-install]] instructions again.
 
 ----
 
