@@ -43,11 +43,16 @@ You ready for this?...  Really??
 
 #### Sierra Updates
 
-**NOTE: There are no official Sierra updates for EarthSiege 2.**
+There are no official Sierra updates for EarthSiege 2.
 
-:x: EarthSeige II Compatibility Patch **(3rd party red :fish:, ignore it)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html) (This appears to be specific to the following 3rd party installer.  It can't find ES2 even when installed from the CD with Sierra's installer.  Also, by digging through the file, it appears to essentially do what my `ES-Compatibility-Set.bat` does.)
+#### Third-party Tools
 
-:x: EarthSeige II Installer **(currently not available)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
+:x: EarthSiege II Compatibility Patch **(red :fish:)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
+- This _appears_ to be specific to the 3rd-party installer listed next.  It can't find ES2 even when installed from the CD with Sierra's installer.  Also, by digging through the file, it appears to essentially do what my `ES-Compatibility-Set.bat` does.
+
+:x: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
+- I keep wondering why you can't find this listed on the same page as the above compatibility patch... or even on the ES2 help page.
+- Anyhow, I suppose I did all this work of providing an alternative to this installer because I wanted to make something simpler, lower level, more future proof, and more flexible to changes to the compatibility settings.
 
 #### RBXIT Win7 Tools
 
@@ -62,11 +67,11 @@ _(n/a)_
 - You can crash the game menu (`VSHELL.EXE`) every time by starting a new game, go to Mission, wait or click through the videos, then keep moving the mouse around while the "Alpha Sector" splash screen is trying load.  This goes back to at least Windows XP and I suspect it goes back all the way.  There is probably and old Windows programmer out there that know exactly what this means but the odds are astronomical that they'll ever read this.  Patient: "It hurts when I do this."  Doctor: "Then don't do that."
 - The demo feature is broken... as are the other "tape" playback features (if they exists, don't know, haven't tried).  If you're lucky, you might get through a demo without crashing `DBSIM.EXE`.  Playing with the compatibility settings can bring some stability and normal play speed here... but at the cost of bringing jerkiness to the game play.  Which would you rather have?  Perhaps someday I'll dig into ACT and DxWnd and find ES2's world peace settings... but I've go so many other things to fix first.
 - Similar to the clock problems with demo, other automated cameras and/or movement run too fast, such as when you hit F12 to open the Preferences menu in game and the camera around your herc spins way too fast.
-- Music?  What about music?  Oh, that!  Hi-Rez Studios only provides an ISO of the game.  ISOs do include the CD-Extra audio tracks.  That would require an image of the CD.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages had such a tool (installer) at one time but it comes and goes from the site to due issues with various flavors of Windows (which is a big reason why I've written batch files here and not user-friendly installers -- this low-level stuff is pretty longitudinally durable).
-  - If you have the CD and want to fiddle with trying to play the music from it in-game, try changing the first line of `DATA\drive.cfg` to your CD drive.  For example:
+- Music?  What about music?  Oh, that!  Hi-Rez Studios only provides an ISO of the game.  ISOs do include the CD-Extra audio tracks.  That would require an image of the CD.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages has an installer that can do this ripping for you.  See above under [[Third-party Tools|Metaltech Series#third-party-tools]] in case you missed it.  I haven't tried it yet.  Aside from that...
+  - If you have the CD and want to fiddle with trying to play the music from the CD in-game, try changing the first line of `DATA\drive.cfg` to your CD drive.  For example:
     - `D:`
     - `C:\Games\Sierra\ES2`
   - And/Or, copy the SIERRA.INF file from your CD to your ES2 folder and add these two lines to the bottom (though I bet they only apply to the installer and not anything the game references):
     - `[Misc]`
     - `SourceDir=D:\`
-  - If you want to try ripping it, try digging through [The Sierra Help Pages forum](http://www.sierrahelp.com/forums/) to figure out where to place the tracks.
+  - If you want to try ripping it, examine what the installer from The Sierra Help Pages does and try duplicating it.
