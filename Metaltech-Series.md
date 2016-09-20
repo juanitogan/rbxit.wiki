@@ -17,10 +17,12 @@ You ready for this?...  Really??
 - :white_check_mark: Run the `CopyFromCDToHere.bat` batch command file from the command line or by clicking on it.
   - When prompted, enter the letter of your drive with the game CD or the mounted ISO.
   - As the name of the file implies, this will then copy all the needed game files from your CD into the current folder.  It will also create a couple of needed configuration files in the `DATA` folder.
-- :large_blue_diamond: _Optional_  If you want to change the language the help system loads, edit `DATA\language.cfg` and change the `E` (for English) to an `F` or `G` (for French or German).
-- :white_check_mark: Run the `ES-Compatibility-Set.bat` batch command file from the command line or by clicking on it.  This sets the following compatibility settings in the Windows Registry for `ES.EXE`, `VSHELL.EXE`, and `DBSIM.EXE`:
-  - `EmulateJoystick` - only required for joystick use
-  - `GlobalMemoryStatusLie` - various systems show a memory error at various times
+- :large_blue_diamond: _Optional._  If you want to change the language the help system loads, edit `DATA\language.cfg` and change the `E` (for English) to an `F` or `G` (for French or German).
+- :white_check_mark: Run the `ES-Compatibility-Set.bat` batch command file from the command line or by clicking on it.
+  - This sets the following compatibility settings in the Windows Registry for `ES.EXE`, `VSHELL.EXE`, and `DBSIM.EXE`:
+    - `EmulateJoystick` - only required for joystick use
+    - `GlobalMemoryStatusLie` - various systems show a memory error at various times
+  - This info comes from [this thread](http://www.ntcompatible.com/compatdb/details/earthsiege_2_windows.html).
 - :large_blue_diamond: _Optional._  After making sure the game is working, set the compatibility mode for `ES.EXE` to:
   - [x] Reduced color mode: `[8-bit (256) color___|v]`
   - I could have set this with `ES-Compatibility-Set.bat` but chose not to because the video on some systems (Windows XP, for example) looks better without it.  Try it both ways and see what you think.  If you don't set this, you get a nag message that you will miss out on the best performance. :confounded:   Not a problem on modern systems. :smile_cat:  Sometimes, 256 color must be set to see some 256-color animations, but I have noticed no such quirks in this game.  (Video looks good either way on Windows 10, so you might as well set this to get rid of the nag message.)
@@ -76,3 +78,15 @@ _(n/a)_
     - `SourceDir=D:\`
   - If you want to try ripping it, examine what the installer from The Sierra Help Pages does and try duplicating it.
 - No help system under Windows 10 (as addressed under Game Install above).
+
+### Extraordinarily Useless Information
+
+- `CopyFromCDToHere.bat`, for the sake of being similar to Sierra's installer, copies the following unneeded files (in regards to later Windows versions).  Remove at your own risk.
+  - `BWCC32.DLL` - there is a weak reference to this one so maybe keep it around
+  - `HMIDRV.WIN`
+  - `HMIMDRV.WIN`
+  - `SOSLIB.INI`
+  - `SOSLIBS3.DLL`
+- There are some other useless files in the subfolders but I didn't bother getting that picky.
+- The `ES2_*.*` files are configurations for old Thrustmaster flightsticks.  You can dump them if you don't know what they are.
+- Do not copy DDRAW.DLL to a post-Windows-95 system (or even to some Windows 95 installs).  It will keep the game from working in later DirectX installs.
