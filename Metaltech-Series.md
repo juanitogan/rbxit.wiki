@@ -4,7 +4,7 @@
 
 You ready for this?...  Really??
 
-- :white_check_mark: Download a free copy of the game from Hi-Rez Studios, the current property owners of the TRIBES universe.  This is totally legit! :+1:
+- :white_check_mark: Download a **free copy** of the game from Hi-Rez Studios, the current property owners of the TRIBES universe. :+1:
   - 7-ish free TRIBES games here: www.tribesuniverse.com
   - Don't forget the quick reference card and/or manual at one of these locations:
     - [SierraGamers](http://www.sierragamers.com/aspx/Blob2/BlobPage.aspx?msgid=660487)
