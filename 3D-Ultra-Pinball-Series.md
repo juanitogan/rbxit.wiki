@@ -50,7 +50,7 @@ _coming soon_
 - :large_blue_diamond: _Optional._ :+1:  Download (linked below) and run Sierra's v1.0.1 update (from any folder).
 - :large_blue_diamond: _Optional._  If you want to see the intro video and the Pinball Vault videos, you need to install an Indeo 5 video codec.  The installer on the CD will likely not work on later systems.
   - [[Indeo Video codec install]]
-  - (I tried re-encoding the AVIs but it seems the game wants to load them from the CD.  Hint, in case someone finds an _easy_ way around this: `ffmpeg -i Intro.old.avi -vcodec h264 -acodec aac Intro.avi`)
+  - (I tried re-encoding the AVIs but it seems the game wants to load them from the CD.  Hint, in case someone finds an _easy_ way around this: `ffmpeg -i Intro.old.avi -vcodec h264 -acodec aac Intro.avi` -- Scratch that, this is Video for Windows, not DirectShow, so this is your best [less than great] option among the old default VFW codecs that still work: `ffmpeg -i Intro.old.avi -vcodec cinepak -acodec copy Intro.avi`)
 - :large_blue_diamond: _Optional._ :+1:  Turn on 16-bit audio.
   - From in game: Main Menu >> Preferences >> Advanced >> Sound Quality.
 - :small_blue_diamond: _Very optional._  Turn on windowed mode (to get around errors when exiting the game).
