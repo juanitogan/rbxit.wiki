@@ -75,3 +75,4 @@ _(n/a)_
     - `[Misc]`
     - `SourceDir=D:\`
   - If you want to try ripping it, examine what the installer from The Sierra Help Pages does and try duplicating it.
+- No help system under Windows 10 (as addressed under Game Install above).
