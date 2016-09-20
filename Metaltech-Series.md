@@ -34,10 +34,10 @@ You ready for this?...  Really??
 - :large_blue_diamond: _Optional._  If the help program does not load (and it likely will not on Window Vi [that's my personal made-up joke... get it?... guess not] and later) try using one of the `WinHlp32.exe` installers from Microsoft.  Attempting to open the help system in-game should take you to the appropriate MS page but, if it does not, [look here](https://support.microsoft.com/en-us/kb/917607).  Currently, `WinHelp32.exe` installers are available for Windows Vista through Windows 8.1.  Windows 10 appears out of luck so far.
 - :small_blue_diamond: _Very optional._  The `SOUND.CFG` file has a setting for Multimedia (MME) versus DirectSound.  It claims MME is faster but DirectSound is more responsive.  I can't tell a difference on a modern system.  Maybe you can.
 - :large_blue_diamond: _Optional._  The default joystick setup favors flight sticks.  If you are using a dual-analog gamepad (such as a PS2-style controller) you will likely want to hit **F12** in the game to show the Preference menu (ignore the wacky pirouetting herc, showoff!), click Controls, and set the joystick as follows (for a land herc, not a flying herc):
-  - JOYSTICK: MOVEMENT
-  - THROTTLE: TURRET ELEVATION
-  - RUDDER: TURRET ROTATION
-  - HAT: VIEWS
+  - :black_small_square: JOYSTICK: MOVEMENT
+  - :black_small_square: THROTTLE: TURRET ELEVATION
+  - :black_small_square: RUDDER: TURRET ROTATION
+  - :black_small_square: HAT: VIEWS
   - No comment on flying herc settings.
   - There is also a `KEYJOY.CFG` file to mess with in the `DATA` folder... but considering the game writes a copy of it to the `TAPES` folder as well... um... good luck with that.
 
@@ -47,7 +47,7 @@ There are no official Sierra updates for EarthSiege 2.
 
 #### Third-party Tools
 
-:x: EarthSiege II Compatibility Patch **(red :fish:)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
+:x: EarthSiege II Compatibility Patch **(red :fish: ?)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
 - This _appears_ to be specific to the 3rd-party installer listed next.  It can't find ES2 even when installed from the CD with Sierra's installer.  Also, by digging through the file, it appears to essentially do what my `ES-Compatibility-Set.bat` does.
 
 :x: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
