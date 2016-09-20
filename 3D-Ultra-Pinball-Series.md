@@ -1,16 +1,16 @@
-### ![3D Ultra Pinball icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPinball.png) [3·D Ultra Pinball](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball) ([Outpost](https://en.wikipedia.org/wiki/Outpost_%28video_game%29))
+## ![3D Ultra Pinball icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPinball.png) [3·D Ultra Pinball](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball) ([Outpost](https://en.wikipedia.org/wiki/Outpost_%28video_game%29))
 
-#### Game Install
+### Game Install
 
 - :white_check_mark: Copy the `UPINBALL` folder from the CD to your hard drive.
 - :small_blue_diamond: _Very optional._  If you want to see the intro and finale videos (instead of just hear them) set the compatibility mode for `PINBALL.EXE` to:
   - [x] Run this program in compatibility mode for `Windows 98` (or earlier)
 
-#### RBXIT Win7 Patches
+### RBXIT Win7 Patches
 
 _(none needed)_ :+1:
 
-#### Outstanding Issues
+### Outstanding Issues
 
 - The background music (MIDI) gets stuck in really slooooow play at the start of the second table, _Mine_.  To work around it, keep music off or go to Preferences and toggle music off and back on.
 - At program launch, a message box pops up with: ":warning: Running SETUP first, will ensure optimum performance of this demo."  Select OK and ignore it.  The game runs just fine and not in a demo mode as far as I can tell.  (This should be an easy one to solve.  Probably just looking for a file somewhere.)
@@ -19,9 +19,9 @@ _(none needed)_ :+1:
 
 ----
 
-### ![3D Ultra Pinball: Creep Night icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPCreepNight.png) [3·D Ultra Pinball: Creep Night](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
+## ![3D Ultra Pinball: Creep Night icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPCreepNight.png) [3·D Ultra Pinball: Creep Night](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
-#### Game Install
+### Game Install
 
 :white_check_mark: WinXP +: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
 
@@ -29,21 +29,21 @@ _(none needed)_ :+1:
 
 ----
 
-### ![3D Ultra Pinball: The Lost Continent icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPTheLostContinent.png) [3·D Ultra Pinball: The Lost Continent](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
+## ![3D Ultra Pinball: The Lost Continent icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPTheLostContinent.png) [3·D Ultra Pinball: The Lost Continent](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
-_coming soon_
-
-----
-
-### ![3D Ultra Pinball: NASCAR icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPNASCAR.png) [3·D Ultra Pinball: NASCAR®](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
-
-_coming soon_
+_coming eventually_
 
 ----
 
-### ![3D Ultra Pinball: Thrillride icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPThrillride.png) [3·D Ultra Pinball: Thrillride](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
+## ![3D Ultra Pinball: NASCAR icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPNASCAR.png) [3·D Ultra Pinball: NASCAR®](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
-#### Game Install
+_coming eventually_
+
+----
+
+## ![3D Ultra Pinball: Thrillride icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPThrillride.png) [3·D Ultra Pinball: Thrillride](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
+
+### Game Install
 
 - :white_check_mark: Copy the `Thrillride` folder from the CD to your hard drive.
   - Note: The CD must be in the drive to verify and play the game.  This is not a cracks project so I can't help you there.  Albeit, because this project is about running old games on new machines, and because some new machines don't have CD drives, if you have the CD and another machine with a CD drive, [this application](http://sourceforge.net/projects/iso-creator-cs/) might be able to help you create a mountable virtual CD to help your situation.
@@ -58,14 +58,14 @@ _coming soon_
 - :small_blue_diamond: _Very optional._  Some dirt from the top menu can be seen in full-screen mode on Windows 10 (others?).  A small rectangle of pixels on the upper right outside of the game screen.   To get rid of it set the compatibility mode for `Pinball.exe` to:
   - [x] Run this program in compatibility mode for `Windows 8` (any version will do to change the look and feel of the top menu) 
 
-#### Sierra Updates
+### Sierra Updates
 
 :white_check_mark: v1.0 to v1.0.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
 
-#### RBXIT Win7 Patches
+### RBXIT Win7 Patches
 
 _(none needed)_ :+1:
 
-#### Outstanding Issues
+### Outstanding Issues
 
 - Two crash messages on Windows 10 (others?) when exiting from in full-screen mode.  We're exiting!  Not a big deal.  Run in windowed mode if you wan to get around them.
