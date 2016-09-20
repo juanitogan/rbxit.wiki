@@ -8,3 +8,5 @@ _(the X x's itself out)_
 ### ![3D Ultra Pinball icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPinball.png) [[3·D Ultra Pinball Series|3D Ultra Pinball Series]] (install info, no patches)
 
 ### ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png) [[CyberStorm Series]]
+
+### ![EarthSiege 2 icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.EarthSiege2.png) [[Metaltech Series]]
