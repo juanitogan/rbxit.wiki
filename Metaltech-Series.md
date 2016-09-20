@@ -22,7 +22,7 @@ You ready for this?...  Really??
   - This sets the following compatibility settings in the Windows Registry for `ES.EXE`, `VSHELL.EXE`, and `DBSIM.EXE`:
     - `EmulateJoystick` - only required for joystick use
     - `GlobalMemoryStatusLie` - various systems show a memory error at various times
-  - This info comes from [this thread](http://www.ntcompatible.com/compatdb/details/earthsiege_2_windows.html).
+  - These solutions come from [this thread](http://www.ntcompatible.com/compatdb/details/earthsiege_2_windows.html).
 - :large_blue_diamond: _Optional._  After making sure the game is working, set the compatibility mode for `ES.EXE` to:
   - [x] Reduced color mode: `[8-bit (256) color___|v]`
   - I could have set this with `ES-Compatibility-Set.bat` but chose not to because the video on some systems (Windows XP, for example) looks better without it.  Try it both ways and see what you think.  If you don't set this, you get a nag message that you will miss out on the best performance. :confounded:   Not a problem on modern systems. :smile_cat:  Sometimes, 256 color must be set to see some 256-color animations, but I have noticed no such quirks in this game.  (Video looks good either way on Windows 10, so you might as well set this to get rid of the nag message.)
