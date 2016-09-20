@@ -1,6 +1,6 @@
-### ![EarthSiege 2 icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.EarthSiege2.png) [EarthSiege 2](https://en.wikipedia.org/wiki/Earthsiege_2)
+## ![EarthSiege 2 icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.EarthSiege2.png) [EarthSiege 2](https://en.wikipedia.org/wiki/Earthsiege_2)
 
-#### Game Install
+### Game Install
 
 You ready for this?...  Really??
 
@@ -41,28 +41,28 @@ You ready for this?...  Really??
   - No comment on flying herc settings.
   - There is also a `KEYJOY.CFG` file to mess with in the `DATA` folder... but considering the game writes a copy of it to the `TAPES` folder as well... um... good luck with that.
 
-#### Sierra Updates
+### Sierra Updates
 
 There are no official Sierra updates for EarthSiege 2.
 
-#### Third-party Tools
+### Third-party Tools
 
-:x: EarthSiege II Compatibility Patch **(red :fish: ?)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
-- This _appears_ to be specific to the 3rd-party installer listed next.  It can't find ES2 even when installed from the CD with Sierra's installer.  Also, by digging through the file, it appears to essentially do what my `ES-Compatibility-Set.bat` does.
+:question: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
+- (I keep wondering why you can't find this listed on the same page as the compatibility patch below... or even on the ES2 help page.)
+- Anyhow, I suppose I did all this work of providing an alternative to this installer because I wanted to make something simpler, lower level, more future proof, more transparent, and more flexible to changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea.
 
-:x: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
-- (I keep wondering why you can't find this listed on the same page as the above compatibility patch... or even on the ES2 help page.)
-- Anyhow, I suppose I did all this work of providing an alternative to this installer because I wanted to make something simpler, lower level, more future proof, and more flexible to changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea.
+:question: EarthSiege II Compatibility Patch **(red :fish: ?)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
+- This _appears_ to be specific to the 3rd-party installer listed above.  It can't find ES2 when installed from the CD with Sierra's installer so I presume it is looking for something from the above installer.  Also, by digging through the file, it appears to _essentially_ do what my `ES-Compatibility-Set.bat` does.
 
-#### RBXIT Win7 Tools
+### RBXIT Win7 Tools
 
 :white_check_mark: Installation and Compatibility Tools: [EarthSiege2-Tools.zip](https://github.com/juanitogan/rbxit/releases/download/es2.tools.r1/EarthSiege2-Tools.zip)
 
-#### RBXIT Win7 Patches
+### RBXIT Win7 Patches
 
 _(n/a)_
 
-#### Outstanding Issues
+### Outstanding Issues
 
 - You can crash the game menu (`VSHELL.EXE`) every time by starting a new game, go to Mission, wait or click through the videos, then keep moving the mouse around while the "Alpha Sector" splash screen is trying load.  This goes back to at least Windows XP and I suspect it goes back all the way.  There is probably and old Windows programmer out there that know exactly what this means but the odds are astronomical that they'll ever read this.  Patient: "It hurts when I do this."  Doctor: "Then don't do that."
 - The demo feature is broken... as are the other "tape" playback features (if they exists, don't know, haven't tried).  If you're lucky, you might get through a demo without crashing `DBSIM.EXE`.  Playing with the compatibility settings can bring some stability and normal play speed here... but at the cost of bringing jerkiness to the game play.  Which would you rather have?  Perhaps someday I'll dig into ACT and DxWnd and find ES2's world peace settings... but I've go so many other things to fix first.
