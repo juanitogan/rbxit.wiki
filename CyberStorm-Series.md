@@ -26,6 +26,6 @@ _(none needed)_ :+1:
 
 #### Outstanding Issues
 
-- Network gaming not yet tested.  See [[CyberStorm 1]] for possible hints.
+- Network gaming not yet tested.  See [[CyberStorm 1|CyberStorm 1#game-install]] for possible hints.
 - The audio data in this game indicates that it should need the same audio fixes I applied to MiniGolf and CS1 and, yet, I cannot get the game to crash due to this audio issue.  If you find any mysterious repeatable crash, report it and I'll try to see if it is related to this audio issue... in which case, I'll fix it.
 - There are no help files.  If you are lucky, your copy came with a printed manual.  The tutorial system is rather verbose.  The games provides help through a link to http://www.sierra.com/cs2 which, of course, no longer exists (not even on archive.org -- if you find it, tell me).  You can try looking elsewhere online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660639) (has a PDF manual), [The Sierra Chest](http://sierrachest.com/index.php?a=g&id=336), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html) (the PDF manual found here is the easiest to read -- except the screenshots are worse).  Note: the later XPLOSIV print doesn't come with a manual (of course).
