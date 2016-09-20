@@ -51,8 +51,8 @@ There are no official Sierra updates for EarthSiege 2.
 - This _appears_ to be specific to the 3rd-party installer listed next.  It can't find ES2 even when installed from the CD with Sierra's installer.  Also, by digging through the file, it appears to essentially do what my `ES-Compatibility-Set.bat` does.
 
 :x: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
-- I keep wondering why you can't find this listed on the same page as the above compatibility patch... or even on the ES2 help page.
-- Anyhow, I suppose I did all this work of providing an alternative to this installer because I wanted to make something simpler, lower level, more future proof, and more flexible to changes to the compatibility settings.
+- (I keep wondering why you can't find this listed on the same page as the above compatibility patch... or even on the ES2 help page.)
+- Anyhow, I suppose I did all this work of providing an alternative to this installer because I wanted to make something simpler, lower level, more future proof, and more flexible to changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea.
 
 #### RBXIT Win7 Tools
 
