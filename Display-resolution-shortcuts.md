@@ -1,6 +1,6 @@
 Some Windows games will give you the best full-screen results if you change your display resolution to match the original specs for the game.  This can be a clickalicious task to change it just to play a quick game and then have to change it back again.  Here are a few options to speed it up and/or automate it.
 
-#### Application Compatibility Setting for 640 x 480
+### Application Compatibility Setting for 640 x 480
 
 Obviously, this is only if you want to run at 640 x 480:
 
@@ -11,11 +11,11 @@ Obviously, this is only if you want to run at 640 x 480:
 
 Note: 8-bit and 16-bit color depth can also be forced here as well.
 
-#### MultiRes in the System Tray
+### MultiRes in the System Tray
 
 [MultiRes](http://www.entechtaiwan.com/util/multires.shtm) is a free utility for quick access to many display resolutions from the system tray.  See their website for more details.
 
-#### MultiRes in a Batch File
+### MultiRes in a Batch File
 
 [MultiRes](http://www.entechtaiwan.com/util/multires.shtm) can also be called from a batch/command file to both set a specified resolution before a game and to restore the original resolution after a game.  For example:
 
@@ -30,7 +30,7 @@ SOMEGAME.EXE
 
 Color depth and refresh rate can also be set with a third and fourth number after the width and height.  Multiple monitors can be set different ways.  The `/exit` parameter is to avoid loading the system tray tool, if it is desired to keep it unloaded.  See their website for more details.
 
-#### Call a PowerShell Script from a Batch File
+### Call a PowerShell Script from a Batch File
 
 PowerShell 1.0 was built into Windows Vista.  PowerShell 2.0 was built into Windows 7 and is also available for XP SP3 and Vista.  Thus, a PowerShell script is a good option for setting resolution without "installing" any software such as MultiRes.
 
