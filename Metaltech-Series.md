@@ -89,4 +89,4 @@ _(n/a)_
   - `SOSLIBS3.DLL`
 - There are some other useless files in the subfolders but I didn't bother getting that picky.
 - The `ES2_*.*` files are configurations for old Thrustmaster flightsticks.  You can dump them if you don't know what they are.
-- Do not copy DDRAW.DLL to a post-Windows-95 system (or even to some Windows 95 installs).  It will keep the game from working in later DirectX installs.
+- Do not copy `DDRAW.DLL` to a post-Windows-95 system (or even to some Windows 95 installs).  It will keep the game from working in later DirectX installs.
