@@ -1,0 +1,71 @@
+### ![EarthSiege 2 icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.EarthSiege2.png) [EarthSiege 2](https://en.wikipedia.org/wiki/Earthsiege_2)
+
+#### Game Install
+
+You ready for this?...  Really??
+
+- :white_check_mark: Download a free copy of the game from Hi-Rez Studios, the current property owners of the TRIBES universe.  This is totally legit! :+1:
+  - 7-ish free TRIBES games here: www.tribesuniverse.com
+  - Don't forget the quick reference card and/or manual at one of these locations:
+    - [SierraGamers](http://www.sierragamers.com/aspx/Blob2/BlobPage.aspx?msgid=660487)
+    - [The Sierra Chest](http://sierrachest.com/index.php?a=g&id=220)
+    - [The Sierra Help Pages](http://www.sierrahelp.com/Games/MetalTech/EarthSiege2Help.html)
+- :white_check_mark: Mount the ISO image (or put the disc in the drive if you have a disc).
+- :white_check_mark: On your hard drive, create the folder where you want to install the game.
+  - For example, this is the folder I created: `C:\Games\Sierra\ES2`
+- :white_check_mark: Download and unzip the RBXIT Win7 Tools (below) to the game folder you just created (`ES2`).
+- :white_check_mark: Run the `CopyFromCDToHere.bat` batch command file from the command line or by clicking on it.
+  - When prompted, enter the letter of your drive with the game CD or the mounted ISO.
+  - As the name of the file implies, this will then copy all the needed game files from your CD into the current folder.  It will also create a couple of needed configuration files in the `DATA` folder.
+- :large_blue_diamond: _Optional_  If you want to change the language the help system loads, edit `DATA\language.cfg` and change the `E` (for English) to an `F` or `G` (for French or German).
+- :white_check_mark: Run the `ES-Compatibility-Set.bat` batch command file from the command line or by clicking on it.  This sets the following compatibility settings in the Windows Registry for `ES.EXE`, `VSHELL.EXE`, and `DBSIM.EXE`:
+  - `EmulateJoystick` - only required for joystick use
+  - `GlobalMemoryStatusLie` - various systems show a memory error at various times
+- :large_blue_diamond: _Optional._  After making sure the game is working, set the compatibility mode for `ES.EXE` to:
+  - [x] Reduced color mode: `[8-bit (256) color___|v]`
+  - I could have set this with `ES-Compatibility-Set.bat` but chose not to because the video on some systems (Windows XP, for example) looks better without it.  Try it both ways and see what you think.  If you don't set this, you get a nag message that you will miss out on the best performance. :confounded:   Not a problem on modern systems. :smile_cat:  Sometimes, 256 color must be set to see some 256-color animations, but I have noticed no such quirks in this game.  (Video looks good either way on Windows 10, so you might as well set this to get rid of the nag message.)
+  - Set "Run in 640 x 480 screen resolution" at your own risk.  It doesn't behave well for me with this game.  Too much switching between the EXEs at 640x480 seems to really tick Windows 10 off.  Your mileage may vary.  If you have a high DPI display and want a larger window, try going into your Display Settings and change "Change the size of text, apps, and other items" to a higher value.
+- :large_blue_diamond: _Optional._  If you want to see (rather than just hear) the intro video and most of the other videos, you need to install better Indeo 3 and 4 video codecs.
+  - Follow this: [[Indeo Video codec install]] ... but enable Indeo 3 and Indeo 4 with _ffdshow_ instead of Indeo 5.
+  - A rather ambitious, and silly, alternative to installing new codecs is to re-encode all the Indeo AVI files.  But you must re-encode to one of the built-in VFW codecs which limits you on your quality options (built-in VFW being: Cinepak, MS RLE Video, and MS Video 1).  Good luck finding an RLE Video encoder, Video 1 by _ffmpeg_ looks terrible, so your best option is Cinepak which is okay and will change the colors slightly.  (After testing _ffmpeg_ to death, I thought about writing a batch for this but decided thems was craaazy thoughts.  Hint: `ffmpeg -i INTR_PT1.old.AVI -vcodec cinepak -acodec copy INTR_PT1.new.AVI` .)
+  - :star2: This game probably sets the world record for most number of different codecs used in its video collection.  It has Indeo 3 (the most common), Indeo 4 (ES2DROP3.AVI), MS RLE Video, MS Video 1, MS Video 1 with a second stream of Autodesc RLE Video (according to VLC), and Cinepak (CREDITS.AVI and ES2CREDC.AVI).  Some of these AVIs appear to be unused tests.
+  - If you are having trouble with other video, [consider this MS KB article](https://support.microsoft.com/en-us/kb/142731), or simply enable MS RLE, MS Video 1, Autodesc RLE, and Cinepak in _ffdshow_ as well.
+  - Another way to see the video is to play with the compatibility settings such as "Run this program in compatibility mode for Windows XP...."  Doing that, however, usually jacks with other things worse -- especially the game play.  If you can find Nirvana here, I would love to hear about it... maybe.  (The demo also runs better in some of these modes, but that's another story.)
+- :large_blue_diamond: _Optional._  If the help program does not load (and it likely will not on Window Vi [that's my personal made-up joke... get it?... guess not] and later) try using one of the `WinHlp32.exe` installers from Microsoft.  Attempting to open the help system in-game should take you to the appropriate MS page but, if it does not, [look here](https://support.microsoft.com/en-us/kb/917607).  Currently, `WinHelp32.exe` installers are available for Windows Vista through Windows 8.1.  Windows 10 appears out of luck so far.
+- :small_blue_diamond: _Very optional._  The `SOUND.CFG` file has a setting for Multimedia (MME) versus DirectSound.  It claims MME is faster but DirectSound is more responsive.  I can't tell a difference on a modern system.  Maybe you can.
+- :large_blue_diamond: _Optional._  The default joystick setup favors flight sticks.  If you are using a dual-analog gamepad (such as a PS2-style controller) you will likely want to hit **F12** in the game to show the Preference menu (ignore the wacky pirouetting herc, showoff!), click Controls, and set the joystick as follows (for a land herc, not a flying herc):
+  - JOYSTICK: MOVEMENT
+  - THROTTLE: TURRET ELEVATION
+  - RUDDER: TURRET ROTATION
+  - HAT: VIEWS
+  - No comment on flying herc settings.
+  - There is also a `KEYJOY.CFG` file to mess with in the `DATA` folder... but considering the game writes a copy of it to the `TAPES` folder as well... um... good luck with that.
+
+#### Sierra Updates
+
+**NOTE: There are no official Sierra updates for EarthSiege 2.**
+
+:x: EarthSeige II Compatibility Patch **(3rd party red :fish:, ignore it)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html) (This appears to be specific to the following 3rd party installer.  It can't find ES2 even when installed from the CD with Sierra's installer.  Also, by digging through the file, it appears to essentially do what my `ES-Compatibility-Set.bat` does.)
+
+:x: EarthSeige II Installer **(currently not available)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
+
+#### RBXIT Win7 Tools
+
+:white_check_mark: Installation and Compatibility Tools: [EarthSiege2-Tools.zip](https://github.com/juanitogan/rbxit/releases/download/es2.tools.r1/EarthSiege2-Tools.zip)
+
+#### RBXIT Win7 Patches
+
+_(n/a)_
+
+#### Outstanding Issues
+
+- You can crash the game menu (`VSHELL.EXE`) every time by starting a new game, go to Mission, wait or click through the videos, then keep moving the mouse around while the "Alpha Sector" splash screen is trying load.  This goes back to at least Windows XP and I suspect it goes back all the way.  There is probably and old Windows programmer out there that know exactly what this means but the odds are astronomical that they'll ever read this.  Patient: "It hurts when I do this."  Doctor: "Then don't do that."
+- The demo feature is broken... as is other "tape" playback feature (if it exists, don't know, haven't tried).  If you're lucky, you might get through a demo without crashing `DBSIM.EXE`.  Playing with the compatibility settings can bring some stability and normal play speed here... but at the cost of bringing jerkiness to the game play.  Which would you rather have?  Perhaps someday I dig into ACT and DxWnd and find ES2's world peace settings... but I've go so many other things to fix first.
+- Music?  What about music?  Oh, that!  Hi-Rez Studios only provides an ISO of the game.  ISOs do include the CD-Extra audio tracks.  That would require an image of the CD.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages had such a tool (installer) at one time but it comes and goes from the site to due issues with various flavors of Windows (which is a big reason why I've written batch files here and not user-friendly installers -- this low-level stuff is pretty longitudinally durable).
+  - If you have the CD and want to fiddle with trying to play the music from it in-game, try changing the first line of `DATA\drive.cfg` to your CD drive.  For example:
+    - `D:`
+    - `C:\Games\Sierra\ES2`
+  - And/Or, copy the SIERRA.INF file from your CD to your ES2 folder and add these two lines to the bottom (though I bet they only apply to the installer and not anything the game references):
+    - `[Misc]`
+    - `SourceDir=D:\`
+  - If you want to try ripping it, try digging through [The Sierra Help Pages forum](http://www.sierrahelp.com/forums/) to figure out where to place the tracks.
