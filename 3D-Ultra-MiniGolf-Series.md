@@ -1,6 +1,6 @@
-### ![3D Ultra MiniGolf icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) [3·D Ultra MiniGolf](http://sierrachest.com/index.php?a=g&id=108&fld=s)
+## ![3D Ultra MiniGolf icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) [3·D Ultra MiniGolf](http://sierrachest.com/index.php?a=g&id=108&fld=s)
 
-#### Game Install
+### Game Install
 
 - :white_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
 - :small_blue_diamond: _Very optional._  Download (see below) and run Sierra's v1.1 update (from any folder).  This adds the network play feature but I also lost background music.
@@ -13,15 +13,15 @@
   - [x] Run in 640 x 480 screen resolution
 - :white_check_mark: Download (see below) and run the RBXIT Win7 Patch from your `MINIGOLF` folder.
 
-#### Sierra Updates
+### Sierra Updates
 
 :large_blue_diamond: : v1.0 to v1.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
 
-#### RBXIT Win7 Patches
+### RBXIT Win7 Patches
 
 :white_check_mark: v1.0 and v1.1: [3DUltraMiniGolf-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/all.r1/3DUltraMiniGolf-10-11-Win7fix.r2.exe)
 
-#### Outstanding Issues
+### Outstanding Issues
 
 - Very few GFX on the Preferences screen work.  Same on various other UI screens.  More of a Sierra issue than a Windows issue, I believe.
 - Mouse clicks can carry past one screen and into the next, probably due to fast processors these days and poor event handling.  Thus, the intro screens to the holes are often not seen and the voice overs for them get piled up on the putter announcement voice overs.  More of a Sierra issue than a Windows issue, I believe.
@@ -31,9 +31,9 @@
 
 ----
 
-### ![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png) [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
+## ![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png) [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
 
-#### Game Install
+### Game Install
 
 - :white_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
 - :large_blue_diamond: _Optional._ :+1:  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
@@ -46,11 +46,11 @@
   - [x] Run in 640 x 480 screen resolution
 - :white_check_mark: Download (see below) and run the RBXIT Win7 Patch from your `MiniGolf` folder.
 
-#### RBXIT Win7 Patches
+### RBXIT Win7 Patches
 
 :white_check_mark: v2.0: [3DUltraMiniGolfDeluxe-20-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/all.r1/3DUltraMiniGolfDeluxe-20-Win7fix.r2.exe)
 
-#### Outstanding Issues
+### Outstanding Issues
 
 - The videos on the help menu don't play from the menu.  You can find the AVI files in the DATA folder.
 - The help program may not load.  [See info on Windows Help](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).
@@ -59,9 +59,9 @@
 
 ----
 
-### ![3D Ultra MiniGolf Deluxe Demo icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) 3·D Ultra MiniGolf Deluxe Demo
+## ![3D Ultra MiniGolf Deluxe Demo icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) 3·D Ultra MiniGolf Deluxe Demo
 
-#### Install Game
+### Install Game
 
 - :white_check_mark: We have the whole thing here already unpacked (not easy to do) and patched:
     - :point_right: [3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip)
