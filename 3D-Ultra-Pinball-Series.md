@@ -3,8 +3,15 @@
 ### Game Install
 
 - :white_check_mark: Copy the `UPINBALL` folder from the CD to your hard drive.
-- :small_blue_diamond: _Very optional._  If you want to see the intro and finale videos (instead of just hear them) set the compatibility mode for `PINBALL.EXE` to:
-  - [x] Run this program in compatibility mode for `Windows 98` (or earlier)
+- :large_blue_diamond: _Optional._  If you want to see the intro and finale videos (instead of just hear them) you have a few options:
+  - _(Easiest)_ Set the compatibility mode for `PINBALL.EXE` to:
+    - [x] Run this program in compatibility mode for: `Windows 98` (or earlier)
+  - _(My preference)_ You need to install a better Indeo 3 video codec than the Microsoft version, such as _ffdshow_:
+    - Follow this guide: [[Indeo Video codec install]] ... but enable Indeo 3 with _ffdshow_ instead of (or in addition to) Indeo 5.
+  - _(An odd solution)_ Re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
+    - `ffmpeg -i FINALE.AVI -vcodec cinepak -acodec copy FINALE.new.AVI`
+    - `ffmpeg -i UPB.AVI -vcodec cinepak -acodec copy UPB.new.AVI`
+    - Run these commands then rename the files as appropriate to replace the old with the new.
 
 ### RBXIT Win7 Patches
 
@@ -23,7 +30,7 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-:white_check_mark: WinXP +: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
+:white_check_mark: Windows XP and later: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
 
 - Requires compatibility settings after install.  Details coming eventually.
 
@@ -56,7 +63,7 @@ _coming eventually_
 - :small_blue_diamond: _Very optional._  Turn on windowed mode (to get around errors when exiting the game).
   - From in game: Main Menu >> Preferences >> Display mode.
 - :small_blue_diamond: _Very optional._  Some dirt from the top menu can be seen in full-screen mode on Windows 10 (others?).  A small rectangle of pixels on the upper right outside of the game screen.   To get rid of it set the compatibility mode for `Pinball.exe` to:
-  - [x] Run this program in compatibility mode for `Windows 8` (any version will do to change the look and feel of the top menu) 
+  - [x] Run this program in compatibility mode for `Windows 8` (any pre-10 version will do to change the look and feel of the top menu) 
 
 ### Sierra Updates
 
