@@ -50,7 +50,7 @@ _(There are no official Sierra updates for EarthSiege 2.)_
 ### RBXIT Win7 Tools
 
 :white_check_mark: Installation and Compatibility Tools: [EarthSiege2-Tools.zip](https://github.com/juanitogan/rbxit/releases/download/es2.tools.r1/EarthSiege2-Tools.zip)
-- I suppose I did all this work of providing an alternative to the below tools because I wanted to make something simpler, lower level, more future proof, more transparent, and more flexible to changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea. ... It turns out, the tools below don't work for me on Windows 10.  So, there you go -- not wasted effort after all.
+- I suppose I did all this work of providing an alternative to the below tools because I wanted to make something simpler, lower level, more future proof, more transparent, and more flexible to changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea. ... It turns out, the tools below don't work for me on Windows 10.  So, there you go -- not wasted effort after all. :grin:
 
 ### RBXIT Win7 Patches
 
@@ -59,7 +59,6 @@ _(n/a)_
 ### Third-party Tools
 
 :x: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
-- (I keep wondering why you can't find this listed on the same page as the compatibility patch below... and/or on the ES2 help page.  I found it hard to find due to the confusion.)
 - This doesn't work for me on Windows 10 64-bit.  Beware that this shuts down `explorer.exe`.  Thus, when it crashes, it is a real pain to recover from without rebooting.  So, unless you're a geek, just reboot when it crashes.
 
 :x: EarthSiege II Compatibility Patch **(red :fish: ?)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
