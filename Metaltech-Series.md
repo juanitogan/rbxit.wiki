@@ -56,7 +56,7 @@ _(There are no official Sierra updates for EarthSiege 2.)_
 
 _(n/a)_
 
-### Third-party Tools
+### Other Third-party Tools
 
 :question: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
 - This doesn't work for me on Windows 10 64-bit.  Beware that this shuts down `explorer.exe` to run (a useful tactic on occasion).  Thus, when it crashes, it is a real pain to recover from without rebooting.  So, unless you're a geek who knows what to do, just reboot when it crashes.
@@ -70,7 +70,7 @@ _(n/a)_
 
 Music?  What about music?  Oh, that!
 
-Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the CD-Extra audio tracks.  That would require an image of the CD.  That was either an oversight, an attempt to keep it simple, or a licensing issue with the artists.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages has an installer that can do this ripping for you and mod the game files to play them.  See above under [[Third-party Tools|Metaltech Series#third-party-tools]] in case you missed it.  Use if it works for you and if this matters to you.  That installer will also download MP3s of the tracks for you if you don't have them.  I have no idea of the legality of that and take no responsibility for what you do there.  Aside from all that...
+Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the CD-Extra audio tracks.  That would require an image of the CD.  That was either an oversight, an attempt to keep it simple, or a licensing issue with the artists.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages has an installer that can do this ripping for you and mod the game files to play them.  See above under [[Other Third-party Tools|Metaltech Series#other-third-party-tools]] in case you missed it.  Use if it works for you and if this matters to you.  That installer will also download MP3s of the tracks for you if you don't have them.  I have no idea of the legality of that and take no responsibility for what you do there.  Aside from all that...
   - If you have the CD and want to fiddle with trying to play the music from the CD in-game, in theory it should work if you change the first line of `DATA\drive.cfg` to your CD drive.  For example:
     - `D:`
     - `C:\Games\Sierra\ES2`
