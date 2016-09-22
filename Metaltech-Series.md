@@ -45,38 +45,46 @@ You ready for this?...  Really??
 
 ### Sierra Updates
 
-There are no official Sierra updates for EarthSiege 2.
-
-### Third-party Tools
-
-:question: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
-- (I keep wondering why you can't find this listed on the same page as the compatibility patch below... or even on the ES2 help page.)
-- Anyhow, I suppose I did all this work of providing an alternative to this installer because I wanted to make something simpler, lower level, more future proof, more transparent, and more flexible to changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea.
-
-:question: EarthSiege II Compatibility Patch **(red :fish: ?)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
-- This _appears_ to be specific to the 3rd-party installer listed above.  It can't find ES2 when installed from the CD with Sierra's installer so I presume it is looking for something from the above installer.  Also, by digging through the file, it appears to _essentially_ do what my `ES-Compatibility-Set.bat` does.
+_(There are no official Sierra updates for EarthSiege 2.)_
 
 ### RBXIT Win7 Tools
 
 :white_check_mark: Installation and Compatibility Tools: [EarthSiege2-Tools.zip](https://github.com/juanitogan/rbxit/releases/download/es2.tools.r1/EarthSiege2-Tools.zip)
+- I suppose I did all this work of providing an alternative to the below tools because I wanted to make something simpler, lower level, more future proof, more transparent, and more flexible to changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea. ... It turns out, the tools below don't work for me on Windows 10.  So, there you go -- not wasted effort after all.
 
 ### RBXIT Win7 Patches
 
 _(n/a)_
 
-### Outstanding Issues
+### Third-party Tools
 
-- You can crash the game menu (`VSHELL.EXE`) every time by starting a new game, go to Mission, wait or click through the videos, then keep moving the mouse around while the "Alpha Sector" splash screen is trying load.  This goes back to at least Windows XP and I suspect it goes back all the way.  There is probably and old Windows programmer out there that know exactly what this means but the odds are astronomical that they'll ever read this.  Patient: "It hurts when I do this."  Doctor: "Then don't do that."
-- The demo feature is broken... as are the other "tape" playback features (if they exists, don't know, haven't tried).  If you're lucky, you might get through a demo without crashing `DBSIM.EXE`.  Playing with the compatibility settings can bring some stability and normal play speed here... but at the cost of bringing jerkiness to the game play.  Which would you rather have?  Perhaps someday I'll dig into ACT and DxWnd and find ES2's world peace settings... but I've go so many other things to fix first.
-- Similar to the clock problems with demo, other automated cameras and/or movement run too fast, such as when you hit F12 to open the Preferences menu in game and the camera around your herc spins way too fast.
-- Music?  What about music?  Oh, that!  Hi-Rez Studios only provides an ISO of the game.  ISOs do include the CD-Extra audio tracks.  That would require an image of the CD.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages has an installer that can do this ripping for you.  See above under [[Third-party Tools|Metaltech Series#third-party-tools]] in case you missed it.  I haven't tried it yet.  Aside from that...
+:x: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
+- (I keep wondering why you can't find this listed on the same page as the compatibility patch below... and/or on the ES2 help page.  I found it hard to find due to the confusion.)
+- This doesn't work for me on Windows 10 64-bit.  Beware that this shuts down `explorer.exe`.  Thus, when it crashes, it is a real pain to recover from without rebooting.  So, unless you're a geek, just reboot when it crashes.
+
+:x: EarthSiege II Compatibility Patch **(red :fish: ?)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
+- This _appears_ to be specific to an older version of the 3rd-party installer listed above -- which now _appears_ to both install and patch.  I suspect this patch, then, is meant to be deprecated.  Anyway... this program can't find ES2 when installed from the CD with Sierra's installer so I presume it is looking for something from the above installer.  Also, by digging through the file, it appears to _essentially_ do what my `ES-Compatibility-Set.bat` does plus some extra stuff to play the music tracks off the hard drive.
+- This doesn't work for me on Windows 10 64-bit.  See notes above.
+
+### Music
+
+Music?  What about music?  Oh, that!
+
+Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the CD-Extra audio tracks.  That would require an image of the CD.  That was either an oversight, an attempt to keep it simple, or a licensing issue with the artists.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages has an installer that can do this ripping for you and mod the game files to play them.  See above under [[Third-party Tools|Metaltech Series#third-party-tools]] in case you missed it.  Use it at your own risk.  That installer will also download MP3s of the tracks for you if you don't have them.  I have no idea of the legality of that and take no responsibility for what you do there.  Aside from all that...
   - If you have the CD and want to fiddle with trying to play the music from the CD in-game, try changing the first line of `DATA\drive.cfg` to your CD drive.  For example:
     - `D:`
     - `C:\Games\Sierra\ES2`
   - And/Or, copy the SIERRA.INF file from your CD to your ES2 folder and add these two lines to the bottom (though I bet they only apply to the installer and not anything the game references):
     - `[Misc]`
     - `SourceDir=D:\`
-  - If you want to try ripping it, examine what the installer from The Sierra Help Pages does and try duplicating it.
+  - Otherwise, you can rip the tracks yourself with your favorite ripper that can find CD-Extra tracks (such as [foobar2000](http://www.foobar2000.org/)).  Then, maybe, write a batch file to launch these tracks as a playlist along with the game.  Maybe I'll work on that soon for all these games.  Not a perfect solution but good enough probably.  It would be even better if it could wait for `DBSIM.EXE` to startup before playing.
+
+
+### Outstanding Issues
+
+- You can crash the game menu (`VSHELL.EXE`) every time by starting a new game, go to Mission, wait or click through the videos, then keep moving the mouse around while the "Alpha Sector" splash screen is trying load.  This goes back to at least Windows XP and I suspect it goes back all the way.  There is probably and old Windows programmer out there that know exactly what this means but the odds are astronomical that they'll ever read this.  Patient: "It hurts when I do this."  Doctor: "Then don't do that."
+- The demo feature is broken... as are the other "tape" playback features (if they exists, don't know, haven't tried).  If you're lucky, you might get through a demo without crashing `DBSIM.EXE`.  Playing with the compatibility settings can bring some stability and normal play speed here... but at the cost of bringing jerkiness to the game play.  Which would you rather have?  Perhaps someday I'll dig into ACT and DxWnd and find ES2's world peace settings... but I've go so many other things to fix first.
+- Similar to the clock problems with demo, other automated cameras and/or movement run too fast, such as when you hit F12 to open the Preferences menu in game and the camera around your herc spins way too fast.
 - No help system under Windows 10 (as addressed under Game Install above).
 
 ### Extraordinarily Useless Information
