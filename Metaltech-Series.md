@@ -50,7 +50,7 @@ _(There are no official Sierra updates for EarthSiege 2.)_
 ### RBXIT Win7 Tools
 
 :white_check_mark: Installation and Compatibility Tools: [EarthSiege2-Tools.zip](https://github.com/juanitogan/rbxit/releases/download/es2.tools.r1/EarthSiege2-Tools.zip)
-- I suppose I did all this work of providing an alternative to the below tools because I wanted to make something simpler, lower level, more future proof, more transparent, and more flexible to changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea. ... It turns out, the tools below don't work for me on Windows 10.  So, there you go -- not wasted effort after all. :grin:
+- I suppose I did all this work of providing an alternative to the below tools because I wanted to make something simpler, lower level, more future proof, more transparent, and more flexible with changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea. ... It turns out, the tools below don't work for me on Windows 10.  So, there you go -- maybe not wasted effort after all. :grin:
 
 ### RBXIT Win7 Patches
 
@@ -58,10 +58,11 @@ _(n/a)_
 
 ### Third-party Tools
 
-:x: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
-- This doesn't work for me on Windows 10 64-bit.  Beware that this shuts down `explorer.exe` to run (a common tactic I try to avoid).  Thus, when it crashes, it is a real pain to recover from without rebooting.  So, unless you're a geek, just reboot when it crashes.
+:question: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
+- This doesn't work for me on Windows 10 64-bit.  Beware that this shuts down `explorer.exe` to run (a tactic I avoid when possible).  Thus, when it crashes, it is a real pain to recover from without rebooting.  So, unless you're a geek who knows what to do, just reboot when it crashes.
+- The work here to support the music tracks ripped to the hard drive is commendable. :+1:  That requires more work and support than I have time for.
 
-:x: EarthSiege II Compatibility Patch **(red :fish: ?)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
+:x: EarthSiege II Compatibility Patch: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
 - This _appears_ to be specific to an older version of the 3rd-party installer listed above -- which now appears to both install and patch.  I suspect this patch, then, is meant to be deprecated.  Anyway... this program can't find ES2 when installed from the CD with Sierra's installer so I presume it is looking for something from the above installer.  Also, by digging through the file, it appears to _essentially_ do what my `ES-Compatibility-Set.bat` does plus some extra stuff to play the music tracks off the hard drive.
 - This doesn't work for me on Windows 10 64-bit.  See notes above.
 
@@ -69,15 +70,14 @@ _(n/a)_
 
 Music?  What about music?  Oh, that!
 
-Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the CD-Extra audio tracks.  That would require an image of the CD.  That was either an oversight, an attempt to keep it simple, or a licensing issue with the artists.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages has an installer that can do this ripping for you and mod the game files to play them.  See above under [[Third-party Tools|Metaltech Series#third-party-tools]] in case you missed it.  Use it at your own risk.  That installer will also download MP3s of the tracks for you if you don't have them.  I have no idea of the legality of that and take no responsibility for what you do there.  Aside from all that...
-  - If you have the CD and want to fiddle with trying to play the music from the CD in-game, try changing the first line of `DATA\drive.cfg` to your CD drive.  For example:
+Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the CD-Extra audio tracks.  That would require an image of the CD.  That was either an oversight, an attempt to keep it simple, or a licensing issue with the artists.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages has an installer that can do this ripping for you and mod the game files to play them.  See above under [[Third-party Tools|Metaltech Series#third-party-tools]] in case you missed it.  Use if it works for you and if this matters to you.  That installer will also download MP3s of the tracks for you if you don't have them.  I have no idea of the legality of that and take no responsibility for what you do there.  Aside from all that...
+  - If you have the CD and want to fiddle with trying to play the music from the CD in-game, in theory it should work if you change the first line of `DATA\drive.cfg` to your CD drive.  For example:
     - `D:`
     - `C:\Games\Sierra\ES2`
-  - And/Or, copy the SIERRA.INF file from your CD to your ES2 folder and add these two lines to the bottom (though I bet they only apply to the installer and not anything the game references):
+  - If that doesn't work, try copying the SIERRA.INF file from your CD to your ES2 folder and add these two lines to the bottom (although, I bet they only apply to the installer and not to anything the game references):
     - `[Misc]`
     - `SourceDir=D:\`
-  - Otherwise, you can rip the tracks yourself with your favorite ripper that can find CD-Extra tracks (such as [foobar2000](http://www.foobar2000.org/)).  Then, maybe, write a batch file to launch these tracks as a playlist along with the game.  Maybe I'll work on that soon for all these games.  Not a perfect solution but good enough probably.  It would be even better if it could wait for `DBSIM.EXE` to startup before playing.
-
+  - Otherwise, you can rip the tracks yourself with your favorite ripper that can find CD-Extra tracks (such as [foobar2000](http://www.foobar2000.org/)).  Then, maybe, write a batch file to launch these tracks as a playlist along with the game.  Maybe I'll work on that soon for all these games.  Not a perfect solution but good enough probably.  It would be even closer to original design if it could wait for `DBSIM.EXE` to startup before playing.
 
 ### Outstanding Issues
 
