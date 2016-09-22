@@ -59,10 +59,10 @@ _(n/a)_
 ### Third-party Tools
 
 :x: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
-- This doesn't work for me on Windows 10 64-bit.  Beware that this shuts down `explorer.exe`.  Thus, when it crashes, it is a real pain to recover from without rebooting.  So, unless you're a geek, just reboot when it crashes.
+- This doesn't work for me on Windows 10 64-bit.  Beware that this shuts down `explorer.exe` to run (a common tactic I try to avoid).  Thus, when it crashes, it is a real pain to recover from without rebooting.  So, unless you're a geek, just reboot when it crashes.
 
 :x: EarthSiege II Compatibility Patch **(red :fish: ?)**: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
-- This _appears_ to be specific to an older version of the 3rd-party installer listed above -- which now _appears_ to both install and patch.  I suspect this patch, then, is meant to be deprecated.  Anyway... this program can't find ES2 when installed from the CD with Sierra's installer so I presume it is looking for something from the above installer.  Also, by digging through the file, it appears to _essentially_ do what my `ES-Compatibility-Set.bat` does plus some extra stuff to play the music tracks off the hard drive.
+- This _appears_ to be specific to an older version of the 3rd-party installer listed above -- which now appears to both install and patch.  I suspect this patch, then, is meant to be deprecated.  Anyway... this program can't find ES2 when installed from the CD with Sierra's installer so I presume it is looking for something from the above installer.  Also, by digging through the file, it appears to _essentially_ do what my `ES-Compatibility-Set.bat` does plus some extra stuff to play the music tracks off the hard drive.
 - This doesn't work for me on Windows 10 64-bit.  See notes above.
 
 ### Music
