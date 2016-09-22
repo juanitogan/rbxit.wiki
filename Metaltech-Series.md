@@ -13,7 +13,7 @@ You ready for this?...  Really??
 - :white_check_mark: Mount the ISO image (or put the disc in the drive if you have a disc).
 - :white_check_mark: On your hard drive, create the folder where you want to install the game.
   - For example, this is the folder I created: `C:\Games\Sierra\ES2`
-- :white_check_mark: Download and unzip the RBXIT Win7 Tools (below) to the game folder you just created (`ES2`).
+- :white_check_mark: Download and unzip the [[RBXIT Win7 Tools|Metaltech Series#rbxit-win7-tools]] (below) to the game folder you just created (`ES2`).
 - :white_check_mark: Run the `CopyFromCDToHere.bat` batch command file from the command line or by clicking on it.
   - When prompted, enter the letter of your drive with the game CD or the mounted ISO.
   - As the name of the file implies, this will then copy all the needed game files from your CD into the current folder.  It will also create a couple of needed configuration files in the `DATA` folder.
@@ -64,7 +64,7 @@ _(n/a)_
 - The work here to support the music tracks ripped to the hard drive is impressive. :+1:  That requires more work and support than I have time for.  Andrew Branscom (Collector) deserves many thank yous for the work he does and I don't mean to lessen the value of it just because my style is different (and not nearly as user-friendly as his).  His work is vast and invaluable to what little I've contributed.  Thank you, again, Collector! :smile:
 
 :x: EarthSiege II Compatibility Patch: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
-- This _appears_ to be specific to an older version of the 3rd-party installer listed above -- which now appears to both install and patch.  I suspect this patch, then, is meant to be deprecated.  Anyway... this program can't find ES2 when installed from the CD with Sierra's installer so I presume it is looking for something from the above installer.  Also, by digging through the file, it appears to _essentially_ do what my `ES-Compatibility-Set.bat` does plus some extra stuff to play the music tracks off the hard drive.
+- This _appears_ to be specific to an older version of the 3rd-party installer listed above -- which now appears to both install and patch.  I suspect this patch, then, is meant to be deprecated.  Anyway... this program can't find ES2 when installed from the CD with Sierra's installer so I presume it is looking for something from the above installer.  Also, by digging through the file, it appears to _essentially_ do what my `ES-Compatibility-Set.bat` does plus some extra stuff to play ripped music tracks instead of requiring the CD for music.
 - This doesn't work for me on Windows 10 64-bit.  See notes above.
 
 ### Music
