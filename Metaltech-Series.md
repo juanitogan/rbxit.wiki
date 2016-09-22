@@ -59,8 +59,8 @@ _(n/a)_
 ### Third-party Tools
 
 :question: Metaltech: Earthsiege II 32-bit Installer: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html#ESXP)
-- This doesn't work for me on Windows 10 64-bit.  Beware that this shuts down `explorer.exe` to run (a tactic I avoid when possible).  Thus, when it crashes, it is a real pain to recover from without rebooting.  So, unless you're a geek who knows what to do, just reboot when it crashes.
-- The work here to support the music tracks ripped to the hard drive is commendable. :+1:  That requires more work and support than I have time for.
+- This doesn't work for me on Windows 10 64-bit.  Beware that this shuts down `explorer.exe` to run (a useful tactic on occasion).  Thus, when it crashes, it is a real pain to recover from without rebooting.  So, unless you're a geek who knows what to do, just reboot when it crashes.
+- The work here to support the music tracks ripped to the hard drive is impressive. :+1:  That requires more work and support than I have time for.  Andrew Branscom (Collector) deserves many thank yous for the work he does and I don't mean to lessen the value of it just because my style is different (and not nearly as user-friendly as his).  His work is vast and invaluable to what little I've contributed.  Thank you, again, Collector! :smile:
 
 :x: EarthSiege II Compatibility Patch: [The Sierra Help Pages - EarthSiege/Starsiege/Tribes Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/MetalTechUpdates.html)
 - This _appears_ to be specific to an older version of the 3rd-party installer listed above -- which now appears to both install and patch.  I suspect this patch, then, is meant to be deprecated.  Anyway... this program can't find ES2 when installed from the CD with Sierra's installer so I presume it is looking for something from the above installer.  Also, by digging through the file, it appears to _essentially_ do what my `ES-Compatibility-Set.bat` does plus some extra stuff to play the music tracks off the hard drive.
