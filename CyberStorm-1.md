@@ -25,7 +25,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 | **standard** | Most employee accounts on corporate systems. May also be friend and family accounts on personal systems if you set them up that way. |
 | **admin**    | Most primary user accounts on personal systems. |
 
-**NOTE:** Multi-player network gaming should work on all systems with just the RBXIT patch as long as you don't accidentally hit save or load to crash the game (and you can use DxWnd to help avoid that).  So, start some LAN games at the office already!  Why play [_Die Siedler von Catan_](https://en.wikipedia.org/wiki/Catan) or try to teach the massive rule set to [_BattleTech_](https://en.wikipedia.org/wiki/BattleTech) when you can jack up Cybrids instead?
+**NOTE:** Multi-player network gaming should work on all systems with just the RBXIT patch because you can't save a network game anyway.  Just don't accidentally hit save or load to crash the game (and you can use DxWnd to help avoid that).  So, start some LAN games at the office already!  Why play [_Die Siedler von Catan_](https://en.wikipedia.org/wiki/Catan) or try to teach the massive rule set to [_BattleTech_](https://en.wikipedia.org/wiki/BattleTech) when you can jack up Cybrids instead?
 
 ### Game Install
 
