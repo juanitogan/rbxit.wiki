@@ -2,7 +2,7 @@
 
 > "Using Stem-gland, you can increase your Bioderm's performance in battle, at the risk of making him genetically unstable."
 
-### Just Because Nothing Good Comes Easy
+### Because Nothing Good Comes Easy
 
 A second solution has been discovered for running CyberStorm (thanks to Hybrid for pointing me to [DxWnd](https://sourceforge.net/projects/dxwnd/)).  This both helps and hurts because there is no one solution for all Windows versions and use cases.  I shall now _attempt_ to summarize it and bring some clarity.
 
@@ -65,7 +65,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
     - [x] Game always fills entire screen
       - [x] Use extra screen real-estate for battle terrain
 - :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 :-1:, which is the size of a lower-res wide-screen monitor.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768... which is a wide-screen alternative supported by many GPUs.  (The horizontal resolution must be a multiple of 4.)
-    - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].  (The latest RBXIT patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
+    - To automatically work around the 1366x768 caveat, [[see this|Display resolution shortcuts]].  (The latest RBXIT patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 
 ### Sierra Updates
 
@@ -346,7 +346,7 @@ NOTE: DxWnd is still rapidly evolving, so no guarantees on how long these settin
     - This causes problems in DxWnd's "Run in Window" mode only.  The FMVs don't center and stretch correctly and neither does the Prefs window.  Even when not running in window mode, you can still leave it unchecked because it doesn't matter either way.
   - [x] Syncronize GDI to ddraw palette
     - This is the major event for Windows 7 users after fixing the save/load issue and audio issue.  The FMVs (Cinepak AVIs) were not rendering correctly (split video and 4-bit-ish color) on Windows 7.  Switching around the Cinepak codecs help somewhat but color was still 4-bit... except on rare occasion when game startup was slowed down enough for 8-bit color to pop in.  Yet, on Windows 10, the FMVs play in 24-bit color, regardless of the game's 8-bit setting.  This feature here makes FMV playback on Windows 7 look as good as it does on Windows 10.  You'll see maybe 10,000 colors instead of 256.  The intro FMV and training vids are not a huge part of the game, but if they're there they might as well look good.  Eh?
-    - This doesn't improve the looks on Windows 10 (it doesn't need to) but it also avoids having to set `8-bit (256) color` as a compatibility mode for `CSTORM.EXE` on all the Windows version. :+1:
+    - This doesn't improve the looks on Windows 10 (it doesn't need to) but it also avoids having to set `8-bit (256) color` as a compatibility mode for `CSTORM.EXE` on any of the Windows version. :+1:
       - `CSTORM-Compatibility-Set.bat` takes care of this when not using DxWnd.
 - MM (multimedia)
   - [ ] Remap MCI coordinates
