@@ -2,37 +2,70 @@
 
 > "Using Stem-gland, you can increase your Bioderm's performance in battle, at the risk of making him genetically unstable."
 
+### Just Because Nothing Good Comes Easy
+
+A second solution has been discovered for running CyberStorm (thanks to Hybrid for pointing me to [DxWnd](https://sourceforge.net/projects/dxwnd/)).  This both helps and hurts because there is no one solution for all Windows versions and use cases.  I shall now _attempt_ to summarize it and bring some clarity.
+
+#### Which Solutions Work on Which OS
+
+| Windows | User Type | RBXIT Win7 Patch | DxWnd Shim | RBXIT + DxWnd |
+|:-------:|:---------:|:----------------:|:-------------:|:---------------:|
+| **Vi**sta |              | _probably same as 7_ |  |  |
+| **7**     | **all**      | :x: | :white_check_mark:* | :white_check_mark: |
+| **8**.x   |              | _probably same as 10_ |  |  |
+| **10**    | **standard** | :x: | :warning:* | :warning: |
+| **10**    | **admin**    | :white_check_mark: | :x: | :x: |
+
+\* With the right settings, DxWnd can run CyberStorm successfully without my patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
+
+:warning: DxWnd shimmed games on Windows 10 are playable but only annoyingly so.  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
+
+| User&nbsp;Type | Description |
+|:---------:|:----------- |
+| **standard** | Most employee accounts on corporate systems. May also be friend and family accounts on personal systems if you set them up that way. |
+| **admin**    | Most primary user accounts on personal systems. |
+
+**NOTE:** Multi-player network gaming should work on all systems with just the RBXIT patch as long as you don't accidentally hit save or load to crash the game (and you can use DxWnd to help avoid that).  So, start some LAN games at the office already!  Why play [_Die Siedler von Catan_](https://en.wikipedia.org/wiki/Catan) or try to teach the massive rule set to [_BattleTech_](https://en.wikipedia.org/wiki/BattleTech) when you can jack up Cybrids instead?
+
 ### Game Install
 
-**NOTE:** This game must run under a user with _admin privileges_ for the save and load fixes to work without crashing the game (ask Microsoft why only admins can enable compatibility settings).  Accounts on most personal computers are admin accounts.  You should be fine.  Accounts on most work computers, however, are not.  "Standard users" can still play single and multi-player games without save and load (network games are not savable in CyberStorm anyway).  I hope to find a solution for standard users some day but I doubt there will be enough demand for it to bother with it too much.
-
-**NOTE ALSO:** This does not mean you should go into the compatibility tab for CSTORM.exe and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
+**NOTE:** You should **not** go into the compatibility tab for CSTORM.exe and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd shim to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
 
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
-- :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update (from any folder).  (Optional because some players are not a fan of the game changes in this update.)
-- :white_check_mark: Download and run the RBXIT Win7 Patch from your `CSTORM` folder.
-- :warning: **Note to Windows 7 users:** It has become apparent that not all of the compatibility settings installed by this patch are effective in Windows 7 (and probably Windows Vista as well).  Until I can find the cause and fix for this, the current workaround is to still install the patch but to also launch the game with [DxWnd](https://sourceforge.net/projects/dxwnd/).  **This workaround appears to only be working for 64-bit Windows 7 and not 32-bit Windows 7.**  My apologies for this inconvenience and I hope to correct this once I get a working Windows 7 test setup.  The minimum DxWnd settings needed to run CS with good color are still being debated but give these a try (from default):
-  - Main >> Name: CyberStorm
-  - Main >> Path: \<your path to CSTORM.exe\>
-  - To fix the mouse-alignment issue, try one of:
-    - Main >> Generic >> uncheck: [_] Run in Window
-    - Input >> Cursor handling >> uncheck: [_] Correct mouse position
-  - To fix the color and/or video issues:
-    - Video >> Initial virtual color setting >> try: 8 BPP, or 16 BPP, or ??? something else on this tab
+- :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm 1#sierra-updates]]) from any folder.  (Optional, because some players don't like the strategy balance tweaks in this update.  I don't know the game well enough to comment. :scream_cat:)
+- :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
+- :white_check_mark: If you need or want to use [DxWnd](https://sourceforge.net/projects/dxwnd/) to hook the game, download it and unpack it somewhere.  (Such as `C:\Games\DxWnd`.)
+  - :bangbang: Before you go any further, be sure to run or click `CSTORM-Compatibility-Unset.bat` in your `CSTORM` folder to get those setting out of the way of DxWnd.  You missed this step if DxWnd throws this error:
+    - :warning: CreateProcess ERROR 740
+  - Click `dxwnd.exe` to start the shim application.
+  - In the DxWnd interface, select Edit >> Add.
+  - In the Target dialog, the minimal changes from default are ([[I will explain these elsewhere|CyberStorm 1#dxwnd-settings-explained]]):
+    - Main >> Name: CyberStorm _(or whatever)_
+    - Main >> Path: _\<your path to CSTORM.exe\>_
+    - Main >> Generic >> _uncheck:_ [_] Run in Window
+    - Hook >> Injection mode >> _select:_ (x) Inject suspended process
+    - Input >> Cursor handling >> _uncheck:_ [_] Correct mouse position
+    - Libs >> GDI >> _uncheck:_ [_] Remap Client Rect
+    - Libs >> GDI >> _check:_ [x] Syncronize GDI to ddraw palette
+    - Compat. >> Tweaks >> _check:_ [x] Limit available resources
+    - Compat. >> Tweaks >> _check:_ [x] Handle Exceptions
+  - Most of the other defaults can be unchecked but they don't hurt either, so leave them.
+  - Given enough time, I will eventually include tools to help here such as a DXW export file.
 - :small_blue_diamond: _Very optional._  After making sure the patch is working, set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
-  - But, why do this when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  (Well, it can't do 1366&nbsp;x&nbsp;768 for some reason :-1: the size of a standard wide-screen monitor.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768 [see next bullet].)  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
-    - Run in windowed mode and maximize the window before launching a mission (risky because only certain window sizes will render correctly):
-      - [ ] Game always fills entire screen
-        - [x] _Use extra screen real-estate for battle terrain_
-    - Run in full-screen mode:
-      - [x] Game always fills entire screen
-        - [x] Use extra screen real-estate for battle terrain
-  - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].  (The latest Win7 Patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
+- :information_source: But, why run in 640&nbsp;x&nbsp;480 when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
+  - Run in windowed mode and maximize the window before launching a mission (risky because only certain window sizes will render correctly):
+    - [ ] Game always fills entire screen
+      - [x] _Use extra screen real-estate for battle terrain_
+  - Run in full-screen mode:
+    - [x] Game always fills entire screen
+      - [x] Use extra screen real-estate for battle terrain
+- :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 :-1:, which is the size of a lower-res wide-screen monitor.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768... which is a wide-screen alternative supported by many GPUs.  (The horizontal resolution must be a multiple of 4.)
+    - To automatically work around the 1366x768 caveat [[see this|Display resolution shortcuts]].  (The latest RBXIT patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 
 ### Sierra Updates
 
@@ -48,11 +81,31 @@
 
 :question::question::question: v1.2: There was a mod known as "V1.2" that appeared on [The Junkyard](http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-%28Now-it-actually-works!%29) forums.  If you have it, please contact me so that I may host it possibly.
 
+### Automation
+
+If you want to automate launching and shutting down DxWnd with CyberStorm, you might put a batch file in your `CSTORM` folder that looks like this:
+
+```
+SETLOCAL ENABLEEXTENSIONS
+SET parent=%~dp0
+CD C:\Games\DxWnd
+START dxwnd.exe
+REM If you need a quoted command: START "" "some path\here.exe"
+TIMEOUT 2 /NOBREAK
+CD %parent%
+cstorm.exe
+TASKKILL /IM dxwnd.exe /T /F
+```
+
+Maybe a future patch release will include this and other helpers for setting up DxWnd.
+
 ### Outstanding Issues
 
-- :grey_question: While save and load will now work for most of us on our personal machines, for some reason the Windows Compatibility workaround requires admin privs.  Thus, installing at the office in a "standard user" account will likely not work for saving and loading games.  If you are a "standard user" and will always have an admin nearby to enter their password then, of course, set the game to run as an admin and you'll be fine.
-- Save and load do not appear to be working on Windows 7 (some or all versions?) without the DxWnd workaround.  This appears to be related to a report that `DisableUserCallbackException` is not effective on Windows 7 (even though the flag dates back that far).  More investigation is needed when time and resources permit.
-- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660608), [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html).  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]
+- I swung and missed at Windows 7 with the compatibility settings. :sob:  The `DisableUserCallbackException` flag is not effective with this game on Windows 7 like it is on Windows 10 (and should also be effective on Windows 8).  The kernel messaging system this flag works with was created for Windows 7 and did not become fully mature until Windows 7 SP1.  Then, in Windows 8, they changed the default behavior of this system.  Or, something like that.  Thus, the miss with Windows 7 even though it supports that flag (even if you can't find it in Compatibility Administrator).  I still hope to find a fix for Windows 7, other than DxWnd, but it's not looking good.
+- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  There is also a lot of content in-game under Single Player >> Start Career >> Easy/Normal/Hard >> Herc Command Center >> Communications.  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]  Also, try:
+  - [SierraGamers](http://www.sierragamers.com/aspx/m/660608)
+  - [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335)
+  - [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html)
 
 ### Acknowledgments
 
@@ -153,7 +206,12 @@ As mentioned earlier, Windows 7 is still an outstanding case to fix.  In theory,
 
 ### Random Crashing After Start
 
-All crashing after game start that I have seen -- either right away after the intro AVI, or later in the menus or in a game -- are due to an audio-decoder bug.  This was the first fix I made and this is why some of the RBX files are patched.  I simply re-encoded the audio to the more stable (but bulkier) format.
+All crashing after game start that I have seen -- either right away after the intro AVI, or later in the menus or in a game -- are due to an audio-decoder bug.  This was the first fix I made and this is why some of the RBX files are patched.  I simply re-encoded the audio to the more stable (but bulkier) format.  The error related to this bug says something like:
+
+> :no_entry: The instruction at 00467e46 referenced memory at 83354cf6  
+> The memory could not be read from
+>
+> Click on OK to terminate the application
 
 Please be aware that some machines are **much** more prone to this crash than others.  Yet, even on a seemingly stable machine, without this patch, I can get it to crash on this bug if I poke it long enough.  Thus, always use this audio fix -- even if you think you don't need it.  In the grand scheme of things, this is an extremely stable mod.
 
@@ -204,6 +262,107 @@ Unless you need 640x480 for personal reasons, if you aren't filling the screen l
 ... you are missing out.
 
 Read the [[Game Install|CyberStorm 1#game-install]] instructions again.
+
+----
+
+## DxWnd Settings Explained
+
+Strangely (every good piece of writing should start off with "strangely"), DxWnd doesn't even have to "hook" `CSTORM.EXE` to fix the save/load issue with it.  Simply loading DxWnd, without defining any target programs to hook, is enough to fix the save/load issue on Windows 7.  But, since we're loading it already, we might as well also use DxWnd to fix the Cinepak AVI playback on Windows 7... and maybe everything else wrong with CS if we can... which we can (pretty much).
+
+That weirdness does not quite extend to Windows 10.  Simply loading DxWnd without hooking anything in Windows 10 does change the behavior of the save/load issue: the error message does not appear... but the game still crashes.  Thus, you must hook `CSTORM.EXE` in Windows 10 to fix the save/load issue... but then you have another message-window issue that DxWnd creates in Windows 10 that you don't see in Windows 7.  Ugh. :disappointed:  That new errant behavior is already described at the [[top of this page|CyberStorm 1#which-solutions-work-on-which-os]].
+
+NOTE: DxWnd is still rapidly evolving, so no guarantees on how long these settings and descriptions will make sense.  I also cover what defaults are not needed here and suggest unsetting them to simply things for future testers.
+
+#### Main tab
+
+- [ ] Run in Window
+  - You could leave this checked and everything seems cool (if you leave Injection Mode at the default of SetWindowsHook).  But that was a red :fish: that took me a while to get past.  This setting should run the game in a window by default.  It did not.
+  - Running games in windows instead of full screen is the primary feature of DxWnd and the window position and size settings are children to this.  CyberStorm, however, does not need to be in a window to run on modern Windows.  Thus, if you always run CS full screen, you might as well turn this off to avoid possible complication with future versions (although, I reserve the right to have guessed the future completely backwards).
+  - If you do want to run CS in a window, you are in for a bit of a headache if it is anything other than CS's own 640x480 window mode.  To use DxWnd to run CS in a window, keep in mind that you are really setting CS to run full screen and using DxWnd's features to force it into a window (pretending that your full screen is smaller than what it really is).  My experience here, however, is that mouse autoscroll of the playfield no longer works correctly and I could not find a DxWnd setting to fix it (CS seems to detect the forced window and thinks it is 640x480).  Thus, you will probably want to turn the autoscroll feature off in the game.  Also, be aware that the window width setting must be a multiple of 4 for this game.  Thus, in theory, you can use this to get around the 1366x768 caveat by setting the window to ~1364x768 (minus whatever adjustments you have to make for the thickness of the window border).
+    - For windowing to work with CS, leave this setting checked and then also set (discussed later):
+      - Hook >> Injection mode >> _check:_ (x) Inject suspended process
+      - Libs >> GDI >> _uncheck:_ [_] Remap Client Rect
+    - To turn off mouse autoscroll in the game:
+      - Game >> Prefs >> Terrain >> _uncheck:_ [_] Automatic view scroll active
+    - Good luck. :four_leaf_clover:
+
+#### Hook tab
+
+- [x] Hook enabled
+  - This and many of the other tabs are children to this setting.  It is possible to run the game without this hook and by using compatibility workarounds -- but we're using DxWnd already so we might as well leave this checked and use DxWnd to the max.  Mostly, we're using this to wrap GDI with DirectX to avoid having to set `CSTORM.EXE` to run in 8-bit color mode.
+- Injection mode
+  - (x) Inject suspended process
+    - The default of SetWindowsHook works fine.  This mode, however, is required for DxWnd's "Run in Window" mode to work as intended (otherwise, you just see full screen).  Thus, perhaps it should be the default for both modes since it appears to work fine either way.  Still unsure of this.
+- Hook flags
+  - [ ] Hook all DLLs
+    - This default has no effect with CS as far as I can tell, so you can uncheck it.
+
+#### Video tab
+
+- Initial virtual color setting
+  - (x) Current
+    - You may be tempted to play with these settings because we all know CS was made for 256-color mode.  Don't.  I'll explain later.
+- Color management
+  - [ ] Set 16BPP RGB565 encoding
+    - This default doesn't remotely apply to CS, so you can uncheck it.
+
+#### Input tab
+
+- Cursor handling
+  - [ ] Correct mouse position
+    - This causes problems in DxWnd's "Run in Window" mode only.  Uncheck this so that the mouse hits its target.  Even when not running in window mode, you can still leave it unchecked because it doesn't matter either way.
+- Keyboard handling
+  - [ ] Enable hot keys
+  - [ ] Intercept Alt-F4 key
+    - These settings are entirely up to you.  Read the DxWnd docs.  Or, uncheck them just for clarity.
+
+#### DirectX tab
+
+- DirectX Version Hook
+  - (x) None
+    - This doesn't apply to CS so you can switch it from Automatic to None.
+- Emulation
+  - (x) GDI mode
+    - The default of Primary Surface works fine.  So does GDI mode -- which I prefer for some reason I can't explain (or forgot).
+- DirectDraw Surface handling
+  - [ ] Flip emulation
+    - This default has no effect with CS as far as I can tell, so you can uncheck it.
+- AERO handling
+  - [ ] Set AERO compatible mode
+    - This default has no effect with CS as far as I can tell, so you can uncheck it.
+  - [ ] Optimize for AERO mode
+    - This default has no effect with CS as far as I can tell, so you can uncheck it.
+
+#### DirectX(2) tab
+
+- Ddraw tweaks
+  - [ ] Fix ddraw refcount
+    - This default has no effect with CS as far as I can tell, so you can uncheck it.
+
+#### Libs tab
+
+- GDI
+  - [ ] Remap Client Rect
+    - This causes problems in DxWnd's "Run in Window" mode only.  The FMVs don't center and stretch correctly and neither does the Prefs window.  Even when not running in window mode, you can still leave it unchecked because it doesn't matter either way.
+  - [x] Syncronize GDI to ddraw palette
+    - This is the major event for Windows 7 users after fixing the save/load issue and audio issue.  The FMVs (Cinepak AVIs) were not rendering correctly (split video and 4-bit-ish color) on Windows 7.  Switching around the Cinepak codecs help somewhat but color was still 4-bit... except on rare occasion when game startup was slowed down enough for 8-bit color to pop in.  Yet, on Windows 10, the FMVs play in 24-bit color, regardless of the game's 8-bit setting.  This feature here makes FMV playback on Windows 7 look as good as it does on Windows 10.  You'll see maybe 10,000 colors instead of 256.  The intro FMV and training vids are not a huge part of the game, but if they're there they might as well look good.  Eh?
+    - This doesn't improve the looks on Windows 10 (it doesn't need to) but it also avoids having to set `8-bit (256) color` as a compatibility mode for `CSTORM.EXE` on all the Windows version. :+1:
+      - `CSTORM-Compatibility-Set.bat` takes care of this when not using DxWnd.
+- MM (multimedia)
+  - [ ] Remap MCI coordinates
+    - This default has no effect with CS as far as I can tell, so you can uncheck it.
+
+#### Compat. tab
+
+- Tweaks
+  - [x] Limit available resources
+    - Depending on how the math works on with your hard disk space, you may or may not get a message from CS that you don't have enough hard disk space.  This was not a destructive message but this gets rid of that message anyway.
+      - `CSTORM-Compatibility-Set.bat` takes care of this when not using DxWnd.
+  - [x] Handle Exceptions
+    - This allows the game to continue after the error message related to the audio issue pops up.  Install the RBXIT patch if you want to fix the issue that generates this message so that you never see it again.  No telling when it might actually hurt something or when DxWnd might fail to recover from it.
+      - The RBXIT patch takes care of this when not using DxWnd.
+    - This also allows the game to continue after saving or loading on Windows 10.  But it also comes at the cost of corrupting the game's message windows on Windows 10 after loading or saving -- making the game very difficult to use, as described at the [[top of this page|CyberStorm 1#which-solutions-work-on-which-os]].  I suspect DxWnd will eventually fix this.  I can't say I have time to poke them on it.
+      - `CSTORM-Compatibility-Set.bat` takes care of this when not using DxWnd... on Windows 8 and 10.
 
 ----
 
