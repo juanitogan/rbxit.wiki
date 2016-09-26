@@ -39,7 +39,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 - :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm 1#sierra-updates]]) from any folder.  (Optional, because some players don't like the strategy balance tweaks in this update.  I don't know the game well enough to comment. :scream_cat:)
 - :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
 - :white_check_mark: If you need or want to use [DxWnd](https://sourceforge.net/projects/dxwnd/) to hook the game, download it and unpack it somewhere.  (Such as `C:\Games\DxWnd`.)
-  - :bangbang: Before you go any further, be sure to run or click `CSTORM-Compatibility-Unset.bat` in your `CSTORM` folder to get those setting out of the way of DxWnd.  You missed this step if DxWnd throws this error:
+  - :bangbang: Before you go any further, be sure to run or click `CSTORM-Compatibility-Unset.bat` in your `CSTORM` folder to get those settings out of the way of DxWnd.  You missed this step if DxWnd throws this error:
     - :warning: CreateProcess ERROR 740
   - Click `dxwnd.exe` to start the hook control panel.
   - In the DxWnd interface, select Edit >> Add.
