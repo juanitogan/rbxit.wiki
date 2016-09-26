@@ -64,7 +64,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
   - Run in full-screen mode:
     - [x] Game always fills entire screen
       - [x] Use extra screen real-estate for battle terrain
-- :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 :-1:, which is the size of a lower-res wide-screen monitor.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768... which is a wide-screen alternative supported by many GPUs.  (The horizontal resolution must be a multiple of 4.)
+- :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 :-1: -- the size of a lower-res wide-screen monitor -- when filling the entire screen.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768... which is a wide-screen alternative supported by many GPUs.  (The horizontal resolution must be a multiple of 4.)
     - To automatically work around the 1366x768 caveat, [[see this|Display resolution shortcuts]].  (The latest RBXIT patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 
 ### Sierra Updates
