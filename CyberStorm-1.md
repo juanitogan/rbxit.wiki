@@ -8,8 +8,8 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 
 #### Which Solutions Work on Which OS
 
-| Windows | User Type | RBXIT Win7 Patch | DxWnd Shim | RBXIT + DxWnd |
-|:-------:|:---------:|:----------------:|:-------------:|:---------------:|
+| Windows | User Type | RBXIT Win7 Patch | DxWnd Hook | RBXIT + DxWnd |
+|:-------:|:---------:|:----------------:|:----------:|:-------------:|
 | **Vi**sta |              | _probably same as 7_ |  |  |
 | **7**     | **all**      | :x: | :white_check_mark:* | :white_check_mark: |
 | **8**.x   |              | _probably same as 10_ |  |  |
@@ -18,7 +18,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 
 \* With the right settings, DxWnd can run CyberStorm successfully without my patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
 
-:warning: DxWnd shimmed games on Windows 10 are playable but only annoyingly so.  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
+:warning: DxWnd hooked games on Windows 10 are playable but only annoyingly so.  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
 
 | User&nbsp;Type | Description |
 |:---------:|:----------- |
@@ -29,7 +29,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 
 ### Game Install
 
-**NOTE:** You should **not** go into the compatibility tab for CSTORM.exe and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd shim to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
+**NOTE:** You should **not** go into the compatibility tab for CSTORM.exe and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd hook to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
 
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
@@ -41,7 +41,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 - :white_check_mark: If you need or want to use [DxWnd](https://sourceforge.net/projects/dxwnd/) to hook the game, download it and unpack it somewhere.  (Such as `C:\Games\DxWnd`.)
   - :bangbang: Before you go any further, be sure to run or click `CSTORM-Compatibility-Unset.bat` in your `CSTORM` folder to get those setting out of the way of DxWnd.  You missed this step if DxWnd throws this error:
     - :warning: CreateProcess ERROR 740
-  - Click `dxwnd.exe` to start the shim application.
+  - Click `dxwnd.exe` to start the hook control panel.
   - In the DxWnd interface, select Edit >> Add.
   - In the Target dialog, the minimal changes from default are ([[I will explain these elsewhere|CyberStorm 1#dxwnd-settings-explained]]):
     - Main >> Name: CyberStorm _(or whatever)_
