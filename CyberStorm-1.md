@@ -27,6 +27,8 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 
 **NOTE:** Multi-player network gaming should work on all systems with just the RBXIT patch because you can't save a network game anyway.  Just don't accidentally hit save or load to crash the game (and you can use DxWnd to help avoid that).  So, start some LAN games at the office already!  Why play [_Die Siedler von Catan_](https://en.wikipedia.org/wiki/Catan) or try to teach the massive rule set to [_BattleTech_](https://en.wikipedia.org/wiki/BattleTech) when you can jack up Cybrids instead?
 
+> **Did you know?** - _CyberStorm_ is the highest-rated game (9.23) at [**Home of the Underdogs**](http://www.homeoftheunderdogs.net/game.php?id=3373).
+
 ### Game Install
 
 **NOTE:** You should **not** go into the compatibility tab for CSTORM.exe and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd hook to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
