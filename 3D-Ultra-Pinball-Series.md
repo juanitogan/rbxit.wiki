@@ -6,12 +6,15 @@
 - :large_blue_diamond: _Optional._  If you want to see the intro and finale videos (instead of just hear them) you have a few options:
   - _(Easiest)_ Set the compatibility mode for `PINBALL.EXE` to:
     - [x] Run this program in compatibility mode for: `Windows 98` (or earlier)
+      - But then you always get that UAC window, each time you launch, asking if you want to allow this app to make changes to your device.
   - _(My preference)_ You need to install a better Indeo 3 video codec than the Microsoft version, such as _ffdshow_:
     - Follow this guide: [[Indeo Video codec install]] ... but enable Indeo 3 with _ffdshow_ instead of (or in addition to) Indeo 5.
   - _(An odd solution)_ Re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
     - `ffmpeg -i FINALE.AVI -vcodec cinepak -acodec copy FINALE.new.AVI`
     - `ffmpeg -i UPB.AVI -vcodec cinepak -acodec copy UPB.new.AVI`
     - Run these commands then rename the files as appropriate to replace the old with the new.
+- :small_blue_diamond: _Very optional._  If you want to run in full-screen mode and are having trouble with the taskbar on top, in may help to set the compatibility mode for `PINBALL.EXE` to:
+    - [x] Run this program in compatibility mode for: `Windows 98` (or earlier)
 
 ### RBXIT Win7 Patches
 
@@ -30,9 +33,40 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-:white_check_mark: Windows XP and later: [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
+- :white_check_mark: Insert the CD into your CD drive (not your 5.25" floppy drive :wink:).
+- :white_check_mark: Download and run this 3rd-party installer from any folder (Windows XP and later):
+  - [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
+- :large_blue_diamond: _Optional._  If you want to see the intro and finale videos (instead of just hear them) you have a few options:
+  - _(Easiest)_ Set the compatibility mode for `PINBALL2.EXE` to:
+    - [x] Run this program in compatibility mode for: `Windows XP (Service Pack 3)` (or earlier)
+      - But then you always get that UAC window, each time you launch, asking if you want to allow this app to make changes to your device.
+  - _(My preference)_ You need to install a better Indeo 3 video codec than the Microsoft version, such as _ffdshow_:
+    - Follow this guide: [[Indeo Video codec install]] ... but enable Indeo 3 with _ffdshow_ instead of (or in addition to) Indeo 5.
+  - _(An odd solution)_ Re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
+    - `ffmpeg -i FINAL1.AVI -vcodec cinepak -acodec copy FINAL1.new.AVI`
+    - `ffmpeg -i FINAL2.AVI -vcodec cinepak -acodec copy FINAL2.new.AVI`
+    - `ffmpeg -i INTRO1.AVI -vcodec cinepak -acodec copy INTRO1.new.AVI`
+    - `ffmpeg -i INTRO2.AVI -vcodec cinepak -acodec copy INTRO2.new.AVI`
+    - Run these commands then rename the files as appropriate to replace the old with the new.
+- :large_blue_diamond: _Optional._ :+1:  Crank up the audio and visual settings:
+  - From in game: Main Menu >> Preferences >> Detail Level:
+    - [x] Use Ambient Sounds and Animations
+    - [x] Use 22 MHz Sounds
+    - [x] Use Multiple Sounds
+    - [x] Pre-load Animations
+- :small_blue_diamond: _Very optional._  If you want to run in full-screen mode and are having trouble with the taskbar on top... a workaround has not been found yet (not even with DxWnd)... sorry.
+  - The best you can do is set you taskbar to autohide (another PowerShell script?).
+- :large_blue_diamond: _Optional._  If the help program does not load (and it likely will not on Window Vi and later) try using one of the `WinHlp32.exe` installers from Microsoft.  Attempting to open the help system in-game should take you to the appropriate MS page but, if it does not, [look here](https://support.microsoft.com/en-us/kb/917607).  Currently, `WinHelp32.exe` installers are available for Windows Vista through Windows 8.1.  Windows 10 appears out of luck so far.
 
-- Requires compatibility settings after install.  Details coming eventually.
+### RBXIT Win7 Patches
+
+_(none needed)_ :+1:
+
+### Outstanding Issues
+
+- There are 2 audio/music tracks on the CD and this installer does not point the game to anywhere to read them.
+- Difficulty with hiding the taskbar with Windows 10 (as addressed under Game Install above).  Others?
+- No help system under Windows 10 (as addressed under Game Install above).
 
 ----
 
