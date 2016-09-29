@@ -32,6 +32,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 **NOTE:** You should **not** go into the compatibility tab for CSTORM.exe and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd hook to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
 
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
+  - With all installs like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to something like `C:\Games` instead.
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
