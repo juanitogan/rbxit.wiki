@@ -7,7 +7,7 @@
   - _(Easiest)_ Set the compatibility mode for `PINBALL.EXE` to:
     - [x] Run this program in compatibility mode for: `Windows 98` (or earlier)
       - But then you always get that UAC window, each time you launch, asking if you want to allow this app to make changes to your device.
-  - _(My preference)_ You need to install a better Indeo 3 video codec than the Microsoft version, such as _ffdshow_:
+  - _(My preference)_ Install a better Indeo 3 video codec than the Microsoft one, such as _ffdshow_:
     - Follow this guide: [[Indeo Video codec install]] ... but enable Indeo 3 with _ffdshow_ instead of (or in addition to) Indeo 5.
   - _(An odd solution)_ Re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
     - `ffmpeg -i FINALE.AVI -vcodec cinepak -acodec copy FINALE.new.AVI`
@@ -33,14 +33,14 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: Insert the CD into your CD drive (not your 5.25" floppy drive :wink:).
+- :white_check_mark: Insert the CD into your CD-ROM drive (not your 5.25" floppy drive :wink:).
 - :white_check_mark: Download and run this 3rd-party installer from any folder (Windows XP and later):
   - [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
 - :large_blue_diamond: _Optional._  If you want to see the intro and finale videos (instead of just hear them) you have a few options:
   - _(Easiest)_ Set the compatibility mode for `PINBALL2.EXE` to:
     - [x] Run this program in compatibility mode for: `Windows XP (Service Pack 3)` (or earlier)
       - But then you always get that UAC window, each time you launch, asking if you want to allow this app to make changes to your device.
-  - _(My preference)_ You need to install a better Indeo 3 video codec than the Microsoft version, such as _ffdshow_:
+  - _(My preference)_ Install a better Indeo 3 video codec than the Microsoft one, such as _ffdshow_:
     - Follow this guide: [[Indeo Video codec install]] ... but enable Indeo 3 with _ffdshow_ instead of (or in addition to) Indeo 5.
   - _(An odd solution)_ Re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
     - `ffmpeg -i FINAL1.AVI -vcodec cinepak -acodec copy FINAL1.new.AVI`
@@ -54,8 +54,10 @@ _(none needed)_ :+1:
     - [x] Use 22 MHz Sounds
     - [x] Use Multiple Sounds
     - [x] Pre-load Animations
-- :small_blue_diamond: _Very optional._  If you want to run in full-screen mode and are having trouble with the taskbar on top... a workaround has not been found yet (not even with DxWnd)... sorry.
-  - The best you can do is set you taskbar to autohide (another PowerShell script?).
+- :warning: Full-screen mode can be problematic on later Windows versions with the game failing to stay on top of the taskbar.  Your best options with this game are:
+  - Run in window mode.
+  - Run in window mode and maximize the window to get near-full-screen mode without glitches.
+  - Run in full-screen mode and set your taskbar to autohide.  (Another PowerShell script?)
 - :large_blue_diamond: _Optional._  If the help program does not load (and it likely will not on Window Vi and later) try using one of the `WinHlp32.exe` installers from Microsoft.  Attempting to open the help system in-game should take you to the appropriate MS page but, if it does not, [look here](https://support.microsoft.com/en-us/kb/917607).  Currently, `WinHelp32.exe` installers are available for Windows Vista through Windows 8.1.  Windows 10 appears out of luck so far.
 
 ### RBXIT Win7 Patches
@@ -65,14 +67,57 @@ _(none needed)_ :+1:
 ### Outstanding Issues
 
 - There are 2 audio/music tracks on the CD and this installer does not point the game to anywhere to read them.
-- Difficulty with hiding the taskbar with Windows 10 (as addressed under Game Install above).  Others?
+- The full-screen game window does not stay on top of taskbar with Windows 10 (as addressed under Game Install above).  Others?  This can cause slight alignment problems with dialog windows versus their frames.
+- The "Windows >> Normal Window" menu item doesn't ever show as checked on some (any?) systems.
 - No help system under Windows 10 (as addressed under Game Install above).
 
 ----
 
 ## ![3D Ultra Pinball: The Lost Continent icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPTheLostContinent.png) [3·D Ultra Pinball: The Lost Continent](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
-_coming eventually_
+### Game Install
+
+- :white_check_mark: You have two options for installing for play without the CD (NoCD):
+  - :large_orange_diamond: Run Sierra's installer on the CD:
+    - Run `autorun.exe`.  Some hints:
+      - Choose `Small Install` (or, whatever, actually).
+      - Skip installing demos with the `Clear All` button.
+      - `(x) DO NOT Install Bookmarks` (they won't do you any good anyway).
+      - Do not check for updates (there aren't any -- this message is based on date and is misleading).
+      - `Register Later` (since it surely won't work).
+    - Anyway... after installation, copy these files from the CD `UPBALL3` folder to your install folder:
+      - `RESOURCE.001`
+      - `RESOURCE.MAP`
+      - `final1.avi` (you can skip this low-res one)
+      - `final2.avi` (you can skip this if you don't want the videos)
+      - `intro1.avi` (you can skip this low-res one)
+      - `intro2.avi` (you can skip this if you don't want the videos)
+    - With the fat `RESOURCE.001` in place, this file can now be removed:
+      - `OVERRIDE.DAT`
+  - :large_orange_diamond: Copy the `UPBALL3` folder from the CD to your hard drive.
+    - Crazy simple, huh?
+- :information_source: The intro and finale videos are already in Cinepak format and should play fine.
+- :information_source: The audio and visual settings are already defaulted at their highest:
+  - From in game: Main Menu >> Preferences >> Detail Level:
+    - [x] Use Ambient Sounds and Animations
+    - [x] Use 22 MHz Sounds
+    - [x] Use Multiple Sounds
+    - [x] Pre-load Animations
+- :warning: Full-screen mode can be problematic on later Windows versions with the game failing to stay on top of the taskbar.  Your best options with this game are:
+  - Run in window mode.
+  - Run in window mode and maximize the window to get near-full-screen mode without glitches.
+  - Run in full-screen mode and set your taskbar to autohide.  (Another PowerShell script?)
+- :large_blue_diamond: _Optional._  If the help program does not load (and it likely will not on Window Vi and later) try using one of the `WinHlp32.exe` installers from Microsoft.  Attempting to open the help system in-game should take you to the appropriate MS page but, if it does not, [look here](https://support.microsoft.com/en-us/kb/917607).  Currently, `WinHelp32.exe` installers are available for Windows Vista through Windows 8.1.  Windows 10 appears out of luck so far.
+
+### RBXIT Win7 Patches
+
+_(none needed)_ :+1:
+
+### Outstanding Issues
+
+- The full-screen game window does not stay on top of taskbar with Windows 10 (as addressed under Game Install above).  Others?  This can cause slight alignment problems with dialog windows versus their frames.
+- The "Windows >> Normal Window" menu item doesn't ever show as checked on some (any?) systems.
+- No help system under Windows 10 (as addressed under Game Install above).
 
 ----
 
@@ -88,6 +133,11 @@ _coming eventually_
 
 - :white_check_mark: Copy the `Thrillride` folder from the CD to your hard drive.
   - Note: The CD must be in the drive to verify and play the game.  This is not a cracks project so I can't help you there.  Albeit, because this project is about running old games on new machines, and because some new machines don't have CD drives, if you have the CD and another machine with a CD drive, [this application](http://sourceforge.net/projects/iso-creator-cs/) might be able to help you create a mountable virtual CD to help your situation.
+  - Then read [[Mount and unmount disk image on demand]].
+    - For example, I have a file in my `Thrillride` folder called `PinballNoCD.cmd` with these lines:
+      - `PowerShell Mount-DiskImage \"%CD%\Thrillride.iso\"`
+      - `Pinball`
+      - `PowerShell Dismount-DiskImage \"%CD%\Thrillride.iso\"`
 - :large_blue_diamond: _Optional._ :+1:  Download (linked below) and run Sierra's v1.0.1 update (from any folder).
 - :large_blue_diamond: _Optional._  If you want to see the intro video and the Pinball Vault videos, you need to install an Indeo 5 video codec.  The installer on the CD will likely not work on later systems.
   - [[Indeo Video codec install]]
