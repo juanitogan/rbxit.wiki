@@ -36,9 +36,12 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: Insert the CD into your CD-ROM drive (not your 5.25" floppy drive :wink:).
-- :white_check_mark: Download and run this 3rd-party installer from any folder (Windows XP and later):
-  - [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
+- :white_check_mark: You have two options for installing for play without the CD:
+  - 1. (_Favorite_) Copy the `UPBALL2` folder from the CD to your hard drive.
+    - Then, copy the `ENGLISH\HELP` folder from the CD to the `UPBALL2` folder on your hard drive (it does not need to be under an `ENGLISH` folder).
+  - 2. (_Not my favorite_) Download and run this 3rd-party installer from any folder (Windows XP and later):
+    - [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
+  - 3. Sierra's installer is 16-bit so this is not an option (it would be similar to _The Lost Continent_ instructions if it were).
 - :large_blue_diamond: _Optional._  If you want to see the intro and finale videos (instead of just hear them) you have a few options:
   - _(Easiest)_ Set the compatibility mode for `PINBALL2.EXE` to:
     - [x] Run this program in compatibility mode for: `Windows XP (Service Pack 3)` (or earlier)
@@ -51,7 +54,7 @@ _(none needed)_ :+1:
     - `ffmpeg -i INTRO1.AVI -vcodec cinepak -acodec copy INTRO1.new.AVI`
     - `ffmpeg -i INTRO2.AVI -vcodec cinepak -acodec copy INTRO2.new.AVI`
     - Run these commands then rename the files as appropriate to replace the old with the new.
-- :large_blue_diamond: _Optional._ :+1:  Crank up the audio and visual settings:
+- :large_blue_diamond: _Optional._ :+1:  Crank up the audio and visual settings (default turns these on but the 3rd-party installer defaults them off):
   - From in game: Main Menu >> Preferences >> Detail Level:
     - [x] Use Ambient Sounds and Animations
     - [x] Use 22 MHz Sounds
@@ -69,7 +72,10 @@ _(none needed)_ :+1:
 
 ### Outstanding Issues
 
-- There are 2 audio/music tracks on the CD and this installer does not point the game to anywhere to read them.
+- The opening video plays at 320x240 instead of 640x480.
+- There are 2 audio/music tracks on the CD.  Do with them what you will.
+- The "Main Menu >> Preferences >> Detail Level >> Use Digital Music" option gives the following message and I don't yet know what it is about:
+  - :warning: Digital music is not available on your system.
 - The full-screen game window does not stay on top of taskbar with Windows 10 (as addressed under Game Install above).  Others?  This can cause slight alignment problems with dialog windows versus their frames.
 - The "Windows >> Normal Window" menu item doesn't ever show as checked on some (any?) systems.
 - No help system under Windows 10 (as addressed under Game Install above).
@@ -81,12 +87,14 @@ _(none needed)_ :+1:
 ### Game Install
 
 - :white_check_mark: You have two options for installing for play without the CD:
-  - 1. Run Sierra's installer on the CD:
-    - Run `autorun.exe`.  Some hints:
+  - 1. Copy the `UPBALL3` folder from the CD to your hard drive.
+    - Crazy simple, huh?
+  - 2. Run Sierra's installer on the CD:
+    - Run `Autoplay.exe`.  Some hints:
       - Choose `Small Install` (or, whatever, actually).
-      - Skip installing demos with the `Clear All` button.
+      - `Clear All` demo installations.
       - `(x) DO NOT Install Bookmarks` (they won't do you any good anyway).
-      - Do not check for updates (there aren't any -- this message is based on date and is misleading).
+      - `No`, do not check for updates (there aren't any -- that message is based on date and is misleading).
       - `Register Later` (since it surely won't work).
     - Anyway... after installation, copy these files from the CD `UPBALL3` folder to your install folder:
       - `RESOURCE.001`
@@ -97,8 +105,6 @@ _(none needed)_ :+1:
       - `intro2.avi` (you can skip this if you don't want the videos)
     - With the fat `RESOURCE.001` in place, this file can now be removed:
       - `OVERRIDE.DAT`
-  - 2. Copy the `UPBALL3` folder from the CD to your hard drive.
-    - Crazy simple, huh?
 - :information_source: The intro and finale videos are already in Cinepak format and should play fine.
 - :information_source: The audio and visual settings are already defaulted at their highest:
   - From in game: Main Menu >> Preferences >> Detail Level:
@@ -109,6 +115,7 @@ _(none needed)_ :+1:
 - :warning: Full-screen mode can be problematic on later Windows versions with the game failing to stay on top of the taskbar.  Your best options with this game are:
   - Run in window mode.
   - Run in window mode and maximize the window to get near-full-screen mode without glitches.
+    - Restart after first maximizing to fix the game screen stretch dimensions.
   - Run in full-screen mode and set your taskbar to autohide.  (Another PowerShell script?)
 - :large_blue_diamond: _Optional._  If the help program does not load (and it likely will not on Window Vi and later) try using one of the `WinHlp32.exe` installers from Microsoft.  Attempting to open the help system in-game should take you to the appropriate MS page but, if it does not, [look here](https://support.microsoft.com/en-us/kb/917607).  Currently, `WinHelp32.exe` installers are available for Windows Vista through Windows 8.1.  Windows 10 appears out of luck so far.
 
@@ -118,6 +125,8 @@ _(none needed)_ :+1:
 
 ### Outstanding Issues
 
+- The "Main Menu >> Preferences >> Detail Level >> Use Digital Music" option gives the following message and I don't yet know what it is about:
+  - :warning: Digital music is not available on your system.
 - The full-screen game window does not stay on top of taskbar with Windows 10 (as addressed under Game Install above).  Others?  This can cause slight alignment problems with dialog windows versus their frames.
 - The "Windows >> Normal Window" menu item doesn't ever show as checked on some (any?) systems.
 - No help system under Windows 10 (as addressed under Game Install above).
