@@ -13,8 +13,11 @@
     - `ffmpeg -i FINALE.AVI -vcodec cinepak -acodec copy FINALE.new.AVI`
     - `ffmpeg -i UPB.AVI -vcodec cinepak -acodec copy UPB.new.AVI`
     - Run these commands then rename the files as appropriate to replace the old with the new.
-- :small_blue_diamond: _Very optional._  If you want to run in full-screen mode and are having trouble with the taskbar on top, in may help to set the compatibility mode for `PINBALL.EXE` to:
+- :warning: This game's near-full-screen autosized window can be problematic on later Windows versions with the game failing to stay on top of the taskbar.  Your options with this game are:
+  - Maximize the window and restart.  (This is what 99.999% of you want.)
+  - Leave the window normalized and set the compatibility mode for `PINBALL.EXE` to:
     - [x] Run this program in compatibility mode for: `Windows 98` (or earlier)
+    - But this is a pain for what you get.  There is no full-screen mode and this autosized window assumes a taskbar of a certain height along the bottom of the screen.  Thus, you might as well ignore this.  If you have the taskbar elsewhere, this will get the window on top of it but you will really get better results with the maximized option.
 
 ### RBXIT Win7 Patches
 
@@ -77,8 +80,8 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: You have two options for installing for play without the CD (NoCD):
-  - :large_orange_diamond: Run Sierra's installer on the CD:
+- :white_check_mark: You have two options for installing for play without the CD:
+  - 1. Run Sierra's installer on the CD:
     - Run `autorun.exe`.  Some hints:
       - Choose `Small Install` (or, whatever, actually).
       - Skip installing demos with the `Clear All` button.
@@ -94,7 +97,7 @@ _(none needed)_ :+1:
       - `intro2.avi` (you can skip this if you don't want the videos)
     - With the fat `RESOURCE.001` in place, this file can now be removed:
       - `OVERRIDE.DAT`
-  - :large_orange_diamond: Copy the `UPBALL3` folder from the CD to your hard drive.
+  - 2. Copy the `UPBALL3` folder from the CD to your hard drive.
     - Crazy simple, huh?
 - :information_source: The intro and finale videos are already in Cinepak format and should play fine.
 - :information_source: The audio and visual settings are already defaulted at their highest:
