@@ -72,7 +72,7 @@ _(none needed)_ :+1:
 
 ### Outstanding Issues
 
-- The opening video plays at 320x240 instead of 640x480.
+- The opening video plays at 320x240 instead of 640x480.  Switching the files around doesn't fix it.
 - There are 2 audio/music tracks on the CD.  Do with them what you will.
 - The "Main Menu >> Preferences >> Detail Level >> Use Digital Music" option gives the following message and I don't yet know what it is about:
   - :warning: Digital music is not available on your system.
