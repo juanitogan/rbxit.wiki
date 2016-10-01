@@ -36,7 +36,7 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: You have two options for installing for play without the CD:
+- :white_check_mark: There are two options for installing for play without the CD:
   - 1. (_Favorite_) Copy the `UPBALL2` folder from the CD to your hard drive.
     - Then, copy the `ENGLISH\HELP` folder from the CD to the `UPBALL2` folder on your hard drive (it does not need to be under an `ENGLISH` folder).
   - 2. (_Not my favorite_) Download and run this 3rd-party installer from any folder (Windows XP and later):
@@ -86,7 +86,7 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: You have two options for installing for play without the CD:
+- :white_check_mark: There are two options for installing for play without the CD:
   - 1. Copy the `UPBALL3` folder from the CD to your hard drive.
     - Crazy simple, huh?
   - 2. Run Sierra's installer on the CD:
@@ -135,7 +135,64 @@ _(none needed)_ :+1:
 
 ## ![3D Ultra Pinball: NASCAR icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPNASCAR.png) [3·D Ultra Pinball: NASCAR®](https://en.wikipedia.org/wiki/3-D_Ultra_Pinball)
 
-_coming eventually_
+### Game Install
+
+⚠️ Under construction.
+
+- :white_check_mark: There are two options for installing for play without the CD:
+  - 1. Copy the `NASCAR Pinball` folder from the CD to your hard drive.
+    - Crazy simple, huh?
+  - 2. Run Sierra's installer on the CD:
+    - Run `Autorun.exe`.  Some hints:
+      - Choose `Large Install`.
+      - `Cancel` out of the Indeo 5 video drivers installation.  It is ineffective.
+      - `(x) Do not install bookmarks` (they won't do you any good anyway).
+      - `No`, do not check for updates (there aren't any -- that message is based on date and is misleading).
+      - `Register Later` (since it surely won't work).
+    - The large install is sufficient to play without the CD as long as you don't mind the loss of the videos.  More on this below.
+- :large_blue_diamond: _Optional._ :+1:  Enable video playback without the CD.
+  - If you used Sierra's installer, copy the `NASCAR Pinball\avi` folder from the CD to the install folder on your hard drive.
+  - Regardless of how you copied in the `avi` folder, the game's `CDPath` Windows Registry entry needs to be pointed the parent folder.  For example:
+    - 32-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
+    - 64-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
+    - Set this: `CDPath=C:\Games\Sierra\NASCAR Pinball`
+    - More on this below.
+- :large_blue_diamond: _Optional._  If you want to see the intro video and the Pinball Vault videos, you need to install an Indeo 5 video codec.
+  - [[Indeo Video codec install]]
+  - _(An odd solution)_ Alternatively, re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
+    - `ffmpeg -i intro.avi -vcodec cinepak -acodec copy intro.new.avi`
+    - _etc._
+    - Run these commands then rename the files as appropriate to replace the old with the new.
+- :large_blue_diamond: _Optional._ :+1:  Enable on 16-bit audio and 16-bit graphics.
+  - See `data16\ThrillSeekers.txt` for more info.
+  - Move (or copy) all the files from `data16` (hard disk or CD) to your `data` folder.
+  - Add these two String Values (type REG_SZ) to the Windows Registry:
+    - 32-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
+    - 64-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
+    - Set this: `Audio Depth=16`
+    - And this: `Bit Depth=16`
+  - If you want to create your own REG file (such as `Pinball.reg`) for this and localizing the videos:
+    - `REGEDIT4`
+    - &nbsp;
+    - `[HKEY_LOCAL_MACHINE\SOFTWARE\Sierra On-Line\3D Ultra NASCAR Pinball\Settings]`
+    - `"CDPath"="C:\\Games\\Sierra\\NASCAR Pinball"`
+    - `"Audio Depth"="16"`
+    - `"Bit Depth"="16"`
+    - &nbsp;
+  - Install it with this command from a command window in administrator mode:
+    - `reg import "Pinball.reg" /reg:32`
+  - If you want to click-install a reg file on 64-bit Windows, you will likely need to change the key path in the file (this method is not guaranteed as some versions of Windows may push this to the 64-bit area instead of the 32-bit area of the registry):
+    - `[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Sierra On-Line\3D Ultra NASCAR Pinball\Settings]`
+- :small_blue_diamond: _Very optional._  Some dirt from the top menu can be seen in full-screen mode on Windows 10 (others?).  A small rectangle of pixels on the upper right outside of the game screen.  To get rid of it set the compatibility mode for `Pinball.exe` to:
+  - [x] Run this program in compatibility mode for `Windows 8`
+    - Any pre-10 version will do to change the look and feel of the top menu.
+
+### RBXIT Win7 Patches
+
+_(none needed)_ :+1:
+
+### Outstanding Issues
+
 
 ----
 
@@ -158,7 +215,7 @@ _coming eventually_
   - From in game: Main Menu >> Preferences >> Advanced >> Sound Quality.
 - :small_blue_diamond: _Very optional._  Turn on windowed mode (to get around errors when exiting the game).
   - From in game: Main Menu >> Preferences >> Display mode.
-- :small_blue_diamond: _Very optional._  Some dirt from the top menu can be seen in full-screen mode on Windows 10 (others?).  A small rectangle of pixels on the upper right outside of the game screen.   To get rid of it set the compatibility mode for `Pinball.exe` to:
+- :small_blue_diamond: _Very optional._  Some dirt from the top menu can be seen in full-screen mode on Windows 10 (others?).  A small rectangle of pixels on the upper right outside of the game screen.  To get rid of it set the compatibility mode for `Pinball.exe` to:
   - [x] Run this program in compatibility mode for `Windows 8` (any pre-10 version will do to change the look and feel of the top menu) 
 
 ### Sierra Updates
