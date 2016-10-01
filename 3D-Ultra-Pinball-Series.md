@@ -140,9 +140,7 @@ _(none needed)_ :+1:
 ⚠️ Under construction.
 
 - :white_check_mark: There are two options for installing for play without the CD:
-  - 1. Copy the `NASCAR Pinball` folder from the CD to your hard drive.
-    - Crazy simple, huh?
-  - 2. Run Sierra's installer on the CD:
+  - 1. Run Sierra's installer on the CD:
     - Run `Autorun.exe`.  Some hints:
       - Choose `Large Install`.
       - `Cancel` out of the Indeo 5 video drivers installation.  It is ineffective.
@@ -150,42 +148,42 @@ _(none needed)_ :+1:
       - `No`, do not check for updates (there aren't any -- that message is based on date and is misleading).
       - `Register Later` (since it surely won't work).
     - The large install is sufficient to play without the CD as long as you don't mind the loss of the videos.  More on this below.
-- :large_blue_diamond: _Optional._ :+1:  Enable video playback without the CD.
-  - If you used Sierra's installer, copy the `NASCAR Pinball\avi` folder from the CD to the install folder on your hard drive.
-  - Regardless of how you copied in the `avi` folder, the game's `CDPath` Windows Registry entry needs to be pointed the parent folder.  For example:
-    - 32-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
-    - 64-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
-    - Set this: `CDPath=C:\Games\Sierra\NASCAR Pinball`
-    - More on this below.
+  - 2. Copy the `NASCAR Pinball` folder from the CD to your hard drive.
 - :large_blue_diamond: _Optional._  If you want to see the intro video and the Pinball Vault videos, you need to install an Indeo 5 video codec.
   - [[Indeo Video codec install]]
   - _(An odd solution)_ Alternatively, re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
     - `ffmpeg -i intro.avi -vcodec cinepak -acodec copy intro.new.avi`
     - _etc._
     - Run these commands then rename the files as appropriate to replace the old with the new.
-- :large_blue_diamond: _Optional._ :+1:  Enable on 16-bit audio and 16-bit graphics.
-  - See `data16\ThrillSeekers.txt` for more info.
-  - Move (or copy) all the files from `data16` (hard disk or CD) to your `data` folder.
-  - Add these two String Values (type REG_SZ) to the Windows Registry:
+- :large_blue_diamond: _Optional._ :+1:  Enable video playback without the CD.
+  - :warning: If you don't know how to edit the Windows Registry, don't do any of this.
+  - If you used Sierra's installer, copy the `NASCAR Pinball\avi` folder from the CD to the install folder on your hard drive.
+  - Regardless of how you copied in the `avi` folder, the game's `CDPath` Windows Registry entry needs to be pointed to the parent folder.  For example:
     - 32-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
     - 64-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
-    - Set this: `Audio Depth=16`
-    - And this: `Bit Depth=16`
-  - If you want to create your own REG file (such as `Pinball.reg`) for this and localizing the videos:
-    - `REGEDIT4`
-    - &nbsp;
-    - `[HKEY_LOCAL_MACHINE\SOFTWARE\Sierra On-Line\3D Ultra NASCAR Pinball\Settings]`
-    - `"CDPath"="C:\\Games\\Sierra\\NASCAR Pinball"`
-    - `"Audio Depth"="16"`
-    - `"Bit Depth"="16"`
-    - &nbsp;
-  - Install it with this command from a command window in administrator mode:
-    - `reg import "Pinball.reg" /reg:32`
-  - If you want to click-install a reg file on 64-bit Windows, you will likely need to change the key path in the file (this method is not guaranteed as some versions of Windows may push this to the 64-bit area instead of the 32-bit area of the registry):
-    - `[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Sierra On-Line\3D Ultra NASCAR Pinball\Settings]`
-- :small_blue_diamond: _Very optional._  Some dirt from the top menu can be seen in full-screen mode on Windows 10 (others?).  A small rectangle of pixels on the upper right outside of the game screen.  To get rid of it set the compatibility mode for `Pinball.exe` to:
-  - [x] Run this program in compatibility mode for `Windows 8`
-    - Any pre-10 version will do to change the look and feel of the top menu.
+      - Set `CDPath` to `C:\Games\Sierra\NASCAR Pinball` (correct this for your path).
+    - More on this below.
+- :large_blue_diamond: _Optional._ :+1:  Enable on 16-bit audio and 16-bit graphics.
+  - :warning: If you don't know how to edit the Windows Registry, don't do any of this.
+  - See `NASCAR Pinball\data16\ThrillSeekers.txt` for more info.
+  - Move (or copy) all the files from `NASCAR Pinball\data16` (hard disk or CD) to your `NASCAR Pinball\data` folder.
+  - Add two new entries to the Windows Registry:
+    - 32-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
+    - 64-bit Windows: `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Sierra On-Line\3D Ultra NASCAR Pinball\Settings`
+      - Add new String Value `Audio Depth` with a value of `16`.
+      - Add new String Value `Bit Depth` with a value of `16`.
+    - If you want to create your own .reg file (such as `Pinball.reg`) to set 16-bit as well as video path, it would contain these lines and blank lines (correct the `CDPath`):
+      - `REGEDIT4`
+      - &nbsp;
+      - `[HKEY_LOCAL_MACHINE\SOFTWARE\Sierra On-Line\3D Ultra NASCAR Pinball\Settings]`
+      - `"CDPath"="C:\\Games\\Sierra\\NASCAR Pinball"`
+      - `"Audio Depth"="16"`
+      - `"Bit Depth"="16"`
+      - &nbsp;
+    - Install it by running this from a command window in administrator mode:
+      - `reg import "Pinball.reg" /reg:32`
+    - If you want to click-install a .reg file on 64-bit Windows, you will likely need to change the key path in the file (this method is not guaranteed as some versions of Windows may force this to the 64-bit area instead of the 32-bit area of the registry):
+      - `[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Sierra On-Line\3D Ultra NASCAR Pinball\Settings]`
 
 ### RBXIT Win7 Patches
 
@@ -193,6 +191,9 @@ _(none needed)_ :+1:
 
 ### Outstanding Issues
 
+- Some dirt from the top menu can be seen in full-screen mode on Windows 10 (others?): a small rectangle of pixels on the upper right outside of the game screen.  To get rid of it set the compatibility mode for `Pinball.exe` to:
+  - [x] Run this program in compatibility mode for `Windows 8`
+    - Any pre-10 version will work to change the look and feel of the top menu.
 
 ----
 
@@ -215,8 +216,6 @@ _(none needed)_ :+1:
   - From in game: Main Menu >> Preferences >> Advanced >> Sound Quality.
 - :small_blue_diamond: _Very optional._  Turn on windowed mode (to get around errors when exiting the game).
   - From in game: Main Menu >> Preferences >> Display mode.
-- :small_blue_diamond: _Very optional._  Some dirt from the top menu can be seen in full-screen mode on Windows 10 (others?).  A small rectangle of pixels on the upper right outside of the game screen.  To get rid of it set the compatibility mode for `Pinball.exe` to:
-  - [x] Run this program in compatibility mode for `Windows 8` (any pre-10 version will do to change the look and feel of the top menu) 
 
 ### Sierra Updates
 
@@ -229,3 +228,6 @@ _(none needed)_ :+1:
 ### Outstanding Issues
 
 - Two crash messages on Windows 10 (others?) when exiting from in full-screen mode.  We're exiting!  Not a big deal.  Run in windowed mode if you wan to get around them.
+- Some dirt from the top menu can be seen in full-screen mode on Windows 10 (others?): a small rectangle of pixels on the upper right outside of the game screen.  To get rid of it set the compatibility mode for `Pinball.exe` to:
+  - [x] Run this program in compatibility mode for `Windows 8`
+    - Any pre-10 version will work to change the look and feel of the top menu.
