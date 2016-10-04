@@ -142,7 +142,7 @@ _(none needed)_ :+1:
   - 2. Run Sierra's installer on the CD:
     - Run `Autorun.exe`.  Some hints:
       - Choose `Large Install`.
-      - `Cancel` out of the Indeo 5 video drivers installation.  It is ineffective.
+      - `Cancel` out of the Indeo 5 video codecs installation.  It is ineffective.
       - `(x) Do not install bookmarks` (they won't do you any good anyway).
       - `No`, do not check for updates (there aren't any -- that message is based on date and is misleading).
       - `Register Later` (since it surely won't work).
@@ -201,17 +201,33 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: Copy the `Thrillride` folder from the CD to your hard drive.
-  - Note: The CD must be in the drive to verify and play the game.  This is not a cracks project so I can't help you there.  Albeit, because this project is about running old games on new machines, and because some new machines don't have CD drives, if you have the CD and another machine with a CD drive, [this application](http://sourceforge.net/projects/iso-creator-cs/) might be able to help you create a mountable virtual CD to help your situation.
+- :white_check_mark: Presented are two options for installing but both require the CD (or CD ISO) to play:
+  - 1. Copy the `Thrillride` folder from the CD to your hard drive.
+    - You can delete the `*.avi` and `*.mov` files from `Thrillride\data` if you want.
+  - 2. Run Sierra's installer on the CD:
+    - Run `AutoPlay.exe`.  Some hints:
+      - `No`, do not check for updates (it won't work).
+      - `Register Later` (since it surely won't work).
+      - The Indeo 5 video codecs installation still works.  All it seems to do is enable the dormant files on the system.  (It also adds an iyvu9_32.dll for some mixed-up reason.)  Consider this before agreeing to these codecs: [[Indeo Video codec install]].
+        - If you do install these codecs, there is no need to reboot on modern systems like it will ask you to.  Codecs are enabled instantly these days.
+- :information_source:  The CD must be in the drive to verify and play the game.  This is not a cracks project so I can't help you there.  Albeit, because this project is about running old games on new machines, and because some new machines don't have CD drives, if you have the CD and another machine with a CD drive, [this application](http://sourceforge.net/projects/iso-creator-cs/) should be able to help you create a mountable virtual CD to help your situation.
   - Then read [[Mount and unmount disk image on demand]].
     - For example, I have a file in my `Thrillride` folder called `PinballNoCD.cmd` with these lines:
       - `PowerShell Mount-DiskImage \"%CD%\Thrillride.iso\"`
       - `Pinball`
       - `PowerShell Dismount-DiskImage \"%CD%\Thrillride.iso\"`
-- :large_blue_diamond: _Optional._ :+1:  Download (linked below) and run Sierra's v1.0.1 update (from any folder).
-- :large_blue_diamond: _Optional._  If you want to see the intro video and the Pinball Vault videos, you need to install an Indeo 5 video codec.  The installer on the CD will likely not work on later systems.
+  - Furthermore, the game merely looks for a disc with a `Thrillride` volume name.  Thus, you can minimize the ISO size by creating one with no content and that volume name (oops, I guess I sorta just cracked it).  I'll let you figure out how to do that (hint: an ISO does not need to be created from a disc).
+    - If you also want the intro video and Hershey commercials, create an ISO with this file structure:
+      - :open_file_folder: `Thrillride`
+        - :open_file_folder: `data`
+          - :movie_camera: `Hershey1.avi`, :movie_camera: `Hershey2.avi`, :movie_camera: `Intro.avi`
+    - If you also want to re-encode these videos to avoid Indeo 5 altogether, here's a hint:
+      - ~~`ffmpeg -i Intro.old.avi -vcodec h264 -acodec aac Intro.avi`~~
+      - `ffmpeg -i Intro.old.avi -vcodec cinepak -acodec copy Intro.avi`
+      - Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  This comes at a at a small loss in quality and a slight color shift.  (I don't bother with this and use _ffdshow_ for my codecs instead.)
+- :large_blue_diamond: _Optional._  If you want to see the intro video and the Hershey commercials, you need to install an Indeo 5 video codec.
   - [[Indeo Video codec install]]
-  - (I tried re-encoding the AVIs but it seems the game wants to load them from the CD.  Hint, in case someone finds an _easy_ way around this: `ffmpeg -i Intro.old.avi -vcodec h264 -acodec aac Intro.avi` -- Scratch that, this is Video for Windows, not DirectShow, so this is your best [less than great] option among the old default VFW codecs that still work: `ffmpeg -i Intro.old.avi -vcodec cinepak -acodec copy Intro.avi`)
+- :large_blue_diamond: _Optional._ :+1:  Download and run Sierra's v1.0.1 update ([[below|3D Ultra Pinball Series#sierra-updates]]) from any folder.
 - :large_blue_diamond: _Optional._ :+1:  Turn on 16-bit audio.
   - From in game: Main Menu >> Preferences >> Advanced >> Sound Quality.
 - :small_blue_diamond: _Very optional._  Turn on windowed mode (to get around errors when exiting the game).
@@ -230,4 +246,7 @@ _(none needed)_ :+1:
 
 ### Outstanding Issues
 
-- Two crash messages on Windows 10 (others?) when exiting from in full-screen mode.  We're exiting!  Not a big deal.  Run in windowed mode if you wan to get around them.
+- Two crash messages on Windows 10 (others?) when exiting from in full-screen mode.  We're exiting!  Annoying, but not spending much time on trying to fix.  Run in windowed mode if you want to avoid these messages.
+- If you select a menu item or button that takes you out of the game but leaves the game open (Thrillride Home/Thrillride Web Site, View ReadMe file, or HERSHEYPARK :registered: Home), it can be difficult to get back.  On Windows 10, try opening the _start menu_ and then selecting Thrillride from the _taskbar_ while the start menu is still open.
+- Links to the Thrillride Home/Thrillride Web Site, of course, don't work.  The Hershey Park one does.
+- After the 1.0.1 upgrade, the menu item and button to View ReadMe file will instead search your path for any readme.txt and open the first one it finds.  To fix this, rename `ReadMe101.txt` to `ReadMe.txt` in your `Thrillride` folder.
