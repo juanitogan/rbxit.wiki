@@ -45,7 +45,7 @@
       - [x] DirectPlay
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `minigolf.exe` to:
   - [x] Run in 640 x 480 screen resolution
-- :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|3D Ultra MiniGolf Series#rbxit-win7-patches]]) from your `MiniGolf` folder.
+- :white_check_mark: Download and run the RBXIT Win7 Patch (below) from your `MiniGolf` folder.
 
 ### RBXIT Win7 Patches
 
