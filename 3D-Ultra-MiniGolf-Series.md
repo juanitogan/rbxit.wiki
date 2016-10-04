@@ -3,7 +3,8 @@
 ### Game Install
 
 - :white_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
-- :small_blue_diamond: _Very optional._  Download (see below) and run Sierra's v1.1 update (from any folder).  This adds the network play feature but I also lost background music.
+- :small_blue_diamond: _Very optional._  Download and run Sierra's v1.1 update ([[below|3D Ultra MiniGolf Series#sierra-updates]]) from any folder.
+  - This adds the network play feature but I also lost background music.
 - :large_blue_diamond: _Optional._  MiniGolf v1.1 on Windows 10.  Install DirectPlay for network gaming:
   - Hit the Windows key
   - Start typing "Turn Windows features on or off" and select it when the Start menu finds it
@@ -11,7 +12,7 @@
       - [x] DirectPlay
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `MINIGOLF.EXE` to:
   - [x] Run in 640 x 480 screen resolution
-- :white_check_mark: Download (see below) and run the RBXIT Win7 Patch from your `MINIGOLF` folder.
+- :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|3D Ultra MiniGolf Series#rbxit-win7-patches]]) from your `MINIGOLF` folder.
 
 ### Sierra Updates
 
@@ -44,7 +45,7 @@
       - [x] DirectPlay
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `minigolf.exe` to:
   - [x] Run in 640 x 480 screen resolution
-- :white_check_mark: Download (see below) and run the RBXIT Win7 Patch from your `MiniGolf` folder.
+- :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|3D Ultra MiniGolf Series#rbxit-win7-patches]]) from your `MiniGolf` folder.
 
 ### RBXIT Win7 Patches
 
