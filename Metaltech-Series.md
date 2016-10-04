@@ -13,7 +13,7 @@ You ready for this?...  Really??
 - :white_check_mark: Mount the ISO image (or put the disc in the drive if you have a disc).
 - :white_check_mark: On your hard drive, create the folder where you want to install the game.
   - For example, this is the folder I created: `C:\Games\Sierra\ES2`
-- :white_check_mark: Download and unzip the [[RBXIT Win7 Tools|Metaltech Series#rbxit-win7-tools]] (below) to the game folder you just created (`ES2`).
+- :white_check_mark: Download and unzip the RBXIT Win7 Tools ([[below|Metaltech Series#rbxit-win7-tools]]) to the game folder you just created (`ES2`).
 - :white_check_mark: Run the `CopyFromCDToHere.bat` batch command file from the command line or by clicking on it.
   - When prompted, enter the letter of your drive with the game CD or the mounted ISO.
   - As the name of the file implies, this will then copy all the needed game files from your CD into the current folder.  It will also create a couple of needed configuration files in the `DATA` folder.
