@@ -73,9 +73,11 @@ _(none needed)_ :+1:
 ### Outstanding Issues
 
 - The opening video plays at 320x240 instead of 640x480.  Switching the files around doesn't fix it.
-- There are 2 audio/music tracks on the CD.  Do with them what you will.
 - The "Main Menu >> Preferences >> Detail Level >> Use Digital Music" option gives the following message and I don't yet know what it is about:
   - :warning: Digital music is not available on your system.
+- MIDI music does not respond to the music volume settings.  If your audio driver has a volume slider for FM Synth then you can control MIDI volume that way (this is becoming less common).  For other options [see info on MIDIVOL](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).
+- The game CD has 2 audio tracks in addition to the data track.  The two tracks appear to be identical except that the first has exactly 3 extra seconds of silence at the end.  Perhaps this was intended as background music instead of the MIDI files but I have my doubts since it is so short.  Anyhow, if you want some hints as to what to do with them, see this guide:
+  - [[Playing background music tracks from Enhanced CDs]]
 - The full-screen game window does not stay on top of taskbar with Windows 10 (as addressed under Game Install above).  Others?  This can cause slight alignment problems with dialog windows versus their frames.
 - The "Windows >> Normal Window" menu item doesn't ever show as checked on some (any?) systems.
 - No help system under Windows 10 (as addressed under Game Install above).
@@ -127,6 +129,7 @@ _(none needed)_ :+1:
 
 - The "Main Menu >> Preferences >> Detail Level >> Use Digital Music" option gives the following message and I don't yet know what it is about:
   - :warning: Digital music is not available on your system.
+- MIDI music does not respond to the music volume settings.  If your audio driver has a volume slider for FM Synth then you can control MIDI volume that way (this is becoming less common).  For other options [see info on MIDIVOL](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).
 - The full-screen game window does not stay on top of taskbar with Windows 10 (as addressed under Game Install above).  Others?  This can cause slight alignment problems with dialog windows versus their frames.
 - The "Windows >> Normal Window" menu item doesn't ever show as checked on some (any?) systems.
 - No help system under Windows 10 (as addressed under Game Install above).
