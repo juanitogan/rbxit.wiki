@@ -102,6 +102,13 @@ TASKKILL /IM dxwnd.exe /T /F
 
 Maybe a future patch release will include this and other helpers for setting up DxWnd.
 
+### Music
+
+The game CD has three audio tracks on it in addition to the data track.  The first two tracks are the background music (bgm) for during game play.  The third track is the bgm for the menus.  Curiously, the menus have a backup track (same music, lower quality) in the data files so that menus have bgm whether or not the CD is present.
+
+On Windows 10, the game will play one track of bgm in game and then quit playing music.  See this guide for ideas on ripping the audio tracks and what to do next:
+- [[Playing background music tracks from Enhanced CDs]]
+
 ### Outstanding Issues
 
 - I swung and missed at Windows 7 with the compatibility settings. :sob:  The `DisableUserCallbackException` flag is not effective with this game on Windows 7 like it is on Windows 10 (and should also be effective on Windows 8).  The kernel messaging system this flag works with was created for Windows 7 and did not become fully mature until Windows 7 SP1.  Then, in Windows 8, they changed the default behavior of this system.  Or, something like that.  Thus, the miss with Windows 7 even though it supports that flag (even if you can't find it in Compatibility Administrator).  I still hope to find a fix for Windows 7, other than DxWnd, but it's not looking good.
