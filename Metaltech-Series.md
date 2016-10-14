@@ -71,14 +71,15 @@ _(n/a)_
 
 Music?  What about music?  Oh, that!
 
-Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the CD-Extra audio tracks.  That would require an image of the CD.  That was either an oversight, an attempt to keep it simple, or a licensing issue with the artists.  Thus, I don't have an example CD to work from to include a ripping tool for adding the music to the game on the hard drive.  The Sierra Help Pages has an installer that can do this ripping for you and mod the game files to play them.  See above under [[Other Third-party Tools|Metaltech Series#other-third-party-tools]] in case you missed it.  Use if it works for you and if this matters to you.  That installer will also download MP3s of the tracks for you if you don't have them.  I have no idea of the legality of that and take no responsibility for what you do there.  Aside from all that...
+Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the audio tracks from Enhanced CDs.  That would require an image of the CD.  That was either an oversight, an attempt to keep it simple, or a licensing issue with the artists.  Thus, I don't have an example CD to work from regarding this.  The Sierra Help Pages has an installer that can do this ripping for you and mod the game files to play them.  See above under [[Other Third-party Tools|Metaltech Series#other-third-party-tools]] in case you missed it.  Use if it works for you and if this matters to you.  That installer will also download MP3s of the tracks for you if you don't have them.  I have no idea of the legality of that and take no responsibility for what you do there.  Aside from all that...
   - If you have the CD and want to fiddle with trying to play the music from the CD in-game, in theory it should work if you change the first line of `DATA\drive.cfg` to your CD drive.  For example:
     - `D:`
     - `C:\Games\Sierra\ES2`
   - If that doesn't work, try copying the SIERRA.INF file from your CD to your ES2 folder and add these two lines to the bottom (although, I bet they only apply to the installer and not to anything the game references):
     - `[Misc]`
     - `SourceDir=D:\`
-  - Otherwise, you can rip the tracks yourself with your favorite ripper that can find CD-Extra tracks (such as [foobar2000](http://www.foobar2000.org/)).  Then, maybe, write a batch file to launch these tracks as a playlist along with the game.  Maybe I'll work on that soon for all these games.  Not a perfect solution but good enough probably.  It would be even closer to original design if it could wait for `DBSIM.EXE` to startup before playing.
+  - Otherwise, see this guide for more ideas on ripping and what to do next:
+    - [[Playing background music tracks from Enhanced CDs]]
 
 ### Outstanding Issues
 
