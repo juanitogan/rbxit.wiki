@@ -26,6 +26,13 @@
 
 _(none needed)_ :+1:
 
+### Music
+
+The game CD has 4 audio tracks on it in addition to the data track.  These are the background music (bgm) tracks for during game play.  (The bgm for the menus must be in the data files.)  On Windows 10, the bgm does not respond to the music volume settings.
+
+On Windows 10, the game will play one track of bgm in game and then quit playing music. See this guide for ideas on ripping the audio tracks and what to do next:
+- [[Playing background music tracks from Enhanced CDs]]
+
 ### Outstanding Issues
 
 - Network gaming not yet tested.  See [[CyberStorm 1|CyberStorm 1#game-install]] for possible hints.
