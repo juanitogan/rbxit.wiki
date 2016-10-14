@@ -61,12 +61,12 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 - :small_blue_diamond: _Very optional._  After making sure the patch is working, set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
 - :information_source: But, why run in 640&nbsp;x&nbsp;480 when _CyberStorm_ can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
+  - Run in full-screen mode (recommended):
+    - [x] Game always fills entire screen
+      - [x] Use extra screen real-estate for battle terrain
   - Run in windowed mode and maximize the window before launching a mission (risky because only certain window sizes will render correctly):
     - [ ] Game always fills entire screen
       - [x] _Use extra screen real-estate for battle terrain_
-  - Run in full-screen mode:
-    - [x] Game always fills entire screen
-      - [x] Use extra screen real-estate for battle terrain
 - :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 :-1: -- the size of a lower-res wide-screen monitor -- when filling the entire screen.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768... which is a wide-screen alternative supported by many GPUs.  (The horizontal resolution must be a multiple of 4.)
     - To automatically work around the 1366x768 caveat, [[see this|Display resolution shortcuts]].  (The latest RBXIT patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 
