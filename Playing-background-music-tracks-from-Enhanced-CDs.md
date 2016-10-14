@@ -8,6 +8,8 @@ Before you can escape from your CD you must, of course, rip the audio tracks fro
 
 ## Batch Files for BGM and Game Launching
 
+:boom:**FOR ADVANCED USERS ONLY**:boom:
+
 These batch files assume your game is good with looping all audio tracks.  If your game uses specific tracks for specific levels of the game, then you will need to be much more creative than what these batch files provide.  You could, for example, set the repeat to just one track and then use a tool like AutoHotKey to set different tracks to different hotkeys.  But that sounds like too much trouble when you could Alt+Tab over to your music player and switch tracks that way.  Really, that sounds like too much trouble too and you should look for solutions like what I described above at The Sierra Help Pages.
 
 Some advantages with these batch files:
