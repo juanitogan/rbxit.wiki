@@ -5,7 +5,7 @@ _(the X x's itself out)_
 
 ### ![3D Ultra MiniGolf icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) [[3·D Ultra MiniGolf Series|3D Ultra MiniGolf Series]]
 
-### ![3D Ultra Pinball icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPinball.png) [[3·D Ultra Pinball Series|3D Ultra Pinball Series]] (install info, no patches)
+### ![3D Ultra Pinball icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPinball.png) [[3·D Ultra Pinball Series|3D Ultra Pinball Series]] (install info, no patches needed)
 
 ### ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png) [[CyberStorm Series]]
 
