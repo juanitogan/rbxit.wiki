@@ -16,7 +16,7 @@ Some advantages with these batch files:
 - Batch files always work if the tools you are calling work.  Installers/patches sometimes break for mysterious reasons.
 - You can define your own playlists.  For example, _CyberStorm_, as originally made, loops the first two tracks in game and the third track is the menu track.  By setting up your own playlists here, you have the option to loop all three tracks in game... or even grab the four tracks from _CyberStorm 2_ and loop all seven.  Maybe even do random or shuffle looping.
 
-:warning: **You need to be comfortable with reading and editing batch files (a type of text file) for any of this to work for you.  That, too, is beyond the scope of this wiki and site.  Beware of working with the line continuation character: `^`.**
+:warning: **You need to be comfortable with reading and editing batch files (a type of text file) for any of this to work for you.  That, too, is beyond the scope of this wiki and site.  Beware of working with the line-continuation character: `^`.**
 
 Here are three batch file options...
 
