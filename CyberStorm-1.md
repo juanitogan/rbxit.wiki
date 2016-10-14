@@ -4,7 +4,7 @@
 
 ### Because Nothing Good Comes Easy
 
-A second solution has been discovered for running CyberStorm (thanks to Hybrid for pointing me to [DxWnd](https://sourceforge.net/projects/dxwnd/)).  This both helps and hurts because there is no one solution for all Windows versions and use cases.  I shall now _attempt_ to summarize it and bring some clarity.
+A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid for pointing me to [DxWnd](https://sourceforge.net/projects/dxwnd/)).  This both helps and hurts because there is no one solution for all Windows versions and use cases.  I shall now _attempt_ to summarize it and bring some clarity.
 
 #### Which Solutions Work on Which OS
 
@@ -16,9 +16,9 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 | **10**    | **standard** | :x: | :warning:* | :warning: |
 | **10**    | **admin**    | :white_check_mark: | :x: | :x: |
 
-\* With the right settings, DxWnd can run CyberStorm successfully without my patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
+\* With the right settings, DxWnd can run _CyberStorm_ successfully without my patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
 
-:warning: DxWnd hooked games on Windows 10 are playable but only annoyingly so.  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
+:warning: DxWnd-hooked _CyberStorm_ on Windows 10 is playable but only annoyingly so.  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
 
 | User&nbsp;Type | Description |
 |:---------:|:----------- |
@@ -41,7 +41,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
 - :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm 1#sierra-updates]]) from any folder.  (Optional, because some players don't like the strategy balance tweaks in this update.  I don't know the game well enough to comment. :scream_cat:)
 - :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
-- :white_check_mark: If you need or want to use [DxWnd](https://sourceforge.net/projects/dxwnd/) to hook the game, download it and unpack it somewhere.  (Such as `C:\Games\DxWnd`.)
+- :white_check_mark: **Only** if you need or want to use [DxWnd](https://sourceforge.net/projects/dxwnd/) to hook the game, download it and unpack it somewhere.  (Such as `C:\Games\DxWnd`.)
   - :bangbang: Before you go any further, be sure to run or click `CSTORM-Compatibility-Unset.bat` in your `CSTORM` folder to get those settings out of the way of DxWnd.  You missed this step if DxWnd throws this error:
     - :warning: CreateProcess ERROR 740
   - Click `dxwnd.exe` to start the hook control panel.
@@ -60,7 +60,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
   - Given enough time, I will eventually include tools to help here such as a DXW export file.
 - :small_blue_diamond: _Very optional._  After making sure the patch is working, set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
-- :information_source: But, why run in 640&nbsp;x&nbsp;480 when CyberStorm can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
+- :information_source: But, why run in 640&nbsp;x&nbsp;480 when _CyberStorm_ can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
   - Run in windowed mode and maximize the window before launching a mission (risky because only certain window sizes will render correctly):
     - [ ] Game always fills entire screen
       - [x] _Use extra screen real-estate for battle terrain_
@@ -86,7 +86,7 @@ A second solution has been discovered for running CyberStorm (thanks to Hybrid f
 
 ### Automation
 
-If you want to automate launching and shutting down DxWnd with CyberStorm, you might put a batch file in your `CSTORM` folder that looks like this:
+If you want to automate launching and shutting down DxWnd with _CyberStorm_, you might put a batch file in your `CSTORM` folder that looks like this:
 
 ```
 SETLOCAL ENABLEEXTENSIONS
@@ -104,7 +104,7 @@ Maybe a future patch release will include this and other helpers for setting up 
 
 ### Music
 
-The game CD has three audio tracks on it in addition to the data track.  The first two tracks are the background music (bgm) for during game play.  The third track is the bgm for the menus.  Curiously, the menus have a backup track (same music, lower quality) in the data files so that menus have bgm whether or not the CD is present.
+The game CD has 3 audio tracks on it in addition to the data track.  The first two tracks are the background music (bgm) for during game play.  The third track is the bgm for the menus.  Curiously, the menus have a backup track (same music, lower quality) in the data files so that menus have bgm whether or not the CD is present.
 
 On Windows 10, the game will play one track of bgm in game and then quit playing music.  See this guide for ideas on ripping the audio tracks and what to do next:
 - [[Playing background music tracks from Enhanced CDs]]
@@ -287,7 +287,7 @@ NOTE: DxWnd is still rapidly evolving, so no guarantees on how long these settin
 
 - [ ] Run in Window
   - You could leave this checked and everything seems cool (if you leave Injection Mode at the default of SetWindowsHook).  But that was a red :fish: that took me a while to get past.  This setting should run the game in a window by default.  It did not.
-  - Running games in windows instead of full screen is the primary feature of DxWnd and the window position and size settings are children to this.  CyberStorm, however, does not need to be in a window to run on modern Windows.  Thus, if you always run CS full screen, you might as well turn this off to avoid possible complication with future versions (although, I reserve the right to have guessed the future completely backwards).
+  - Running games in windows instead of full screen is the primary feature of DxWnd and the window position and size settings are children to this.  _CyberStorm_, however, does not need to be in a window to run on modern Windows.  Thus, if you always run CS full screen, you might as well turn this off to avoid possible complication with future versions (although, I reserve the right to have guessed the future completely backwards).
   - If you do want to run CS in a window, you are in for a bit of a headache if it is anything other than CS's own 640x480 window mode.  To use DxWnd to run CS in a window, keep in mind that you are really setting CS to run full screen and using DxWnd's features to force it into a window (pretending that your full screen is smaller than what it really is).  My experience here, however, is that mouse autoscroll of the playfield no longer works correctly and I could not find a DxWnd setting to fix it (CS seems to detect the forced window and thinks it is 640x480).  Thus, you will probably want to turn the autoscroll feature off in the game.  Also, be aware that the window width setting must be a multiple of 4 for this game.  Thus, in theory, you can use this to get around the 1366x768 caveat by setting the window to ~1364x768 (minus whatever adjustments you have to make for the thickness of the window border).
     - For windowing to work with CS, leave this setting checked and then also set (discussed later):
       - Hook >> Injection mode >> _check:_ (x) Inject suspended process
