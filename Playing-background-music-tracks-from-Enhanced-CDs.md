@@ -1,10 +1,24 @@
-On the latest Windows versions, some games are starting to fail to find and play the _[Red Book](https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio)_ audio tracks on [Enhanced CDs](https://en.wikipedia.org/wiki/Enhanced_CD).  These tracks are typically used for background music (bgm).  For example, _[[CyberStorm|CyberStorm 1]]_, on Windows 10, will play one track once, in game, but fail to move the second track and loop the playlist.  Furthermore, CD-ROM drives are becoming less common these days forcing a new solution regardless of the game's ability to play the tracks from the CD.
+On the latest Windows versions, some games are starting to fail to find and play the _[Red Book](https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio)_ audio tracks on [Enhanced CDs](https://en.wikipedia.org/wiki/Enhanced_CD).  These tracks are typically used for background music (bgm).  For example, _[[CyberStorm|CyberStorm 1]]_, on Windows 10, will play one track once, in game, but fail to move to the second track and loop the playlist.  Furthermore, CD-ROM drives are becoming less common these days forcing a new solution regardless of the game's ability to play the tracks from the CD.
 
-Presented below are some "quick and dirty" workarounds to this situation :boom:**FOR ADVANCED USERS ONLY**:boom:.  Alternatively, "Collector" of [The Sierra Help Pages](http://www.sierrahelp.com) has created some new installers that also modify the games to call a custom DLL to play MP3 files instead of look for audio tracks on the CD.  In particular, I know his [Metaltech: Earthsiege II 32-bit Installer](www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html) does this.  I don't care to steal his solution or duplicate his work (I can't really afford the time) so if you are looking for a game that he hasn't created a solution for yet, [ask him about it](http://www.sierrahelp.com/forums/).
+Presented below are some workarounds to this situation :boom:**FOR DARING USERS ONLY**:boom:.
 
 #### Ripping Tracks
 
-Before you can escape from your CD you must, of course, rip the audio tracks from it to your preferred audio file format.  This wiki does not cover how to rip.  Most readers probably already know exactly what to do here but, if you don't, there are plenty of other resources out there for that.  If you don't have your favorite ripper already installed, Windows Media Player can rip Enhanced CDs just fine.  There are a jillion rippers out there so, if you want some other ripper suggestions, I use [Exact Audio Copy](http://exactaudiocopy.de) when I'm feeling dweeby about audio and/or disc purity, and [foobar2000](http://www.foobar2000.org) the rest of the time.  All free.  I prefer well-built appliances over pretty gizmos.
+Before you can escape from your CD you must, of course, rip the audio tracks from it to your preferred audio file format.  This wiki does not cover how to rip.  Most readers probably already know exactly what to do here but, if you don't, there are plenty of other resources out there for that.  If you don't have your favorite ripper already installed, Windows Media Player can rip Enhanced CDs just fine.  There are a jillion rippers out there so, if you want some other ripper suggestions, I use [Exact Audio Copy](http://exactaudiocopy.de) when I'm feeling dweeby about audio and/or disc purity, and [foobar2000](http://www.foobar2000.org) the rest of the time.  All free.  I prefer well-built appliances over pretty gizmos even though some of those gizmos are friendlier to novice users.
+
+## Mod Tool: \_inmm.dll
+
+:boom:**FOR SEMI-ADVANCED USERS**:boom:
+
+_\_inmm.dll_ is more than a file but also the name of a set of tools for modding your game's EXE to play and loop local media files instead of files or CD-DA tracks off of the CD.  It does this by replacing calls to Microsoft's standard DLL, `WINMM.DLL`, with calls to their own `_inmm.dll`.  Hence, the strange name.
+
+Here's a guide in English by Play-Old-PC-Games.com:
+
+- https://www.play-old-pc-games.com/compatibility-tools/_inmm-dll-tutorial
+
+I don't know much about this tool yet and will post more as I learn more.
+
+It may help to know that "Collector" of [The Sierra Help Pages](http://www.sierrahelp.com) has created some new installers that not only rip the CD-DA tracks for you, but also use this tool to modify the game for you.  In particular, I know his [Metaltech: Earthsiege II 32-bit Installer](www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html) does this.  So, look there for any solutions he may already have or, perhaps, [ask him to create one](http://www.sierrahelp.com/forums/).
 
 ## Batch Files for BGM and Game Launching
 
