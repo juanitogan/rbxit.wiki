@@ -34,10 +34,17 @@
 
 ## ![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png) [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
 
+a.k.a. _Family Fun 3D Minigolf deLuxe_
+
 ### Game Install
 
 - :white_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
+  - :warning: European copies include too many files in too many places when you do this.  Therefore, delete these files from your `Minigolf` folder after copying:
+    - `*.rbx` (actually, it is just `main.rbx` -- the patcher patches `DATA\main.rbx`, not this copy)
+    - `*.mid`
+    - `*.tap` _(the American copies don't have tape files ???)_
 - :large_blue_diamond: _Optional._ :+1:  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
+  - :information_source: European copies already have this in the right place.  Remove it if you don't want it.
 - :large_blue_diamond: _Optional._  Windows 10.  Install DirectPlay for network gaming:
   - Hit the Windows key
   - Start typing "Turn Windows features on or off" and select it when the Start menu finds it
@@ -49,7 +56,7 @@
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v2.0: [3DUltraMiniGolfDeluxe-20-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/all.r1/3DUltraMiniGolfDeluxe-20-Win7fix.r2.exe)
+:white_check_mark: v2.0 **(USA and Europe copies)**: [3DUltraMiniGolfDeluxe-20-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r3/3DUltraMiniGolfDeluxe-20-Win7fix.r3.exe)
 
 ### Outstanding Issues
 
