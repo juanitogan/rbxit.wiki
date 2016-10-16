@@ -65,6 +65,10 @@ a.k.a. _Family Fun 3D Minigolf deLuxe_
 - MIDI music does not respond to the music volume settings.  If your audio driver has a volume slider for FM Synth then you can control MIDI volume that way (this is becoming less common).  For other options [see info on MIDIVOL](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).
 - MP3 music is loud and does not quiet much with the volume settings.  Volume for an MP3 file can be changed without rewriting the audio data.  [See info on MP3Gain](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).  (I dropped my MiniGolf MP3 files by 6dB across the set.  These files are unusually loud for today's codecs.)
 
+### Acknowledgments
+
+Thank you to Max for helping to get the European copies included in this patch.
+
 ----
 
 ## ![3D Ultra MiniGolf Deluxe Demo icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) 3·D Ultra MiniGolf Deluxe Demo
