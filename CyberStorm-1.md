@@ -16,14 +16,14 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 | **10**    | **standard** | :x: | :warning:* | :warning: |
 | **10**    | **admin**    | :white_check_mark: | :x: | :x: |
 
-\* With the right settings, DxWnd can run _CyberStorm_ successfully without my patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
-
-:warning: DxWnd-hooked _CyberStorm_ on Windows 10 is playable but only annoyingly so.  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
-
 | User&nbsp;Type | Description |
 |:---------:|:----------- |
 | **standard** | Most employee accounts on corporate systems. May also be friend and family accounts on personal systems if you set them up that way. |
 | **admin**    | Most primary user accounts on personal systems. |
+
+\* With the right settings, DxWnd can run _CyberStorm_ successfully without my patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
+
+:warning: DxWnd-hooked _CyberStorm_ on Windows 10 is playable but only annoyingly so.  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
 
 **NOTE:** Multi-player network gaming should work on all systems with just the RBXIT patch because you can't save a network game anyway.  Just don't accidentally hit save or load to crash the game (and you can use DxWnd to help avoid that).  So, start some LAN games at the office already!  Why play [_Die Siedler von Catan_](https://en.wikipedia.org/wiki/Catan) or try to teach the massive rule set to [_BattleTech_](https://en.wikipedia.org/wiki/BattleTech) when you can jack up Cybrids instead?
 
