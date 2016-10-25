@@ -4,7 +4,7 @@
 
 ### Because Nothing Good Comes Easy
 
-A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid for pointing me to [DxWnd](https://sourceforge.net/projects/dxwnd/)).  This both helps and hurts because there is no one solution for all Windows versions and use cases.  I shall now _attempt_ to summarize it and bring some clarity.
+A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid for finding it and pointing me to [DxWnd](https://sourceforge.net/projects/dxwnd/)).  This both helps and hurts because there is no one solution for all Windows versions and use cases.  I shall now _attempt_ to summarize it and bring some clarity.
 
 #### Which Solutions Work on Which OS
 
