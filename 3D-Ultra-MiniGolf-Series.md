@@ -5,13 +5,13 @@
 - :white_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
   - :warning: Don't create a path with a space in it or else the MIDI music will not play (among other issues).
     - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
-- :small_blue_diamond: _Very optional._  Download and run Sierra's v1.1 update ([[below|3D Ultra MiniGolf Series#sierra-updates]]) from any folder.
-  - This adds the network play feature but I also lost background music.
-- :large_blue_diamond: _Optional._  MiniGolf v1.1 on Windows 10.  Install DirectPlay for network gaming:
-  - Hit the Windows key
-  - Start typing "Turn Windows features on or off" and select it when the Start menu finds it
-    - [x] Legacy Components
-      - [x] DirectPlay
+- :large_blue_diamond: _Optional._  Download and run Sierra's v1.1 update ([[below|3D Ultra MiniGolf Series#sierra-updates]]) from any folder.
+  - This adds the network play feature.
+  - :large_blue_diamond: _Optional._  MiniGolf v1.1 on Windows 10.  Install DirectPlay for network gaming:
+    - Hit the Windows key
+    - Start typing "Turn Windows features on or off" and select it when the Start menu finds it
+      - [x] Legacy Components
+        - [x] DirectPlay
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `MINIGOLF.EXE` to:
   - [x] Run in 640 x 480 screen resolution
 - :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|3D Ultra MiniGolf Series#rbxit-win7-patches]]) from your `MINIGOLF` folder.
