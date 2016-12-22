@@ -185,4 +185,4 @@ TASKKILL /IM vlc.exe /T /F
 
 There are, certainly, other media players out there that you can control like this.  Knock yourself out using them.  This is all I cared to find time for to test and write up (which takes a surprising amount of time).  I looked at WinAmp briefly and saw various plugins for command line control (and not much control built in).  Several links were dead and I wasn't about to try to sort through it all.  I also looked into Media Player Classic briefly and determined that it won't get you much further than Windows Media Player.
 
-Also, just about anything is possible if you are willing to write [AutoHotkey](https://www.autohotkey.com) scripts.
+Also, just about anything is possible if you are willing to write [AutoHotkey](https://www.autohotkey.com) scripts to help control any of the above mentioned players.
