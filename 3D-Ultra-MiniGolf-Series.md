@@ -3,6 +3,8 @@
 ### Game Install
 
 - :white_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
+  - :warning: Don't create a path with a space in it or else the MIDI music will not play (among other issues).
+    - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
 - :small_blue_diamond: _Very optional._  Download and run Sierra's v1.1 update ([[below|3D Ultra MiniGolf Series#sierra-updates]]) from any folder.
   - This adds the network play feature but I also lost background music.
 - :large_blue_diamond: _Optional._  MiniGolf v1.1 on Windows 10.  Install DirectPlay for network gaming:
@@ -16,19 +18,22 @@
 
 ### Sierra Updates
 
-:large_blue_diamond: : v1.0 to v1.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
+:large_blue_diamond: : v1.0 to v1.1 **(English and German)**: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v1.0 and v1.1: [3DUltraMiniGolf-10-11-Win7fix.r2.exe](https://github.com/juanitogan/rbxit/releases/download/all.r1/3DUltraMiniGolf-10-11-Win7fix.r2.exe)
+:white_check_mark: v1.0 and v1.1 **(English and German)**: [3DUltraMiniGolf-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r3/3DUltraMiniGolf-10-11-Win7fix.r3.exe)
 
 ### Outstanding Issues
 
 - Very few GFX on the Preferences screen work.  Same on various other UI screens.  More of a Sierra issue than a Windows issue, I believe.
-- Mouse clicks can carry past one screen and into the next, probably due to fast processors these days and poor event handling.  Thus, the intro screens to the holes are often not seen and the voice overs for them get piled up on the putter announcement voice overs.  More of a Sierra issue than a Windows issue, I believe.
-- v1.1: No music.  ???  Pretty strange this gets broken with the v1.1 update.  (Although, with v1.0 it appears if you rename the `MINIGOLF` folder or place it under a path with spaces in it, you will lose music as well.  Possibly related but a quick browse through the EXE didn't reveal any path problems.)
+- If you turn the music off (or have a space in your path so that the music cannot play), the intro screens to the holes are then skipped and the voice overs for them get piled on top of the putter announcement voice overs.
 - v1.1: If you lose the game screens while attempting to set up networking, hit Alt+Tab to bring hidden dialogs back to the front to regain control.
 - Other issues same as listed for MiniGolf Deluxe below.  Get a copy of Deluxe if you can.  It cleans up the above issues.
+
+### Acknowledgments
+
+Thank you to Timo Salmen for helping to get the German language edition included in this patch.
 
 ----
 
@@ -39,7 +44,7 @@ a.k.a. _Family Fun 3D Minigolf deLuxe_
 ### Game Install
 
 - :white_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
-  - :warning: European copies include too many files in too many places when you do this.  Therefore, delete these files from your `Minigolf` folder after copying:
+  - :warning: European copies include too many files in too many places when you do this.  Therefor, delete these files from your `Minigolf` folder after copying:
     - `*.rbx` (actually, it is just `main.rbx` -- the patcher patches `DATA\main.rbx`, not this copy)
     - `*.mid`
     - `*.tap` _(the American copies don't have tape files ???)_
