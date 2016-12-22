@@ -107,7 +107,7 @@ _(none needed)_ :+1:
       - `intro2.avi` (you can skip this if you don't want the videos)
     - With the fat `RESOURCE.001` in place, this file can now be removed:
       - `OVERRIDE.DAT`
-- :information_source: The intro and finale videos are already in Cinepak format and should play fine.
+- :information_source: The intro and finale videos are in Cinepak format and should play fine on all Windows versions to date.
 - :information_source: The audio and visual settings are already defaulted at their highest:
   - From in game: Main Menu >> Preferences >> Detail Level:
     - [x] Use Ambient Sounds and Animations
