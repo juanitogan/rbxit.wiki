@@ -136,7 +136,7 @@ TASKKILL /IM foobar2000.exe /T
 
 ( Foobar doesn't like `TASKKILL /F` (it complains on restart).  It is too difficult to kill foobar via `TASKKILL /FI "WINDOWTITLE eq GuessTheName*" /T`. )
 
-### 4. Most Flexible: VLC media player
+### 3. Most Flexible: VLC media player
 
 The nice thing about VLC is nothing set on the command line sticks outside of the batch session.  Not even the global keys.
 
@@ -184,3 +184,5 @@ TASKKILL /IM vlc.exe /T /F
 ### Others
 
 There are, certainly, other media players out there that you can control like this.  Knock yourself out using them.  This is all I cared to find time for to test and write up (which takes a surprising amount of time).  I looked at WinAmp briefly and saw various plugins for command line control (and not much control built in).  Several links were dead and I wasn't about to try to sort through it all.  I also looked into Media Player Classic briefly and determined that it won't get you much further than Windows Media Player.
+
+Also, just about anything is possible if you are willing to write [AutoHotkey](https://www.autohotkey.com) scripts.
