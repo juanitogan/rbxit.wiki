@@ -204,9 +204,9 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: Presented are two options for installing but both require the CD (or CD ISO) to play:
+- :white_check_mark: Presented are two options for installing and both require the CD (or CD ISO) to play:
   - 1. Copy the `Thrillride` folder from the CD to your hard drive.
-    - You can delete the `*.avi` and `*.mov` files from `Thrillride\data` if you want.
+    - You can delete the `*.avi` and `*.mov` files from `Thrillride\data` if you want.  The game looks for these files on the CD and will not check your hard drive.
   - 2. Run Sierra's installer on the CD:
     - Run `AutoPlay.exe`.  Some hints:
       - `No`, do not check for updates (it won't work).
@@ -249,7 +249,7 @@ _(none needed)_ :+1:
 
 ### Outstanding Issues
 
-- Two crash messages on Windows 10 (others?) when exiting from in full-screen mode.  We're exiting!  Annoying, but not spending much time on trying to fix.  Run in windowed mode if you want to avoid these messages.
+- Two crash messages on Windows 10 (others?) when exiting from full-screen mode.  We're exiting.  Annoying, but not spending much time on trying to fix.  Run in windowed mode if you want to avoid these messages.
 - If you select a menu item or button that takes you out of the game but leaves the game open (Thrillride Home/Thrillride Web Site, View ReadMe file, or HERSHEYPARK :registered: Home), it can be difficult to get back.  On Windows 10, try opening the _start menu_ and then selecting Thrillride from the _taskbar_ while the start menu is still open.
 - Links to the Thrillride Home/Thrillride Web Site, of course, don't work.  The Hershey Park one does.
 - After the 1.0.1 upgrade, the menu item and button to View ReadMe file will instead search your path for any readme.txt and open the first one it finds.  To fix this, rename `ReadMe101.txt` to `ReadMe.txt` in your `Thrillride` folder.
