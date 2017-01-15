@@ -82,7 +82,7 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 
 ### Homebrew Mods
 
-:question::question::question: v1.2: There was a mod known as "V1.2" that appeared on [The Junkyard](http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-%28Now-it-actually-works!%29) forums.  If you have it, please contact me so that I may host it possibly.
+:question::question::question: v1.2: There was a mod known as "V1.2" that appeared on [The Junkyard](http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-%28Now-it-actually-works!%29) forums ([thread archived here](http://web.archive.org/web/20121128141129/http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-(Now-it-actually-works!))).  If you have it, please contact me so that I may host it possibly.
 
 ### Automation
 
