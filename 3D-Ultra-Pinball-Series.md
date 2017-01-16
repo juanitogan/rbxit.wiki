@@ -38,7 +38,7 @@ _(none needed)_ :+1:
 
 - :white_check_mark: There are two options for installing for play without the CD:
   - 1. (_Favorite_) Copy the `UPBALL2` folder from the CD to your hard drive.
-    - Then, copy the `ENGLISH\HELP` folder from the CD to the `UPBALL2` folder on your hard drive (it does not need to be under an `ENGLISH` folder).
+    - Then, copy the `ENGLISH\HELP` folder from the CD to the `UPBALL2` folder on your hard drive so that you now have a `UPBALL2\HELP` folder (it does not need to be under an `ENGLISH` folder).
   - 2. (_Not my favorite_) Download and run this 3rd-party installer from any folder (Windows XP and later):
     - [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
   - 3. Sierra's installer is 16-bit so this is not an option (it would be similar to _The Lost Continent_ instructions if it were).
