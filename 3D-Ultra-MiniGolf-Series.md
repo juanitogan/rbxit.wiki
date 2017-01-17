@@ -26,7 +26,7 @@ This underrated game fills a niche shared by few other games: broad appeal (as i
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v1.0 and v1.1 **(English and German)**: [3DUltraMiniGolf-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r3/3DUltraMiniGolf-10-11-Win7fix.r3.exe)
+:white_check_mark: v1.0 and v1.1 **(USA and Germany)**: [3DUltraMiniGolf-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r3/3DUltraMiniGolf-10-11-Win7fix.r3.exe)
 
 ### Outstanding Issues
 
@@ -37,7 +37,7 @@ This underrated game fills a niche shared by few other games: broad appeal (as i
 
 ### Acknowledgments
 
-Thank you to Timo Salmen for helping to get the German language edition included in this patch.
+Thank you to Timo Salmen for helping to get the German-language edition included in this patch.
 
 ----
 
@@ -65,7 +65,7 @@ a.k.a. _Family Fun 3D Minigolf deLuxe_
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v2.0 **(USA and Europe copies)**: [3DUltraMiniGolfDeluxe-20-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r3/3DUltraMiniGolfDeluxe-20-Win7fix.r3.exe)
+:white_check_mark: v2.0 **(USA, Europe, and Germany)**: [3DUltraMiniGolfDeluxe-20-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r4/3DUltraMiniGolfDeluxe-20-Win7fix.r4.exe)
 
 ### Outstanding Issues
 
@@ -76,7 +76,9 @@ a.k.a. _Family Fun 3D Minigolf deLuxe_
 
 ### Acknowledgments
 
-Thank you to Max for helping to get the European copies included in this patch.
+Thank you to Max for helping to get the European edition included in this patch.
+
+Thank you to lones710 for helping to get the German-language edition included in this patch.
 
 ----
 
