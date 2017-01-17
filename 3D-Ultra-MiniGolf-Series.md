@@ -1,3 +1,7 @@
+This underrated game fills a niche shared by few other games: broad appeal (as in family-friendly), turn-based, multiplayer, and even networkable (across the internet if you know how to set up your own VPN).  With 1,833 audio clips, it has more production value and depth than most realize.  It is deserving of finding the original 3D models and re-releasing the courses under a modern 3D game engine.
+
+----
+
 ## ![3D Ultra MiniGolf icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) [3·D Ultra MiniGolf](http://sierrachest.com/index.php?a=g&id=108&fld=s)
 
 ### Game Install
