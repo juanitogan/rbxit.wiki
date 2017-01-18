@@ -1,8 +1,8 @@
-## ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png) [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
+## ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png) MissionForce: CyberStorm
 
 **Due to great demand for fixes to this beloved game -- and the lengthy troubleshooting section I've written -- _MissionForce: CyberStorm_ has been promoted to its own page here:**
 
-## [[:boom: CyberStorm 1 :boom:|CyberStorm 1]]
+### [[:boom: CyberStorm 1 :boom:|CyberStorm 1]]
 
 ----
 
