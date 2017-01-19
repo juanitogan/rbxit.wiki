@@ -11,17 +11,21 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 | Windows | User Type | RBXIT Win7 Patch | DxWnd Hook | RBXIT + DxWnd |
 |:-------:|:---------:|:----------------:|:----------:|:-------------:|
 | **Vi**sta |              | _probably same as 7_ |  |  |
-| **7**     | **all**      | :x: | :white_check_mark:* | :white_check_mark: |
+| **7**     | **all**      | :x: | :white_check_mark: :information_source: | :white_check_mark: |
 | **8**.x   |              | _probably same as 10_ |  |  |
-| **10**    | **standard** | :x: | :warning:* | :warning: |
 | **10**    | **admin**    | :white_check_mark: | :x: | :x: |
+| **10**    | **standard** | :x: | :warning: :information_source: | :warning: |
 
 | User&nbsp;Type | Description |
 |:---------:|:----------- |
+| **admin**    | Most primary user accounts on personal systems. Administrator accounts on corporate systems. |
 | **standard** | Most employee accounts on corporate systems. May also be friend and family accounts on personal systems if you set them up that way. |
-| **admin**    | Most primary user accounts on personal systems. |
 
-\* With the right settings, DxWnd can run _CyberStorm_ successfully without my patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether or not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
+:white_check_mark: Works.
+
+:x: Doesn't work.
+
+:information_source: With the right settings, DxWnd can run _CyberStorm_ successfully without the RBXIT patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether or not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
 
 :warning: DxWnd-hooked _CyberStorm_ on Windows 10 is playable but only annoyingly so.  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
 
