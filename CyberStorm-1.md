@@ -41,7 +41,7 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
   - https://archive.org/details/missionforce-cyberstorm
     - Note: At last check, this was a Europe copy, so try the **Europe** RBXIT patch with it.
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
-  - With all installs like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to something like `C:\Games` instead.
+  - With all older games like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to a simple (DOS-like) path instead such as `C:\Games`.
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
