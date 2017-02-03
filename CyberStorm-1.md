@@ -35,8 +35,11 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 
 ### Game Install
 
-**NOTE:** You should **not** go into the compatibility tab for CSTORM.exe and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd hook to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
+**NOTE:** You should **not** go into the compatibility tab for `CSTORM.EXE` and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd hook to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
 
+- :white_check_mark: Currently, you can download an ISO copy of the game at:
+  - https://archive.org/details/missionforce-cyberstorm
+    - Note: At last check, this was a Europe copy, so try the **Europe** RBXIT patch with it.
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
   - With all installs like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to something like `C:\Games` instead.
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
@@ -52,7 +55,7 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
   - In the DxWnd interface, select Edit >> Add.
   - In the Target dialog, the minimal changes from default are ([[I will explain these elsewhere|CyberStorm 1#dxwnd-settings-explained]]):
     - Main >> Name: CyberStorm _(or whatever)_
-    - Main >> Path: _\<your path to CSTORM.exe\>_
+    - Main >> Path: _\<your path to CSTORM.EXE\>_
     - Main >> Generic >> _uncheck:_ [_] Run in Window
     - Hook >> Injection mode >> _select:_ (x) Inject suspended process
     - Input >> Cursor handling >> _uncheck:_ [_] Correct mouse position
@@ -71,7 +74,7 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
   - Run in windowed mode and maximize the window before launching a mission (risky because only certain window sizes will render correctly):
     - [ ] Game always fills entire screen
       - [x] _Use extra screen real-estate for battle terrain_
-- :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 :-1: -- the size of a lower-res wide-screen monitor -- when filling the entire screen.  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768... which is a wide-screen alternative supported by many GPUs.  (The horizontal resolution must be a multiple of 4.)
+- :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 when filling the entire screen (the size of a lower-res wide-screen monitor). :-1:  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768... which is a wide-screen alternative supported by many GPUs.  (The horizontal resolution must be a multiple of 4.)
     - To automatically work around the 1366x768 caveat, [[see this|Display resolution shortcuts]].  (The latest RBXIT patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify.)
 
 ### Sierra Updates
