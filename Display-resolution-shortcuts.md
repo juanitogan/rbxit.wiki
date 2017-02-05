@@ -30,6 +30,14 @@ SOMEGAME.EXE
 
 Color depth and refresh rate can also be set with a third and fourth number after the width and height.  Multiple monitors can be set different ways.  The `/exit` parameter is to avoid loading the system tray tool, if it is desired to keep it unloaded.  See their website for more details.
 
+### Display Changer in a Shortcut
+
+[Display Changer](http://12noon.com/?page_id=80) is another free utility much like MultiRes.  It can be used in a batch file but also had the advantage of optionally being a one-line command that you can add to a shortcut if you are adverse to creating batch files.  The Target field in a shortcut would look like this:
+
+`dc.exe -width=1024 -height=768 "C:\Games\SomeGame\SOMEGAME.EXE"`
+
+I suspect, however, the one-line option may not work well if other wrappers might be needed to launch a game.  Thus, if you need to go to a batch file and this one-line option doesn't work for you there, MultiRes might be a better option because it has a `/restore` flag.
+
 ### Call a PowerShell Script from a Batch File
 
 PowerShell 1.0 was built into Windows Vista.  PowerShell 2.0 was built into Windows 7 and is also available for XP SP3 and Vista.  Thus, a PowerShell script is a good option for setting resolution without "installing" any software such as MultiRes.
