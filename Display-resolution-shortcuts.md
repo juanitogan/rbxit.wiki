@@ -32,7 +32,7 @@ Color depth and refresh rate can also be set with a third and fourth number afte
 
 ### Display Changer in a Shortcut
 
-[Display Changer](http://12noon.com/?page_id=80) is another free utility much like MultiRes.  It can be used in a batch file but also had the advantage of optionally being a one-line command that you can add to a shortcut if you are adverse to creating batch files.  The Target field in a shortcut would look like this:
+[Display Changer](http://12noon.com/?page_id=80) is another free utility much like MultiRes.  It can be used in a batch file but also has the advantage of optionally being a one-line command that you can add to a shortcut if you are adverse to creating batch files.  The Target field in a shortcut would look like this:
 
 `dc.exe -width=1024 -height=768 "C:\Games\SomeGame\SOMEGAME.EXE"`
 
