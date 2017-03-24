@@ -41,7 +41,7 @@ I include this only because WMP is built in and you may find this good enough.
 This is fairly limited compared to the others because you cannot set it to startup in paused mode, cannot set loop type, and cannot set the volume from the batch file.  You must set WMP to loop before launching this batch file.
 
 ##### `CSTORM-WMP.bat`
-```
+```batch
 SETLOCAL ENABLEEXTENSIONS
 
 REM NOTE: Must previously set WMP to repeat.  Cannot do it from command line.
@@ -65,7 +65,7 @@ TASKKILL /IM wmplayer.exe /T /F
 
 An alternate exit command is:
 
-```
+```batch
 TASKKILL /FI "WINDOWTITLE eq Windows Media Player" /T /F
 ```
 
@@ -91,7 +91,7 @@ Foobar requires setting your global hotkeys in the program before using these ba
 ( If you are looking for an option to control looping of a single track for specific levels, you may want to set hotkeys for Next and Previous as well. )
 
 ##### `CSTORM-foobar2000.bat`
-```
+```batch
 SETLOCAL ENABLEEXTENSIONS
 
 REM NOTE: Setting volume and repeat order here will stick outside of this batch session.
@@ -130,7 +130,7 @@ REM CALL CSTORM-1360x768.bat
 
 An alternate exit command is:
 
-```
+```batch
 TASKKILL /IM foobar2000.exe /T
 ```
 
@@ -147,7 +147,7 @@ The nice thing about VLC is nothing set on the command line sticks outside of th
 ( If you are looking for an option to control looping of a single track for specific levels, you may want to set hotkeys for `--global-key-next` and `--global-key-prev` as well. )
 
 ##### `CSTORM-VLC.bat`
-```
+```batch
 SETLOCAL ENABLEEXTENSIONS
 
 REM Replace --loop with --random if you desire.
