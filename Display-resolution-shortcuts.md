@@ -20,7 +20,7 @@ Note: 8-bit and 16-bit color depth can also be forced here as well.
 [MultiRes](http://www.entechtaiwan.com/util/multires.shtm) can also be called from a batch/command file to both set a specified resolution before a game and to restore the original resolution after a game.  For example:
 
 ##### `SOMEGAME-1024x768.bat`
-```
+```batch
 @echo You can find MultiRes at www.entechtaiwan.com/util/multires.shtm
 @echo.
 "%ProgramFiles(x86)%\MultiRes\MultiRes.exe" /1024,768 /exit
@@ -45,7 +45,7 @@ PowerShell 1.0 was built into Windows Vista.  PowerShell 2.0 was built into Wind
 This solution was written by Andy Schneider and is found [here](http://blogs.technet.com/b/heyscriptingguy/archive/2010/07/07/hey-scripting-guy-how-can-i-change-my-desktop-monitor-resolution-via-windows-powershell.aspx).  You can take the heart of his function and put it into a script file:
 
 ##### `SetRes.ps1`
-```
+```powershell
 <#
 
 From a script found here:
@@ -211,7 +211,7 @@ Add-Type $pinvokeCode -ErrorAction SilentlyContinue
 You can then call this script from a batch or command file (the following assumes SetRes.ps1 is in the same folder as the calling batch file):
 
 ##### `SOMEGAME-1024x768.bat`
-```
+```batch
 PowerShell.exe -NoProfile -ExecutionPolicy Bypass -File "%CD%\SetRes.ps1" 1024 768
 SOMEGAME.EXE
 PowerShell.exe -NoProfile -ExecutionPolicy Bypass -File "%CD%\SetRes.ps1" 1366 768
@@ -220,7 +220,7 @@ PowerShell.exe -NoProfile -ExecutionPolicy Bypass -File "%CD%\SetRes.ps1" 1366 7
 The caveats with this script versus MultiRes is that it cannot set color bit depth, refresh rate, specify which monitor (I haven't tested it with multiple monitors yet but I would assume it sets monitor 1), or restore the original setting.  Color depth can be set to 8-bit or 16-bit as noted at the top of this topic with the application compatibility setting.  There is no immediate solution to refresh rate and monitor selection (although this script looks like it could be expanded to include `dmDisplayResolution` easily enough).  The original display settings can be restored with some more creative batch work such as writing them to a temp file (like MultiRes does) like so:
 
 ##### `SOMEGAME-1024x768.bat`
-```
+```batch
 PowerShell.exe -NoProfile ^
   (Get-WmiObject -Class Win32_VideoController).CurrentHorizontalResolution.ToString() ^
   + \" \" + ^
