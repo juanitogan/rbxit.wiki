@@ -134,7 +134,7 @@ Thank you to Hybrid for finding the DxWnd workaround for Windows 7.
 
 Thank you to Khell for reporting my 32-bit mistake and testing the fix.
 
-Thank you to @ScarabParamit for preserving and resurrecting the v1.2 homebrew mod for us.
+Thank you to ScarabParamit for preserving and resurrecting the v1.2 homebrew mod for us.
 
 ----
 
