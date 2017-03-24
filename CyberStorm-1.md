@@ -97,7 +97,7 @@ Crow! (Richard Worhatch), Seraphim, Borg_Down, and SiopaomanX, of [The Junkyard]
 
 If you want to automate launching and shutting down DxWnd with _CyberStorm_, you might put a batch file in your `CSTORM` folder that looks like this:
 
-```
+```batch
 SETLOCAL ENABLEEXTENSIONS
 SET parent=%~dp0
 CD C:\Games\DxWnd
