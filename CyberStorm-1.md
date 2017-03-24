@@ -8,8 +8,8 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 
 #### Which Solutions Work on Which OS
 
-| Windows | User Type | RBXIT Win7 Patch | DxWnd Hook | RBXIT + DxWnd |
-|:-------:|:---------:|:----------------:|:----------:|:-------------:|
+| Windows   | User Type    | RBXIT Win7 Patch | DxWnd Hook | RBXIT + DxWnd |
+|:---------:|:------------:|:----------------:|:----------:|:-------------:|
 | **Vi**sta |              | _probably same as 7_ |  |  |
 | **7**     | **all**      | :x: | :white_check_mark: :information_source: | :white_check_mark: |
 | **8**.x   |              | _probably same as 10_ |  |  |
@@ -17,9 +17,9 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 | **10**    | **standard** | :x: | :warning: :information_source: | :warning: |
 
 | User&nbsp;Type | Description |
-|:---------:|:----------- |
-| **admin**    | Most primary user accounts on personal systems. Administrator accounts on corporate systems. |
-| **standard** | Most employee accounts on corporate systems. May also be friend and family accounts on personal systems if you set them up that way. |
+|:--------------:|:----------- |
+| **admin**      | Most primary user accounts on personal systems. Administrator accounts on corporate systems. |
+| **standard**   | Most employee accounts on corporate systems. May also be friend and family accounts on personal systems if you set them up that way. |
 
 :white_check_mark: Works.
 
@@ -89,7 +89,9 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 
 ### Homebrew Mods
 
-:question::question::question: v1.2: There was a mod known as "V1.2" that appeared on [The Junkyard](http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-%28Now-it-actually-works!%29) forums ([thread archived here](http://web.archive.org/web/20121128141129/http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-(Now-it-actually-works!))).  If you have it, please contact me so that I may host it possibly.
+:large_blue_diamond: CyberStorm Single Player v1.2: [CyberStorm-12-HomebrewMod.zip](https://github.com/juanitogan/rbxit/releases/download/cs1.mod.r1/CyberStorm-12-HomebrewMod.zip)
+
+Crow! (Richard Worhatch), Seraphim, Borg_Down, and SiopaomanX, of [The Junkyard](http://legacy.the-junkyard.net/) forums, created their own mod of CyberStorm to improve the single-player experience.  In their own words, "We plan to create a mod of Cyberstorm, arming the Cybrids both more intelligently and more powerfully, to make the single player game more interesting."  Their modded `CSTORM.EXE` should work fine with the other fixes here.  You can read the [instructions and original thread at the Internet Archive](http://web.archive.org/web/20121128141129/http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-(Now-it-actually-works!)).  (Frustratingly, The Junkyard Forums went down shortly after I created this patch.  I tried to gain access before they went down but no one responded.)
 
 ### Automation
 
@@ -131,6 +133,8 @@ Thank you to Carel de Bruin for helping to get the Europe patch built and tested
 Thank you to Hybrid for finding the DxWnd workaround for Windows 7.
 
 Thank you to Khell for reporting my 32-bit mistake and testing the fix.
+
+Thank you to @ScarabParamit for preserving and resurrecting the v1.2 homebrew mod for us.
 
 ----
 
