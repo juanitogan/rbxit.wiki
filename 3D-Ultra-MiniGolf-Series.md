@@ -1,4 +1,4 @@
-This underrated game fills a niche shared by few other games: broad appeal (as in family-friendly), turn-based, multiplayer, and even networkable (across the internet if you know how to set up your own VPN).  With 1,833 audio clips, it has more production value and depth than most realize.  It is deserving of finding the original 3D models and re-releasing the courses under a modern 3D game engine.
+This underrated game fills a niche shared by few other games: broad appeal (as in family-friendly), turn-based, multiplayer, and even networkable (across the internet if you know how to set up your own VPN).  With **1,833 audio clips**, it has more production value and depth than most realize.  It is deserving of finding the original 3D models and re-releasing the courses under a modern 3D game engine.
 
 ----
 
@@ -6,6 +6,10 @@ This underrated game fills a niche shared by few other games: broad appeal (as i
 
 ### Game Install
 
+- :white_check_mark: Abandonware copies can be found here:
+  - :us: ?
+  - :de: ?
+  - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=843
 - :white_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
   - :warning: Don't create a path with a space in it or else the MIDI music will not play (among other issues).
     - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
@@ -14,6 +18,7 @@ This underrated game fills a niche shared by few other games: broad appeal (as i
   - :large_blue_diamond: _Optional._  MiniGolf v1.1 on Windows 10.  Install DirectPlay for network gaming:
     - Hit the Windows key
     - Start typing "Turn Windows features on or off" and select it when the Start menu finds it
+    - Enable these options:
       - [x] Legacy Components
         - [x] DirectPlay
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `MINIGOLF.EXE` to:
@@ -22,41 +27,55 @@ This underrated game fills a niche shared by few other games: broad appeal (as i
 
 ### Sierra Updates
 
-:large_blue_diamond: : v1.0 to v1.1 **(English and German)**: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
+:large_blue_diamond: : v1.0 to v1.1, **English and German**: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
+
+:exclamation::exclamation::exclamation: **WANTED:** The French update to v1.1 from Sierra, `MGPAT11F.EXE`. :fr:
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v1.0 and v1.1 **(USA and Germany)**: [3DUltraMiniGolf-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r3/3DUltraMiniGolf-10-11-Win7fix.r3.exe)
+:white_check_mark: v1.0 and v1.1, **English and German**: [3DUltraMiniGolf-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r3/3DUltraMiniGolf-10-11-Win7fix.r3.exe) :us: + :de:
+
+:white_check_mark: v1.0 only! **French**: [3DUltraMiniGolf-French-10-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.f.patch.r4/3DUltraMiniGolf-French-10-Win7fix.r4.exe) :fr:
 
 ### Outstanding Issues
 
 - Very few GFX on the Preferences screen work.  Same on various other UI screens.  More of a Sierra issue than a Windows issue, I believe.
-- If you turn the music off (or have a space in your path so that the music cannot play), the intro screens to the holes are then skipped and the voice overs for them get piled on top of the putter announcement voice overs.
+- If you turn the music off (or have a space in your path so that the music cannot play [or maybe running v1.0]), the intro screens to the holes are then skipped and the voice overs for them get piled on top of the putter announcement voice overs.
 - v1.1: If you lose the game screens while attempting to set up networking, hit Alt+Tab to bring hidden dialogs back to the front to regain control.
 - Other issues same as listed for MiniGolf Deluxe below.  Get a copy of Deluxe if you can.  It cleans up the above issues.
 
 ### Acknowledgments
 
-Thank you to Timo Salmen for helping to get the German-language edition included in this patch.
+> Thank you to Timo Salmen for helping to get the German-language edition included in this patch.
+>
+> Thank you to Cyril Martin for helping to get the French-language edition included here as well as for taking the time to learn the RBXIT tools to patch his own copy.
 
 ----
 
 ## ![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png) [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
 
-a.k.a. _Family Fun 3D Minigolf deLuxe_
+a.k.a. _Family Fun 3D Minigolf deLuxe_<br>
+a.k.a. _Family Fun Minigolf Fantasy_
 
 ### Game Install
 
+- :white_check_mark: Abandonware copies can be found here:
+  - :us: ?
+  - :de: ?
+  - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=1958
 - :white_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
-  - :warning: European copies include too many files in too many places when you do this.  Therefor, delete these files from your `Minigolf` folder after copying:
+  - :warning: Don't create long paths or folder names (23 chars appears to be the max folder name length) or nearly all of the graphics will display as black.
+    - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
+  - :warning: European English and French copies include too many files in too many places when you copy the `Minigolf` folder from the CD.  Therefor, delete the following files from your `Minigolf` folder after copying:
     - `*.rbx` (actually, it is just `main.rbx` -- the patcher patches `DATA\main.rbx`, not this copy)
     - `*.mid`
     - `*.tap` _(the American copies don't have tape files ???)_
 - :large_blue_diamond: _Optional._ :+1:  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
-  - :information_source: European copies already have this in the right place.  Remove it if you don't want it.
+  - :information_source: European English and French copies already have this in the right place.  Remove it if you don't want it.
 - :large_blue_diamond: _Optional._  Windows 10.  Install DirectPlay for network gaming:
   - Hit the Windows key
   - Start typing "Turn Windows features on or off" and select it when the Start menu finds it
+  - Enable these options:
     - [x] Legacy Components
       - [x] DirectPlay
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `minigolf.exe` to:
@@ -65,10 +84,13 @@ a.k.a. _Family Fun 3D Minigolf deLuxe_
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v2.0 **(USA, Europe, and Germany)**: [3DUltraMiniGolfDeluxe-20-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r4/3DUltraMiniGolfDeluxe-20-Win7fix.r4.exe)
+:white_check_mark: v2.0, **English and German**: [3DUltraMiniGolfDeluxe-20-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r4/3DUltraMiniGolfDeluxe-20-Win7fix.r4.exe) :us: + :uk: + :de:
+
+:white_check_mark: v2.0, **French**: [3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.f.patch.r5/3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe) :fr:
 
 ### Outstanding Issues
 
+- Using a folder name of greater than 23 characters causes nearly all of the graphics to display as black.
 - The videos on the help menu don't play from the menu.  You can find the AVI files in the DATA folder.
 - The help program may not load.  [See info on Windows Help](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).
 - MIDI music does not respond to the music volume settings.  If your audio driver has a volume slider for FM Synth then you can control MIDI volume that way (this is becoming less common).  For other options [see info on MIDIVOL](https://github.com/juanitogan/rbxit#other-things-for-beating-games-into-shape).
@@ -76,9 +98,11 @@ a.k.a. _Family Fun 3D Minigolf deLuxe_
 
 ### Acknowledgments
 
-Thank you to Max for helping to get the European edition included in this patch.
-
-Thank you to lones710 for helping to get the German-language edition included in this patch.
+> Thank you to Max for helping to get the European edition included in this patch.
+>
+> Thank you to lones710 for helping to get the German-language edition included in this patch.
+>
+> Thank you to Cyril Martin for helping to get the French-language edition included here as well as for taking the time to learn the RBXIT tools to patch his own copy.
 
 ----
 
