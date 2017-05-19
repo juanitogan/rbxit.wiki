@@ -29,11 +29,13 @@ This underrated game fills a niche shared by few other games: broad appeal (as i
 
 :large_blue_diamond: : v1.0 to v1.1, **English and German**: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
 
-:exclamation::exclamation::exclamation: **WANTED:** The French update to v1.1 from Sierra, `MGPAT11F.EXE`. :fr:
+:exclamation::exclamation::exclamation: **WANTED:** The :fr:French update to v1.1 from Sierra, `MGPAT11F.EXE`. :exclamation::exclamation::exclamation:
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v1.0 and v1.1, **English and German**: [3DUltraMiniGolf-10-11-Win7fix.r3.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r3/3DUltraMiniGolf-10-11-Win7fix.r3.exe) :us: + :de:
+:white_check_mark: v1.0 and v1.1, **English**: [3DUltraMiniGolf-English-10-11-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r4/3DUltraMiniGolf-English-10-11-Win7fix.r4.exe) :us:
+
+:white_check_mark: v1.0 and v1.1, **German**: [3DUltraMiniGolf-German-10-11-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r4/3DUltraMiniGolf-German-10-11-Win7fix.r4.exe) :de:
 
 :white_check_mark: v1.0 only! **French**: [3DUltraMiniGolf-French-10-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.f.patch.r4/3DUltraMiniGolf-French-10-Win7fix.r4.exe) :fr:
 
@@ -84,7 +86,9 @@ a.k.a. _Family Fun Minigolf Fantasy_
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v2.0, **English and German**: [3DUltraMiniGolfDeluxe-20-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r4/3DUltraMiniGolfDeluxe-20-Win7fix.r4.exe) :us: + :uk: + :de:
+:white_check_mark: v2.0, **English (USA & Europe)**: [3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe) :us: + :uk:
+
+:white_check_mark: v2.0, **German**: [3DUltraMiniGolfDeluxe-German-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-German-20-Win7fix.r5.exe) :de:
 
 :white_check_mark: v2.0, **French**: [3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.f.patch.r5/3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe) :fr:
 
@@ -98,7 +102,7 @@ a.k.a. _Family Fun Minigolf Fantasy_
 
 ### Acknowledgments
 
-> Thank you to Max for helping to get the European edition included in this patch.
+> Thank you to Max for helping to get the European English-language edition included in this patch.
 >
 > Thank you to lones710 for helping to get the German-language edition included in this patch.
 >
