@@ -120,7 +120,7 @@ On Windows 10, the game will play one track of BGM in game and then quit playing
 
 ### Network Gaming
 
-CS1 ran well on a LAN between a Windows XP machine and a Windows 10 machine, so no issues are expected.  The connection did timeout when left idle for a while, so be careful of things that may cause that.
+CS1 ran well on a LAN between a Windows XP machine and a Windows 10 machine (achieved via the optional install steps noted above), so no issues are expected.  The connection did timeout when left idle for a while, so be careful of things that may cause that.
 
 CS1 is not known to have supported Sierra Network/SIGS/[WON](https://en.wikipedia.org/wiki/World_Opponent_Network), so online gaming would be limited to setting up your own VPN.
 
