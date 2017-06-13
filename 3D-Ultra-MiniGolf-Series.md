@@ -1,6 +1,6 @@
 This underrated game fills a niche shared by few other games: broad appeal (as in family-friendly), turn-based, multiplayer, and even networkable.  With **1,833 audio clips**, it has more production value and depth than most realize.  It is deserving of finding the original 3D models and re-releasing the courses under a modern 3D game engine.
 
-Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World_Opponent_Network) and v2.0 supported the later version of the same service, called WON.  WON later became Steam (which does not support MiniGolf) and a splinter group created [WON2](https://won2.net/) (which no one has bothered supporting MiniGolf on... yet).  Thus, the only current option seems to be to set up your own VPN for online play (which I have succeed at doing with MiniGolf, but which is also beyond the scope of this wiki).
+Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World_Opponent_Network) and v2.0 supported the later version of the same service, called WON.  WON later became Steam (which does not support MiniGolf) and a splinter group created [WON2](https://won2.net/) (which no one has bothered supporting MiniGolf on... yet).  Thus, the only current option seems to be to set up your own VPN for online play (which I have succeed at doing with MiniGolf -- and was my main motivation for fixing MiniGolf -- but which is also beyond the scope of this wiki).
 
 ----
 
