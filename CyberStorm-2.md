@@ -20,14 +20,19 @@ _(none needed)_ :+1:
 
 ### Music
 
-The game CD has 4 audio tracks on it in addition to the data track.  These are the background music (bgm) tracks for during game play.  (The bgm for the menus must be in the data files.)  On Windows 10, the bgm does not respond to the music volume settings.
+The game CD has 4 audio tracks on it in addition to the data track.  These are the background music (BGM) tracks for during game play.  (The BGM for the menus must be in the data files.)  On Windows 10, the BGM does not respond to the music volume settings.
 
-On Windows 10, the game will play one track of bgm in game and then quit playing music. See this guide for ideas on ripping the audio tracks and what to do next:
+On Windows 10, the game will play one track of BGM in game and then quit playing music. See this guide for ideas on ripping the audio tracks and what to do next:
 - [[Playing background music tracks from Enhanced CDs]]
+
+### Network Gaming
+
+Network gaming not yet tested.  See [[CyberStorm 1|CyberStorm 1#game-install]] for possible hints.
+
+Regarding online play, CS2 supported [WON](https://en.wikipedia.org/wiki/World_Opponent_Network).  WON later became Steam (which does not support CS2) and a splinter group created [WON2](https://won2.net/) (which no one has bothered supporting CS2 on... yet).  Thus, the only current option seems to be to set up your own VPN for online play (which is beyond the scope of this wiki).
 
 ### Outstanding Issues
 
-- Network gaming not yet tested.  See [[CyberStorm 1|CyberStorm 1#game-install]] for possible hints.
 - The audio data in this game indicates that it should need the same audio fixes I applied to MiniGolf and CS1 and, yet, I cannot get the game to crash due to this audio issue.  If you find any mysterious repeatable crash, report it and I'll try to see if it is related to this audio issue... in which case, I'll fix it.
 - There are no help files.  If you are lucky, your copy came with a printed manual.  The tutorial system is rather verbose.  The games provides help through a link to http://www.sierra.com/cs2 which, of course, no longer exists (not even on archive.org -- if you find it, tell me).  You can try looking elsewhere online for additional help.  Try [SierraGamers](http://www.sierragamers.com/aspx/m/660639) (has a PDF manual), [The Sierra Chest](http://sierrachest.com/index.php?a=g&id=336), or [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html) (the PDF manual found here is the easiest to read -- except the screenshots are worse).  Note: the later XPLOSIV print doesn't come with a manual (of course).
 
