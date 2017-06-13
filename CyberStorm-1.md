@@ -113,10 +113,16 @@ Maybe a future patch release will include this and other helpers for setting up 
 
 ### Music
 
-The game CD has 3 audio tracks on it in addition to the data track.  The first two tracks are the background music (bgm) for during game play.  The third track is the bgm for the menus.  Curiously, the menus have a backup track (same music, lower quality) in the data files so that menus have bgm whether or not the CD is present.
+The game CD has 3 audio tracks on it in addition to the data track.  The first two tracks are the background music (BGM) for during game play.  The third track is the BGM for the menus.  Curiously, the menus have a backup track (same music, lower quality) in the data files so that menus have BGM whether or not the CD is present.
 
-On Windows 10, the game will play one track of bgm in game and then quit playing music.  See this guide for ideas on ripping the audio tracks and what to do next:
+On Windows 10, the game will play one track of BGM in game and then quit playing music.  See this guide for ideas on ripping the audio tracks and what to do next:
 - [[Playing background music tracks from Enhanced CDs]]
+
+### Network Gaming
+
+CS1 ran well on a LAN between a Windows XP machine and a Windows 10 machine, so no issues are expected.  The connection did timeout when left idle for a while, so be careful of things that may cause that.
+
+CS1 is not known to have supported Sierra Network/SIGS/[WON](https://en.wikipedia.org/wiki/World_Opponent_Network), so online gaming would be limited to setting up your own VPN.
 
 ### Outstanding Issues
 
