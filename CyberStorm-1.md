@@ -2,6 +2,15 @@
 
 > "Using Stem-gland, you can increase your Bioderm's performance in battle, at the risk of making him genetically unstable."
 
+----
+
+# ⚠️ This Patch is for Advanced Users
+If you do not understand everything in both the [[Installation|CyberStorm 1#Installation]] and the [[Troubleshooting|CyberStorm 1#Troubleshooting]] sections on this page, please ask a friend who does understand it all to help you.  **Some systems patch easily -- others do not.**  I do not have time to write a smart and friendly installer for less-technical users.  It has already taken a large amount of personal time to research all this and to write up all the intel I have made available here.  Please return the favor by taking the time to read and work through it carefully before asking for help.
+
+----
+
+## Installation
+
 ### Because Nothing Good Comes Easy
 
 A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid for finding it and pointing me to [DxWnd](https://sourceforge.net/projects/dxwnd/)).  This both helps and hurts because there is no one solution for all Windows versions and use cases.  I shall now _attempt_ to summarize it and bring some clarity.
@@ -27,11 +36,11 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 
 :information_source: With the right settings, DxWnd can run _CyberStorm_ successfully without the RBXIT patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether or not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
 
-:warning: DxWnd-hooked _CyberStorm_ on Windows 10 is playable but only annoyingly so.  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
+:warning: DxWnd-hooked _CyberStorm_ on Windows 10 is playable but only annoyingly so (as of v2.03.82).  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
 
 **NOTE:** Multi-player network gaming should work on all systems with just the RBXIT patch because you can't save a network game anyway.  Just don't accidentally hit save or load to crash the game (and you can use DxWnd to help avoid that).  So, start some LAN games at the office already!  Why play [_Die Siedler von Catan_](https://en.wikipedia.org/wiki/Catan) or try to teach the massive rule set to [_BattleTech_](https://en.wikipedia.org/wiki/BattleTech) when you can jack up Cybrids instead?
 
-> **Did you know?** - _CyberStorm_ is the highest-rated game (9.23) at [**Home of the Underdogs**](http://www.homeoftheunderdogs.net/game.php?id=3373).
+> **Did you know?** - _CyberStorm_ is the highest-rated game at [**Home of the Underdogs**](http://www.homeoftheunderdogs.net/game.php?id=3373) with a score of 9.23.
 
 ### Game Install
 
@@ -144,7 +153,7 @@ Thank you to [ScarabParamit](https://github.com/ScarabParamit) for preserving an
 
 ----
 
-## MissionForce: CyberStorm - Troubleshooting
+## Troubleshooting
 
 :point_right::point_right::point_right: Please use the [Issues](https://github.com/juanitogan/rbxit/issues) feature on GitHub (findable at the top of this page) for reporting issues.  It should work much better here than trying to converse on my Wordpress blog or YouTube.
 
@@ -288,13 +297,15 @@ Unless you need 640x480 for personal reasons, if you aren't filling the screen l
 
 ... you are missing out.
 
-Read the [[Game Install|CyberStorm 1#game-install]] instructions again.
+Read the [[Installation|CyberStorm 1#Installation]] instructions again.
 
 ----
 
 ## DxWnd Settings Explained
 
-Strangely (every good piece of writing should start off with "strangely"), DxWnd doesn't even have to "hook" `CSTORM.EXE` to fix the save/load issue with it.  Simply loading DxWnd, without defining any target programs to hook, is enough to fix the save/load issue on Windows 7.  But, since we're loading it already, we might as well also use DxWnd to fix the Cinepak AVI playback on Windows 7... and maybe everything else wrong with CS if we can... which we can (pretty much).
+_As of: DxWnd v2.03.82_
+
+Strangely (every good piece of tl;dr should start off with "strangely"), DxWnd doesn't even have to "hook" `CSTORM.EXE` to fix the save/load issue with it.  Simply loading DxWnd, without defining any target programs to hook, is enough to fix the save/load issue on Windows 7.  But, since we're loading it already, we might as well also use DxWnd to fix the Cinepak AVI playback on Windows 7... and maybe everything else wrong with CS if we can... which we can (pretty much).
 
 That weirdness does not quite extend to Windows 10.  Simply loading DxWnd without hooking anything in Windows 10 does change the behavior of the save/load issue: the error message does not appear... but the game still crashes.  Thus, you must hook `CSTORM.EXE` in Windows 10 to fix the save/load issue... but then you have another message-window issue that DxWnd creates in Windows 10 that you don't see in Windows 7.  Ugh. :disappointed:  That new errant behavior is already described at the [[top of this page|CyberStorm 1#which-solutions-work-on-which-os]].
 
