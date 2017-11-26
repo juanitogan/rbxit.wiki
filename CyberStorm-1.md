@@ -44,7 +44,7 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 
 ### Game Install
 
-**NOTE:** You should **not** go into the compatibility tab for `CSTORM.EXE` and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd hook to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, follow this mantra and you _might_ recover: clean, reboot, clean again, reboot.
+**NOTE:** You should **not** go into the compatibility tab for `CSTORM.EXE` and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd hook to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, undo the settings before installing the patch and also read [[the troubleshooting section on this|CyberStorm-1#saveload-still-crashing-after-patching]].
 
 - :white_check_mark: Currently, you can download an ISO copy of the game at:
   - https://archive.org/details/missionforce-cyberstorm
@@ -211,15 +211,13 @@ Regarding the above message, I don't have much to say yet on what may cause such
 
 ### Save/Load Still Crashing After Patching
 
-The most common [and understandable] situation here relates to one of the notes at the top of the Game Install instructions.  If you have messed with the compatibility settings for CSTORM.EXE before applying this patch, you _may_ be in for a world of hurt.  In the ideal world, this should not be a problem, just turn them back off and you should be good to go.  I have, however, experienced inexplicable behavior on occasion where turning these settings back off does not return CSTORM.EXE to default behavior.  I have also heard reports of this from others.  Yet, if you persist with the mantra mentioned above "clean, reboot, clean again, reboot" you _should_ recover.  If you also toyed with the "Change settings for all users" button, clean those setting out as well if you can -- that is, clean with the same button.  Some have given up and are never heard from again (one person decided his machine was too powerful :no_mouth:... whatever).  Those who persist have succeeded (unless you're on Windows 7, then that's another story as noted above under both Game Install and Outstanding Issues).
-
-Also, try removing that troublesome copy of CSTORM after reverting your compatibility settings and try fresh in a new path.  There is some logic to this with how the Windows Registry works, but it's also a long shot.
+The most common [and understandable] situation here relates to one of the notes at the top of the Game Install instructions.  If you have messed with the compatibility settings for CSTORM.EXE before applying this patch, you _may_ be in for a world of hurt.  In the ideal world, this should not be a problem, just turn them back off and you should be good to go.  I have, however, experienced inexplicable behavior on occasion where turning these settings back off does not return CSTORM.EXE to default behavior.  I have also heard reports of this from others.  Yet, if you persist with undoing the compat settings and rebooting, as outlined below, you _should_ recover.  If you also toyed with the "Change settings for all users" button, undo those settings as well -- which can be quite the challenge without editing the Windows registry manually (which is dangerous and not advised if you don't know what you are doing).  Some have given up and are never heard from again (one person decided his machine was "too powerful" to run CyberStorm :no_mouth: ... whatever).  Those who persist have succeeded (unless you're on Windows 7, then that's another story as noted above under both Game Install and Outstanding Issues).
 
 To be clear, this is what my Compatibility tab looks like for CSTORM.EXE and running the game on 64-bit Windows 10 with the patch (not a thing set):
 
 ![CSTORM.EXE Properties Compatibility tab](https://github.com/juanitogan/rbxit/blob/master/wiki-images/CSTORM.CompatibilityTab.png)
 
-If you still want to poke at things, running this will undo what the patch does to fix save and load:
+If you want to poke at things your own way, running this will undo what the patch does to fix save and load:
 
     CSTORM-Compatibility-Unset.bat
 
@@ -227,14 +225,25 @@ Conversely, running this will redo this part of the patch (without needing to re
 
     CSTORM-Compatibility-Set.bat
 
-:boom: My latest recovery ***theory*** for correcting from compatibility issues after a successful patch install:
+These batch files can be rerun as needed without harm.
+
+:boom::boom::boom: My latest recovery ***theory*** for correcting from compatibility issues after a successful patch install (this exact method has worked for me at least once and possibly twice [memory fuzzy on first encounter with this issue]):
 
 1. Run `CSTORM-Compatibility-Unset.bat`
-2. Clean out the compatibility tab settings
-3. Reboot
-4. Make sure the compatibility tab settings are still clean, otherwise, goto step 2
+2. Unset everything in the compatibility tab for CSTORM.EXE
+3. Reboot (appears to be necessary for some reason I can't explain)
+4. Make sure the compatibility tab settings are still unset (don't run the exe yet), otherwise, goto step 2
 5. Run `CSTORM-Compatibility-Set.bat`
 6. Run `CSTORM.EXE` and good luck!
+
+If still having trouble, try removing that troublesome copy of CSTORM after reverting your compatibility settings and try fresh in a new path.  There is some logic to this with how the Windows Registry works, but it's also a long shot.  If you also tried other paths earlier with compatibility settings, you may need to recreate those paths and then undo them as well.
+
+If really ambitious, you can also check (at your own risk) these keys in the Windows Registry for some intel on what you need to undo and where (don't edit, just check):
+
+    HKCU\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers
+    HKU\ ... \Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers
+
+I have investigated automated registry cleaners a bit but, so far, they don't appear to target what needs to be corrected/adjusted in this situation.
 
 #### Save/Load Still Crashing on Windows 7
 
