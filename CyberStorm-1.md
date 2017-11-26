@@ -76,6 +76,7 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
   - Given enough time, I will eventually include tools to help here such as a DXW export file.
 - :small_blue_diamond: _Very optional._  After making sure the patch is working, set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
+    - :warning: Given the note above about problems with setting compatibility settings, approach this with caution.  While it does usually work to set some of these settings after successfully installing the patch and making sure Load and Save now work, it may also lead to other trouble later on if you need to install _CyberStorm_ again or make other changes.
 - :information_source: But, why run in 640&nbsp;x&nbsp;480 when _CyberStorm_ can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
   - Run in full-screen mode (recommended):
     - [x] Game always fills entire screen
@@ -225,9 +226,9 @@ Conversely, running this will redo this part of the patch (without needing to re
 
     CSTORM-Compatibility-Set.bat
 
-These batch files can be rerun as needed without harm.
+These batch files can be rerun as needed without harm.  (Expect to answer "Yes" to a [UAC](https://en.wikipedia.org/wiki/User_Account_Control "User Account Control") message box asking permission to run the change.)
 
-:boom::boom::boom: My latest recovery ***theory*** for correcting from compatibility issues after a successful patch install (this exact method has worked for me at least once and possibly twice [memory fuzzy on first encounter with this issue]):
+:boom::boom::boom: Here is my latest best advice for correcting from compatibility issues after a successful patch install (this exact method has worked for me at least once and possibly twice [memory fuzzy on first encounter with this issue]):
 
 1. Run `CSTORM-Compatibility-Unset.bat`
 2. Unset everything in the compatibility tab for CSTORM.EXE
@@ -236,7 +237,7 @@ These batch files can be rerun as needed without harm.
 5. Run `CSTORM-Compatibility-Set.bat`
 6. Run `CSTORM.EXE` and good luck!
 
-If still having trouble, try removing that troublesome copy of CSTORM after reverting your compatibility settings and try fresh in a new path.  There is some logic to this with how the Windows Registry works, but it's also a long shot.  If you also tried other paths earlier with compatibility settings, you may need to recreate those paths and then undo them as well.
+~~If still having trouble, try removing that troublesome copy of CSTORM after reverting your compatibility settings and try fresh in a new path.  There is some logic to this with how the Windows Registry works, but it's also a long shot.~~  If you also tried other paths earlier with compatibility settings, you may need to recreate those paths and then undo them as well.
 
 If really ambitious, you can also check (at your own risk) these keys in the Windows Registry for some intel on what you need to undo and where (don't edit, just check):
 
