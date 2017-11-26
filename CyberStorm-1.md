@@ -232,7 +232,7 @@ These batch files can be rerun as needed without harm.
 1. Run `CSTORM-Compatibility-Unset.bat`
 2. Unset everything in the compatibility tab for CSTORM.EXE
 3. Reboot (appears to be necessary for some reason I can't explain)
-4. Make sure the compatibility tab settings are still unset (don't run the exe yet), otherwise, goto step 2
+4. Make sure the compatibility tab settings are still unset (don't run the exe yet); otherwise, goto step 2
 5. Run `CSTORM-Compatibility-Set.bat`
 6. Run `CSTORM.EXE` and good luck!
 
