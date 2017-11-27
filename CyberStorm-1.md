@@ -212,7 +212,7 @@ Regarding the above message, I don't have much to say yet on what may cause such
 
 ### Save/Load Still Crashing After Patching
 
-The most common [and understandable] situation here relates to one of the notes at the top of the Game Install instructions.  If you have messed with the compatibility settings for CSTORM.EXE before applying this patch, you _may_ be in for a world of hurt.  In the ideal world, this should not be a problem, just turn them back off and you should be good to go.  I have, however, experienced inexplicable behavior on occasion where turning these settings back off does not return CSTORM.EXE to default behavior.  I have also heard reports of this from others.  Yet, if you persist with undoing the compat settings and rebooting, as outlined below, you _should_ recover.  If you also toyed with the "Change settings for all users" button, undo those settings as well -- which can be quite the challenge without editing the Windows registry manually (which is dangerous and not advised if you don't know what you are doing).  Some have given up and are never heard from again (one person decided his machine was "too powerful" to run CyberStorm :no_mouth: ... whatever).  Those who persist have succeeded (unless you're on Windows 7, then that's another story as noted above under both Game Install and Outstanding Issues).
+The most common [and understandable] situation here relates to one of the notes at the top of the Game Install instructions.  If you have messed with the compatibility settings for CSTORM.EXE before applying this patch, you _may_ be in for a world of hurt.  In the ideal world, this should not be a problem, just turn them back off and you should be good to go.  I have, however, experienced inexplicable behavior on occasion where turning these settings back off does not return CSTORM.EXE to default behavior.  I have also heard reports of this from others.  Yet, if you persist with undoing the compat settings and rebooting, as outlined below, you _might_ recover.  If you also toyed with the "Change settings for all users" button, undo those settings as well -- which can be quite the challenge without editing the Windows Registry manually (which is dangerous and not advised if you don't know what you are doing).  Some have given up and are never heard from again (one person decided his machine was "too powerful" to run CyberStorm :no_mouth: ... whatever).  Those who persist have succeeded (unless you're on Windows 7, then that's another story as noted above under both Game Install and Outstanding Issues).
 
 To be clear, this is what my Compatibility tab looks like for CSTORM.EXE and running the game on 64-bit Windows 10 with the patch (not a thing set):
 
@@ -228,27 +228,33 @@ Conversely, running this will redo this part of the patch (without needing to re
 
 These batch files can be rerun as needed without harm.  (Expect to answer "Yes" to a [UAC](https://en.wikipedia.org/wiki/User_Account_Control "User Account Control") message box asking permission to run the change.)
 
-:boom::boom::boom: Here is my latest best advice for correcting from compatibility issues after a successful patch install (this exact method has worked for me at least once and possibly twice [memory fuzzy on first encounter with this issue]):
+:boom: Here is my latest best advice for correcting from compatibility issues after a successful patch install (this approximate method appears to have worked for me and others before but it is not a sure solution either -- and with so much fuzzy testing going on around this rare issue, it is hard to nail it down):
 
 1. Run `CSTORM-Compatibility-Unset.bat`
 2. Unset everything in the compatibility tab for CSTORM.EXE
-3. Reboot (appears to be necessary for some reason I can't explain)
+3. Reboot (should not be necessary but appears to help sometimes)
 4. Make sure the compatibility tab settings are still unset (don't run the exe yet); otherwise, goto step 2
 5. Run `CSTORM-Compatibility-Set.bat`
 6. Run `CSTORM.EXE` and good luck!
 
 ~~If still having trouble, try removing that troublesome copy of CSTORM after reverting your compatibility settings and try fresh in a new path.  There is some logic to this with how the Windows Registry works, but it's also a long shot.~~  If you also tried other paths earlier with compatibility settings, you may need to recreate those paths and then undo them as well.
 
-If really ambitious, you can also check (at your own risk) these keys in the Windows Registry for some intel on what you need to undo and where (don't edit, just check):
+If really ambitious, you can also check (at your own risk) these keys in the Windows Registry for some intel on what you _might_ need to undo and where (don't edit, just check):
 
     HKCU\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers
     HKU\ ... \Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers
 
 I have investigated automated registry cleaners a bit but, so far, they don't appear to target what needs to be corrected/adjusted in this situation.
 
+#### Explorer++, Other Program Launchers, and General Mojo
+
+Curiously, when I launch a patched CSTORM.EXE with _Explorer++_ it will work with Save/Load on first launch but not with any later launches until I also shut down and restart _Explorer++_.  If, however, I launch CSTORM.EXE from File Explorer, or any other built-in Windows way such as from the Start menu or the taskbar, it runs fine no matter how many times I launch it.  Thus, it is apparent programs like Explorer++ can affect the programs they launch (as also evidenced by CSTORM.EXE adopting whatever High DPI compatibility setting I set for _Explorer++_).  Even more curiously, this only happens on my newest machine with the latest Windows 10 version.  On an older test machine with both an older version of Windows 10 (v1607) and an older version of _Explorer++_ (that I also run in admin mode due to bugs), CSTORM.EXE runs fine no matter how many times I launch it from _Explorer++_.
+
+So, um, beware of any :ghost::ghost: in the machine.
+
 #### Save/Load Still Crashing on Windows 7
 
-As mentioned earlier, Windows 7 is still an outstanding case to fix.  In theory, the patch contains settings that are valid back to Windows 7 and, possibly, Windows Vista.  Yet, in practice, this theory seems to have failed.  I am working on acquiring a Windows 7 test machine to explore this issue.  In the meantime, 64-bit Windows 7 has the DxWnd workaround described in Game Install.  32-bit Windows 7 is still out of luck.  (Audio crashing should be fixed on all Windows versions.)
+As mentioned earlier, Windows 7 is still an outstanding case to fix.  In theory, the patch contains settings that are valid back to Windows 7 and, possibly, Windows Vista.  Yet, in practice, this theory seems to have failed.  I am working on acquiring a Windows 7 test machine to explore this issue.  In the meantime, 64-bit Windows 7 has the DxWnd workaround described in Game Install.  32-bit Windows 7 is still out of luck.  (Audio crashing should be fixed on all Windows versions.)  [Note to self: double check this info as it may be out of date -- I thought 32-bit Win 7 was working fine with DxWnd.]
 
 ### Random Crashing After Start
 
