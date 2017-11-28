@@ -212,6 +212,11 @@ Regarding the above message, I don't have much to say yet on what may cause such
 
 ### Save/Load Still Crashing After Patching
 
+> :no_entry: The instruction at 10019586 referenced memory at 00000000  
+> The memory could not be read from
+>
+> Click on OK to terminate the application
+
 The most common [and understandable] situation here relates to one of the notes at the top of the Game Install instructions.  If you have messed with the compatibility settings for CSTORM.EXE before applying this patch, you _may_ be in for a world of hurt.  In the ideal world, this should not be a problem, just turn them back off and you should be good to go.  I have, however, experienced inexplicable behavior on occasion where turning these settings back off does not return CSTORM.EXE to default behavior.  I have also heard reports of this from others.  Yet, if you persist with undoing the compat settings and rebooting, as outlined below, you _might_ recover.  If you also toyed with the "Change settings for all users" button, undo those settings as well -- which can be quite the challenge without editing the Windows Registry manually (which is dangerous and not advised if you don't know what you are doing).  Some have given up and are never heard from again (one person decided his machine was "too powerful" to run CyberStorm :no_mouth: ... whatever).  Those who persist have succeeded (unless you're on Windows 7, then that's another story as noted above under both Game Install and Outstanding Issues).
 
 To be clear, this is what my Compatibility tab looks like for CSTORM.EXE and running the game on 64-bit Windows 10 with the patch (not a thing set):
