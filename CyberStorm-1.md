@@ -55,8 +55,9 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
-- :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm 1#sierra-updates]]) from any folder.  (Optional, because some players don't like the strategy balance tweaks in this update.  I don't know the game well enough to comment. :scream_cat:)
+- :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm 1#sierra-updates]]) from any folder.  (Optional, because some players don't like the single-player strategy balance tweaks in this update.  I don't know the game well enough to comment. :scream_cat:)
 - :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
+  - Expect to answer "Yes" to the [UAC](https://en.wikipedia.org/wiki/User_Account_Control "User Account Control") message box asking permission to run part of the patch (this was not seen on the YouTube video because I was running _Explorer++_ as an admin; oops).  Also, expect a UAC message box each time you run the game after this.
 - :white_check_mark: **Only** if you need or want to use [DxWnd](https://sourceforge.net/projects/dxwnd/) to hook the game, download it and unpack it somewhere.  (Such as `C:\Games\DxWnd`.)
   - :bangbang: Before you go any further, be sure to run or click `CSTORM-Compatibility-Unset.bat` in your `CSTORM` folder to get those settings out of the way of DxWnd.  You missed this step if DxWnd throws this error:
     - :warning: CreateProcess ERROR 740
