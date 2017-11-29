@@ -252,9 +252,9 @@ If really ambitious, you can also check (at your own risk) these keys in the Win
 
 I have investigated automated registry cleaners a bit but, so far, they don't appear to target what needs to be corrected/adjusted in this situation.
 
-#### Explorer++, Other Program Launchers, and General Mojo
+#### _Explorer++_, Other Program Launchers, and General Mojo
 
-Curiously, when I launch a patched CSTORM.EXE with _Explorer++_ it will work with Save/Load on first launch but not with any later launches until I also shut down and restart _Explorer++_.  If, however, I launch CSTORM.EXE from File Explorer, or any other built-in Windows way such as from the Start menu or the taskbar, it runs fine no matter how many times I launch it.  Thus, it is apparent programs like Explorer++ can affect the programs they launch (as also evidenced by CSTORM.EXE adopting whatever High DPI compatibility setting I set for _Explorer++_).  Even more curiously, this only happens on my newest machine with the latest Windows 10 version.  On an older test machine with both an older version of Windows 10 (v1607) and an older version of _Explorer++_ (that I also run in admin mode due to bugs), CSTORM.EXE runs fine no matter how many times I launch it from _Explorer++_.
+Curiously, when I launch a patched CSTORM.EXE with _Explorer++_ it will work with Save/Load on first launch but not with any later launches until I also shut down and restart _Explorer++_.  If, however, I launch CSTORM.EXE from _File Explorer_, or any other built-in Windows way such as from the Start menu or the taskbar, it runs fine no matter how many times I launch it.  Thus, it is apparent programs like _Explorer++_ can affect the programs they launch (as also evidenced by CSTORM.EXE adopting whatever High DPI compatibility setting I set for _Explorer++_).  Even more curiously, this only happens on my newest machine with the latest Windows 10 version.  On an older test machine with both an older version of Windows 10 (v1607) and an older version of _Explorer++_ (that I also run in admin mode due to bugs), CSTORM.EXE runs fine no matter how many times I launch it from _Explorer++_.
 
 So, um, beware of any :ghost::ghost: in the machine.
 
