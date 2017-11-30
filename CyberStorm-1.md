@@ -1,5 +1,19 @@
 ## ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png) [MissionForce: CyberStorm](https://en.wikipedia.org/wiki/MissionForce:_CyberStorm) (CyberStorm 1)
 
+----
+
+# 🎆 NEWS FLASH 🎆 30 November 2017 🎆
+
+### I just succeeded at rewriting the machine code to fix the Save/Load issue!
+
+### The old patch used a hidden compatibility setting to get around this, which worked to various degrees on various systems.  The new patch should eliminate such headaches.  Thus, I'll be releasing a new patch soon after I finish testing it and packaging it.
+
+### So, don't use the current patch here.  Wait for the new one.
+
+### Stay tuned to this wiki for updates.  Hopefully, the new patch will be ready in a few days.
+
+----
+
 > "Using Stem-gland, you can increase your Bioderm's performance in battle, at the risk of making him genetically unstable."
 
 ----
