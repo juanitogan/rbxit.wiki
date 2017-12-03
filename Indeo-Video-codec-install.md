@@ -18,3 +18,5 @@ A more modern solution is to install _ffdshow_ (now called [_ffdshow tryouts_](h
 - Click Apply and/or OK
 
 ![ffdshow screenshot](https://github.com/juanitogan/rbxit/blob/master/wiki-images/ffdshow.VFW.Indeo5.png)
+
+👉 Note that _ffdshow_ may not be called if you have more than one codec installed for a particular format.  One way to check this is: Decoder tab >> Output item on left >> Stream settings >> [x] Flip video vertically
