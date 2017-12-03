@@ -1,7 +1,7 @@
 ### How to install Indeo 5
 
 Indeo 5 has been included in Windows since XP SP2 but not enabled (nor updated) since Vista.  Enable at your own risk since it is rumored to be vulnerable to malicious videos.
-- To enable, run the following from a command line (you should get a popup window confirming it is enabled):
+- To enable, run the following from a command line in Administrator mode (you should get a popup window confirming it is enabled):
   - On 32-bit Windows run: `regsvr32 %SystemRoot%\system32\ir50_32.dll`
   - On 64-bit Windows run: `regsvr32 %SystemRoot%\SysWOW64\ir50_32.dll`
 - To disable (which may error, but still disable):
