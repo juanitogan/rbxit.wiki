@@ -1,12 +1,14 @@
 ### How to install Indeo 5
 
 Indeo 5 has been included in Windows since XP SP2 but not enabled (nor updated) since Vista.  Enable at your own risk since it is rumored to be vulnerable to malicious videos.
-- To enable, run the following from a command line in Administrator mode (you should get a popup window confirming it is enabled):
+- To enable, run the following from a command line **in Administrator mode** (you should get a popup window confirming it is enabled):
   - On 32-bit Windows run: `regsvr32 %SystemRoot%\system32\ir50_32.dll`
   - On 64-bit Windows run: `regsvr32 %SystemRoot%\SysWOW64\ir50_32.dll`
 - To disable (which may error, but still disable):
   - On 32-bit Windows run: `regsvr32 /u %SystemRoot%\system32\ir50_32.dll`
   - On 64-bit Windows run: `regsvr32 /u %SystemRoot%\SysWOW64\ir50_32.dll`
+
+#### Alternative solution
 
 A more modern solution is to install _ffdshow_ (now called [_ffdshow tryouts_](http://ffdshow-tryout.sourceforge.net/)).  I have no idea, however, if this has the same vulnerabilities as the above Microsoft/Intel codecs.  This open-source codec collection (based on [_FFmpeg_](http://ffmpeg.org/)) comes with an intimidating interface:
 - [Download](https://sourceforge.net/projects/ffdshow-tryout/files/latest/download?source=files) and run the ffdshow installer with the default settings
