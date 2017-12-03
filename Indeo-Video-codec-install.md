@@ -19,4 +19,6 @@ A more modern solution is to install _ffdshow_ (now called [_ffdshow tryouts_](h
 
 ![ffdshow screenshot](https://github.com/juanitogan/rbxit/blob/master/wiki-images/ffdshow.VFW.Indeo5.png)
 
-👉 Note that _ffdshow_ may not be called if you have more than one codec installed for a particular format.  One way to check this is: Decoder tab >> Output item on left >> Stream settings >> [x] Flip video vertically
+👉 Note that _ffdshow_ may not be called if you have more than one codec installed for a particular format.  One way to check this is: Decoder tab >> Output item on left >> Stream settings >> [x] Flip video vertically.
+
+[InstalledCodec](http://www.nirsoft.net/utils/installed_codec.html) is also useful for figuring out what's what.  You'll want to run the 32-bit version in 32-bit mode because the registry looks different depending on bit mode.  The codecs marked as type "Driver - Video" are what [VFW](https://en.wikipedia.org/wiki/Video_for_Windows "Video for Windows") uses.
