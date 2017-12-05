@@ -9,10 +9,9 @@
       - But then you always get that UAC window, each time you launch, asking if you want to allow this app to make changes to your device.
   - _(My preference)_ Install a better Indeo 3 video codec than the Microsoft one, such as _ffdshow_:
     - Follow this guide: [[Indeo Video codec install]] ... but enable Indeo 3 with _ffdshow_ instead of (or in addition to) Indeo 5.
-  - _(An odd solution)_ Re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
-    - `ffmpeg -i FINALE.AVI -vcodec cinepak -acodec copy FINALE.new.AVI`
-    - `ffmpeg -i UPB.AVI -vcodec cinepak -acodec copy UPB.new.AVI`
-    - Run these commands then rename the files as appropriate to replace the old with the new.
+  - _(An odd solution)_ Re-encode to another [VFW](https://en.wikipedia.org/wiki/Video_for_Windows "Video for Windows")-compatible format that works easier, such as MS Video 1 or Cinepak (at a small loss in quality and slight color shifts).
+    - [_VirtualDub_](http://www.virtualdub.org/) is a tool that still works with these old VFW codecs.  Hint: set the encoder in Video >> Compression, then Save as AVI.
+    - [_ffmpeg_](https://ffmpeg.org/) can also encode to Cinepak but currently does a poor job with the typically better (but bigger) MS Video 1.  Hint: `ffmpeg -i UPB.AVI -vcodec cinepak -acodec copy UPB.new.AVI`.
 - :warning: This game's near-full-screen autosized window can be problematic on later Windows versions with the game failing to stay on top of the taskbar.  Your options with this game are:
   - Maximize the window and restart.  (This is what 99.999% of you want.)
   - Leave the window normalized and set the compatibility mode for `PINBALL.EXE` to:
@@ -37,23 +36,20 @@ _(none needed)_ :+1:
 ### Game Install
 
 - :white_check_mark: There are two options for installing for play without the CD:
-  - 1. (_Favorite_) Copy the `UPBALL2` folder from the CD to your hard drive.
+  - **1.** (_Favorite_) Copy the `UPBALL2` folder from the CD to your hard drive.
     - Then, copy the `ENGLISH\HELP` folder from the CD to the `UPBALL2` folder on your hard drive so that you now have a `UPBALL2\HELP` folder (it does not need to be under an `ENGLISH` folder).
-  - 2. (_Not my favorite_) Download and run this 3rd-party installer from any folder (Windows XP and later):
+  - **2.** (_Not my favorite_) Download and run this 3rd-party installer from any folder (Windows XP and later):
     - [The Sierra Help Pages - New Installers for Sierra Games](http://www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html)
-  - 3. Sierra's installer is 16-bit so this is not an option (it would be similar to _The Lost Continent_ instructions if it were).
+  - Sierra's installer is 16-bit so this is not an option (it would be similar to _The Lost Continent_ instructions if it were).
 - :large_blue_diamond: _Optional._  If you want to see the intro and finale videos (instead of just hear them) you have a few options:
   - _(Easiest)_ Set the compatibility mode for `PINBALL2.EXE` to:
     - [x] Run this program in compatibility mode for: `Windows XP (Service Pack 3)` (or earlier)
       - But then you always get that UAC window, each time you launch, asking if you want to allow this app to make changes to your device.
   - _(My preference)_ Install a better Indeo 3 video codec than the Microsoft one, such as _ffdshow_:
     - Follow this guide: [[Indeo Video codec install]] ... but enable Indeo 3 with _ffdshow_ instead of (or in addition to) Indeo 5.
-  - _(An odd solution)_ Re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
-    - `ffmpeg -i FINAL1.AVI -vcodec cinepak -acodec copy FINAL1.new.AVI`
-    - `ffmpeg -i FINAL2.AVI -vcodec cinepak -acodec copy FINAL2.new.AVI`
-    - `ffmpeg -i INTRO1.AVI -vcodec cinepak -acodec copy INTRO1.new.AVI`
-    - `ffmpeg -i INTRO2.AVI -vcodec cinepak -acodec copy INTRO2.new.AVI`
-    - Run these commands then rename the files as appropriate to replace the old with the new.
+  - _(An odd solution)_ Re-encode to another [VFW](https://en.wikipedia.org/wiki/Video_for_Windows "Video for Windows")-compatible format that works easier, such as MS Video 1 or Cinepak (at a small loss in quality and slight color shifts).
+    - [_VirtualDub_](http://www.virtualdub.org/) is a tool that still works with these old VFW codecs.  Hint: set the encoder in Video >> Compression, then Save as AVI.
+    - [_ffmpeg_](https://ffmpeg.org/) can also encode to Cinepak but currently does a poor job with the typically better (but bigger) MS Video 1.  Hint: `ffmpeg -i INTRO1.AVI -vcodec cinepak -acodec copy INTRO1.new.AVI`.
 - :large_blue_diamond: _Optional._ :+1:  Crank up the audio and visual settings (default turns these on but the 3rd-party installer defaults them off):
   - From in game: Main Menu >> Preferences >> Detail Level:
     - [x] Use Ambient Sounds and Animations
@@ -89,9 +85,9 @@ _(none needed)_ :+1:
 ### Game Install
 
 - :white_check_mark: There are two options for installing for play without the CD:
-  - 1. Copy the `UPBALL3` folder from the CD to your hard drive.
+  - **1.** Copy the `UPBALL3` folder from the CD to your hard drive.
     - Crazy simple, huh?
-  - 2. Run Sierra's installer on the CD:
+  - **2.** Run Sierra's installer on the CD:
     - Run `Autoplay.exe`.  Some hints:
       - Choose `Small Install` (or, whatever, actually).
       - `Clear All` demo installations.
@@ -141,8 +137,8 @@ _(none needed)_ :+1:
 ### Game Install
 
 - :white_check_mark: There are two options for installing for play without the CD:
-  - 1. Copy the `NASCAR Pinball` folder from the CD to your hard drive.
-  - 2. Run Sierra's installer on the CD:
+  - **1.** Copy the `NASCAR Pinball` folder from the CD to your hard drive.
+  - **2.** Run Sierra's installer on the CD:
     - Run `Autorun.exe`.  Some hints:
       - Choose `Large Install`.
       - `Cancel` out of the Indeo 5 video codecs installation.  It is ineffective.
@@ -152,10 +148,9 @@ _(none needed)_ :+1:
     - The large install is sufficient to play without the CD as long as you don't mind the loss of the videos.  More on this below.
 - :large_blue_diamond: _Optional._  If you want to see the intro video and the Pinball Vault videos, you need to install an Indeo 5 video codec.
   - [[Indeo Video codec install]]
-  - _(An odd solution)_ Alternatively, re-encode to another VFW-compatible format that works better such as Cinepak (at a small loss in quality and a slight color shift).  Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  Hint: If you install _ffmpeg_ and add it to your path, the commands to re-encode the AVIs (copy the audio stream, don't re-encode it) would be:
-    - `ffmpeg -i intro.avi -vcodec cinepak -acodec copy intro.new.avi`
-    - _etc._
-    - Run these commands then rename the files as appropriate to replace the old with the new.
+  - Or, _(an odd solution)_ re-encode to another [VFW](https://en.wikipedia.org/wiki/Video_for_Windows "Video for Windows")-compatible format that works easier, such as MS Video 1 or Cinepak (at a small loss in quality and slight color shifts).
+    - [_VirtualDub_](http://www.virtualdub.org/) is a tool that still works with these old VFW codecs.  Hint: set the encoder in Video >> Compression, then Save as AVI.
+    - [_ffmpeg_](https://ffmpeg.org/) can also encode to Cinepak but currently does a poor job with the typically better (but bigger) MS Video 1.  Hint: `ffmpeg -i intro.avi -vcodec cinepak -acodec copy intro.new.avi`.
 - :large_blue_diamond: _Optional._ :+1:  Enable video playback without the CD.
   - :warning: If you don't know how to edit the Windows Registry, don't do any of this.
   - If you used Sierra's installer, copy the `NASCAR Pinball\avi` folder from the CD to the install folder on your hard drive.
@@ -205,9 +200,9 @@ _(none needed)_ :+1:
 ### Game Install
 
 - :white_check_mark: Presented are two options for installing and both require the CD (or CD ISO) to play:
-  - 1. Copy the `Thrillride` folder from the CD to your hard drive.
+  - **1.** Copy the `Thrillride` folder from the CD to your hard drive.
     - You can delete the `*.avi` and `*.mov` files from `Thrillride\data` if you want.  The game looks for these files on the CD and will not check your hard drive.
-  - 2. Run Sierra's installer on the CD:
+  - **2.** Run Sierra's installer on the CD:
     - Run `AutoPlay.exe`.  Some hints:
       - `No`, do not check for updates (it won't work).
       - `Register Later` (since it surely won't work).
@@ -225,9 +220,9 @@ _(none needed)_ :+1:
         - :open_file_folder: `data`
           - :movie_camera: `Hershey1.avi`, :movie_camera: `Hershey2.avi`, :movie_camera: `Intro.avi`
     - If you also want to re-encode these videos to avoid Indeo 5 altogether, here's a hint:
-      - ~~`ffmpeg -i Intro.old.avi -vcodec h264 -acodec aac Intro.avi`~~
-      - `ffmpeg -i Intro.old.avi -vcodec cinepak -acodec copy Intro.avi`
-      - Cinepak is pretty much the only viable option here that Microsoft includes a VFW codec for (MS Video 1 looks bad, and you probably won't find an encoder for MS RLE Video).  This comes at a at a small loss in quality and a slight color shift.  (I don't bother with this and use _ffdshow_ for my codecs instead.)
+      - _(An odd solution)_ Re-encode to another [VFW](https://en.wikipedia.org/wiki/Video_for_Windows "Video for Windows")-compatible format that works easier, such as MS Video 1 or Cinepak (at a small loss in quality and slight color shifts).
+        - [_VirtualDub_](http://www.virtualdub.org/) is a tool that still works with these old VFW codecs.  Hint: set the encoder in Video >> Compression, then Save as AVI.
+        - [_ffmpeg_](https://ffmpeg.org/) can also encode to Cinepak but currently does a poor job with the typically better (but bigger) MS Video 1.  Hint: `ffmpeg -i Intro.old.avi -vcodec cinepak -acodec copy Intro.avi`.
 - :large_blue_diamond: _Optional._  If you want to see the intro video and the Hershey commercials, you need to install an Indeo 5 video codec.
   - [[Indeo Video codec install]]
 - :large_blue_diamond: _Optional._ :+1:  Download and run Sierra's v1.0.1 update ([[below|3D Ultra Pinball Series#sierra-updates]]) from any folder.
@@ -250,6 +245,6 @@ _(none needed)_ :+1:
 ### Outstanding Issues
 
 - Two crash messages on Windows 10 (others?) when exiting from full-screen mode.  We're exiting.  Annoying, but not spending much time on trying to fix.  Run in windowed mode if you want to avoid these messages.
-- If you select a menu item or button that takes you out of the game but leaves the game open (Thrillride Home/Thrillride Web Site, View ReadMe file, or HERSHEYPARK :registered: Home), it can be difficult to get back.  On Windows 10, try opening the _start menu_ and then selecting Thrillride from the _taskbar_ while the start menu is still open.
+- If you select a menu item or button that takes you out of the game but leaves the game open (Thrillride Home/Thrillride Web Site, View ReadMe file, or HERSHEYPARK®️ Home), it can be difficult to get back.  On Windows 10, try opening the _start menu_ and then selecting Thrillride from the _taskbar_ while the start menu is still open.
 - Links to the Thrillride Home/Thrillride Web Site, of course, don't work.  The Hershey Park one does.
 - After the 1.0.1 upgrade, the menu item and button to View ReadMe file will instead search your path for any readme.txt and open the first one it finds.  To fix this, rename `ReadMe101.txt` to `ReadMe.txt` in your `Thrillride` folder.
