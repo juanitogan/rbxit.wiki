@@ -20,7 +20,7 @@
 
 ### Game Install
 
-- :question: Current "abandonware" copies (the legality of these is up to you to determine):
+- :question: Current "abandonware" copies (the legality and safety of these is up to you to determine):
   - https://archive.org/details/missionforce-cyberstorm
     - At last check, this was an ISO of a Europe copy (note that ISOs include the data track only and have no multi-mode audio tracks).  The English version is the same on both the US and Europe copies.
   - https://www.myabandonware.com/game/missionforce-cyberstorm-a2q
