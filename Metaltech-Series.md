@@ -10,7 +10,8 @@ You ready for this?...  Really??
     - [SierraGamers](http://www.sierragamers.com/aspx/Blob2/BlobPage.aspx?msgid=660487)
     - [The Sierra Chest](http://sierrachest.com/index.php?a=g&id=220)
     - [The Sierra Help Pages](http://www.sierrahelp.com/Games/MetalTech/EarthSiege2Help.html)
-- :white_check_mark: Mount the ISO image (or put the disc in the drive if you have a disc).
+- :white_check_mark: Mount the ISO image (or put the CD in the drive if you have a CD).
+- :warning: Do not run the installer on the CD.
 - :white_check_mark: On your hard drive, create the folder where you want to install the game.
   - For example, this is the folder I created: `C:\Games\Sierra\ES2`
 - :white_check_mark: Download and unzip the RBXIT Win7 Tools ([[below|Metaltech Series#rbxit-win7-tools]]) to the game folder you just created (`ES2`).
