@@ -20,11 +20,12 @@
 
 ### Game Install
 
-- :question: Current "abandonware" copies (the legality and safety of these is up to you to determine):
-  - https://archive.org/details/missionforce-cyberstorm
-    - At last check, this was an ISO of a Europe copy (note that ISOs include the data track only and have no multi-mode audio tracks).  The English version is the same on both the US and Europe copies.
-  - https://www.myabandonware.com/game/missionforce-cyberstorm-a2q
-    - The larger "ISO" copy is supported.  The smaller "RIP" copy is not (it is a cracked version) and I don't want to hear about the patch not working on it.  The "ISO" is really a CloneCD image of a Europe copy and includes the audio tracks from the Enhanced CD.  Among the many tools that can work with CloneCD images, [Virtual CloneDrive](https://www.elby.ch/products/vcd.html) would be the de facto one for reading it.
+- :information_source: Current "abandonware" copies:
+  - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
+    - https://archive.org/details/missionforce-cyberstorm
+      - At last check, this was an ISO of a Europe copy (note that ISOs include the data track only and have no multi-mode audio tracks).  The English version is the same on both the US and Europe copies.
+    - https://www.myabandonware.com/game/missionforce-cyberstorm-a2q
+      - The larger "ISO" copy is supported.  The smaller "RIP" copy is not (it is a cracked version) and I don't want to hear about the patch not working on it.  The "ISO" is really a CloneCD image of a Europe copy and includes the audio tracks from the Enhanced CD.  Among the many tools that can work with CloneCD images, [Virtual CloneDrive](https://www.elby.ch/products/vcd.html) would be the de facto one for reading it.
 - :warning: Do not run the installer on the CD.
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
   - With all older games like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to a DOS-like path instead such as `C:\Games` (short folder names, no spaces).
@@ -96,13 +97,13 @@ Otherwise, online gaming is limited to setting up your own VPN (which is beyond 
 
 ### Acknowledgments
 
-Thank you to Carel de Bruin for helping to get the Europe patch built and tested.
-
-Thank you to Hybrid for finding the DxWnd workaround for Windows 7.
-
-Thank you to Khell for reporting my 32-bit mistake and testing the fix.
-
-Thank you to [ScarabParamit](https://github.com/ScarabParamit) for preserving and resurrecting the v1.2 homebrew mod for us.
+> Thank you to Carel de Bruin for helping to get the Europe patch built and tested.
+>
+> Thank you to Hybrid for finding the DxWnd workaround for Windows 7.
+>
+> Thank you to Khell for reporting my 32-bit mistake and testing the fix.
+>
+> Thank you to [ScarabParamit](https://github.com/ScarabParamit) for preserving and resurrecting the v1.2 homebrew mod for us.
 
 ----
 
