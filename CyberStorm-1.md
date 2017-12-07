@@ -30,7 +30,7 @@
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
   - With all older games like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to a DOS-like path instead such as `C:\Games` (short folder names, no spaces).
   - 😞 French and German versions not yet supported.
-- :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not ones there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
+- :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not copies there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
@@ -44,7 +44,6 @@
       - Or, the equivalent setting for your OS.
 - :small_blue_diamond: _Very optional._  After making sure the patch is working, set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
-    - :warning: Given the note above about problems with setting compatibility settings, approach this with caution.  While it does usually work to set some of these settings after successfully installing the patch and making sure Load and Save now work, it may also lead to other trouble later on if you need to install _CyberStorm_ again or make other changes.
 - :information_source: But, why run in 640&nbsp;x&nbsp;480 when _CyberStorm_ can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
   - Run in full-screen mode (recommended):
     - [x] Game always fills entire screen
