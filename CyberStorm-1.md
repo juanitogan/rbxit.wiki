@@ -20,7 +20,7 @@
 
 ### Game Install
 
-- :information_source: Current "abandonware" copies:
+- :information_source: Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies:
   - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
     - https://archive.org/details/missionforce-cyberstorm
       - At last check, this was an ISO of a Europe copy (note that ISOs include the data track only and have no multi-mode audio tracks).  The English version is the same on both the US and Europe copies.
