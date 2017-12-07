@@ -147,10 +147,15 @@ On Windows 10, the game will play one track of BGM in game and then quit playing
 
 CS1 ran well on a LAN between a Windows XP machine and a Windows 10 machine (achieved via the optional install steps noted above).  The connection did timeout when left idle for a while, so be sure to test the durability of your idles before committing to a game.
 
-CS1 is not known to have supported Sierra Network/SIGS/[WON](https://en.wikipedia.org/wiki/World_Opponent_Network), so online gaming would be limited to setting up your own VPN.
+CS1 v1.0 did not support internet gaming (such as Sierra Network/SIGS/[WON](https://en.wikipedia.org/wiki/World_Opponent_Network)) but SIGS support was added to v1.1.  SIGS later became WON which later became Steam (which does not support CS1) and a splinter group created [WON2](https://won2.net/) (which no one has bothered supporting CS1 on... yet).
+
+[Kali.net](http://www.kali.net/) support was also added to v1.1 (see `CSTORM\DOC\KALI.TXT`).  Kali doesn't currently list CS1 as supported (presumably because Sierra's "CyberStation" server is long gone [so feel free to host one yourself and tell us about it]).  Kali is currently all but dead... but not dead yet as far as I can tell.
+
+Otherwise, online gaming is limited to setting up your own VPN (which is beyond the scope of this wiki).
 
 ### Outstanding Issues
 
+- The game occasionally freezes for a few seconds once in a while, depending on system.  I haven't taken any time to look into this so if you see a pattern (such as freezing on a specific event or animation) or find a solution (such as elevating the execution priority), please let us know.
 - I swung and missed at Windows 7 with the compatibility settings. :sob:  The `DisableUserCallbackException` flag is not effective with this game on Windows 7 like it is on Windows 10 (and should also be effective on Windows 8).  The kernel messaging system this flag works with was created for Windows 7 and did not become fully mature until Windows 7 SP1.  Then, in Windows 8, they changed the default behavior of this system.  Or, something like that.  Thus, the miss with Windows 7 even though it supports that flag (even if you can't find it in Compatibility Administrator).  I still hope to find a fix for Windows 7, other than DxWnd, but it's not looking good.
 - The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  There is also a lot of content in-game under Single Player >> Start Career >> Easy/Normal/Hard >> Herc Command Center >> Communications.  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]  Also, try:
   - [SierraGamers](http://www.sierragamers.com/aspx/m/660608)
@@ -226,6 +231,15 @@ Regarding the above message, it is doubtful anyone will ever see this one.  If y
 Regarding the above message, I don't have much to say yet on what may cause such an error other than what it already says.  Unlikely it will be seen.
 
 ### Save/Load Still Crashing After Patching
+
+v1.0
+
+> :no_entry: The instruction at 10019546 referenced memory at 00000000  
+> The memory could not be read from
+>
+> Click on OK to terminate the application
+
+v1.1
 
 > :no_entry: The instruction at 10019586 referenced memory at 00000000  
 > The memory could not be read from
