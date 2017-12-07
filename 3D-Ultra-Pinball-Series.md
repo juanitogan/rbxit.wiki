@@ -2,6 +2,7 @@
 
 ### Game Install
 
+- :warning: Do not run the installer on the CD.
 - :white_check_mark: Copy the `UPINBALL` folder from the CD to your hard drive.
 - :large_blue_diamond: _Optional._  If you want to see the intro and finale videos (instead of just hear them) you have a few options:
   - _(Easiest)_ Set the compatibility mode for `PINBALL.EXE` to:
@@ -35,6 +36,7 @@ _(none needed)_ :+1:
 
 ### Game Install
 
+- :warning: Do not run the installer on the CD.
 - :white_check_mark: There are two options for installing for play without the CD:
   - **1.** (_Favorite_) Copy the `UPBALL2` folder from the CD to your hard drive.
     - Then, copy the `ENGLISH\HELP` folder from the CD to the `UPBALL2` folder on your hard drive so that you now have a `UPBALL2\HELP` folder (it does not need to be under an `ENGLISH` folder).
