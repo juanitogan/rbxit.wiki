@@ -8,10 +8,12 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 
 ### Game Install
 
-- :white_check_mark: Abandonware copies can be found here:
-  - :us: ?
-  - :de: ?
-  - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=843
+- :information_source: Current "abandonware" copies:
+  - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
+    - :us: ?
+    - :de: ?
+    - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=843
+- :warning: Do not run the installer on the CD.
 - :white_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
   - :warning: Don't create a path with a space in it or else the MIDI music will not play (among other issues).
     - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
@@ -31,7 +33,7 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 
 :large_blue_diamond: : v1.0 to v1.1, **English and German**: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
 
-:exclamation::exclamation::exclamation: **WANTED:** The :fr:French update to v1.1 from Sierra, `MGPAT11F.EXE`. :exclamation::exclamation::exclamation:
+:exclamation::exclamation::exclamation: **WANTED:** The :fr:French:fr: update to v1.1 from Sierra, `MGPAT11F.EXE`. :exclamation::exclamation::exclamation:
 
 ### RBXIT Win7 Patches
 
@@ -63,10 +65,12 @@ a.k.a. _Family Fun Minigolf Fantasy_
 
 ### Game Install
 
-- :white_check_mark: Abandonware copies can be found here:
-  - :us: ?
-  - :de: ?
-  - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=1958
+- :information_source: Current "abandonware" copies:
+  - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
+    - :us: ?
+    - :de: ?
+    - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=1958
+- :warning: Do not run the installer on the CD.
 - :white_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
   - :warning: Don't create long paths or folder names (23 chars appears to be the max folder name length) or nearly all of the graphics will display as black.
     - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
