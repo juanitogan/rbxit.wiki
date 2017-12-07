@@ -8,7 +8,7 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 
 ### Game Install
 
-- :information_source: Current "abandonware" copies:
+- :information_source: Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies:
   - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
     - :us: ?
     - :de: ?
@@ -65,7 +65,7 @@ a.k.a. _Family Fun Minigolf Fantasy_
 
 ### Game Install
 
-- :information_source: Current "abandonware" copies:
+- :information_source: Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies:
   - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
     - :us: ?
     - :de: ?
