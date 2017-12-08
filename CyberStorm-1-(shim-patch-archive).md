@@ -2,9 +2,9 @@
 
 ----
 
-# 🎆 NEWS FLASH 🎆 December 2017 🎆
+# ❗️❗️ NEWS FLASH 💥 December 2017 ❗️❗️
 
-### Do not use the patches on this wiki page!
+### ☠️ Do not use the patches on this wiki page! ☠️
 
 ### Find the newest patch on the new [[Cyberstorm 1]] wiki page.
 
