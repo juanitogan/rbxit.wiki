@@ -31,11 +31,11 @@
 - :warning: Do not run the installer on the CD.
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
   - With all older games like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to a DOS-like path instead such as `C:\Games` (short folder names, no spaces).
-  - :fr: For the French language version (found on Europe copies only), copy the following files from the `FRENCH` folder to the `CSTORM` folder on your hard drive (overwriting the English version of these files):
+  - :fr: For the French language version (found on Europe copies only), also copy the following files from the `FRENCH` folder to the `CSTORM` folder on your hard drive (overwriting the English version of these files):
     - `CSTORM.EXE`
     - `CWARSDLL.DLL`
     - `CYBDATA1.RBX`
-  - :de: For the German language version (found on Europe copies only), copy the following files from the `GERMAN` folder to the `CSTORM` folder on your hard drive (overwriting the English version of these files):
+  - :de: For the German language version (found on Europe copies only), also copy the following files from the `GERMAN` folder to the `CSTORM` folder on your hard drive (overwriting the English version of these files):
     - `CSTORM.EXE`
     - `CWARSDLL.DLL`
     - `CYBDATA1.RBX`
