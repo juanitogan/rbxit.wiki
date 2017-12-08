@@ -8,7 +8,7 @@
 
 ### New patch released with better support for more versions of Windows!
 
-### Currently, only the English version has been completed with this new type of patch.  Hopefully, French and German will come soon.
+### Users of my earlier patch releases (releases 0 through 4) are recommended to reinstall _CyberStorm_ and switch to the newest patch, even if that earlier patch is working well for you.  This newer fix to the Save/Load issue will be less trouble for everyone in the long run.
 
 ----
 
@@ -26,17 +26,27 @@
       - At last check, this was an ISO of a Europe copy (note that ISOs include the data track only and have no multi-mode audio tracks).  The English version is the same on both the US and Europe copies.
     - https://www.myabandonware.com/game/missionforce-cyberstorm-a2q
       - The larger "ISO" copy is supported.  The smaller "RIP" copy is not (it is a cracked version) and I don't want to hear about the patch not working on it.  The "ISO" is really a CloneCD image of a Europe copy and includes the audio tracks from the Enhanced CD.  Among the many tools that can work with CloneCD images, [Virtual CloneDrive](https://www.elby.ch/products/vcd.html) would be the de facto one for reading it.
+    - http://www.theisozone.com/downloads/pc/windows-games/missionforce-cyberstorm/
+      - This is a BIN+CUE image of a US copy and appears to include the audio tracks from the Enhanced CD.
 - :warning: Do not run the installer on the CD.
 - :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
   - With all older games like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to a DOS-like path instead such as `C:\Games` (short folder names, no spaces).
-  - 😞 French and German versions not yet supported.
+  - :fr: For the French language version (found on Europe copies only), copy the following files from the `FRENCH` folder to the `CSTORM` folder on your hard drive (overwriting the English version of these files):
+    - `CSTORM.EXE`
+    - `CWARSDLL.DLL`
+    - `CYBDATA1.RBX`
+  - :de: For the German language version (found on Europe copies only), copy the following files from the `GERMAN` folder to the `CSTORM` folder on your hard drive (overwriting the English version of these files):
+    - `CSTORM.EXE`
+    - `CWARSDLL.DLL`
+    - `CYBDATA1.RBX`
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not copies there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
-  - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
+  - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).  Doubtful.
 - :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm 1#sierra-updates]]) from any folder.
   - Optional, because some players don't like the single-player strategy balance tweaks in this update, even though it comes with other features as well.
   - If upgrading to v1.1, you must do so before installing the RBXIT Win7 Patch because they both modify `CWARSDLL.DLL`.
+    - (The English 1.1 DLL can be used with both English _CyberStorm_ 1.1 and 1.0, and this patch produces the English 1.1 DLL regardless.)
 - :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
   - Expect to answer "Yes" to the [UAC](https://en.wikipedia.org/wiki/User_Account_Control "User Account Control") message box asking permission to run part of the patch (this was not seen on the YouTube video because I was running _Explorer++_ as an admin; oops).
   - If you could not (or chose not to) answer "Yes" the the UAC prompt due to lack of admin rights, then the automatic method for setting 256-color mode was not installed and you will need to set this yourself.  (This also included the shim for the low-disk-space check, but that error message in game can be ignored on modern systems.)  Thus, open up the `CSTORM.EXE` properties and set the compatibility mode to:
@@ -56,15 +66,21 @@
 
 ### Sierra Updates
 
-:large_blue_diamond: v1.0 to v1.1: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html)
+:large_blue_diamond: v1.00A to v1.10A: [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html) :us::gb:
+
+There is no v1.1 patch for the French and German versions (v1.00B) as far as I can find.  To quote the v1.1 patch:
+
+> This patch will not update the foreign language versions of CyberStorm, though many of the bugs fixed here are already fixed in those releases.
+
+Which leaves the French and German versions lacking in the new networking features, and probably a bit more.
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r5/CyberStorm-10-11-Win7fix.r5.exe) :us: + :gb: (no :fr: or :de: yet)
+:white_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r6.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r6/CyberStorm-10-11-Win7fix.r6.exe) :us: + :eu: (:gb::fr::de:)
 
 ### Homebrew Mods
 
-:large_blue_diamond: CyberStorm Single Player v1.2: [CyberStorm-12-HomebrewMod.zip](https://github.com/juanitogan/rbxit/releases/download/cs1.mod.r1/CyberStorm-12-HomebrewMod.zip)
+:large_blue_diamond: CyberStorm Single Player v1.2: [CyberStorm-12-HomebrewMod.zip](https://github.com/juanitogan/rbxit/releases/download/cs1.mod.r1/CyberStorm-12-HomebrewMod.zip) :us::gb:
 
 In 2007, Crow! (Richard Worhatch), Seraphim, Borg_Down, and SiopaomanX, of [The Junkyard](http://legacy.the-junkyard.net/) forums, created their own mod of CyberStorm to improve the single-player experience.  In their own words, "We plan to create a mod of Cyberstorm, arming the Cybrids both more intelligently and more powerfully, to make the single player game more interesting."  Their modded `CSTORM.EXE` should work fine with the other fixes here.  You can read the [instructions and original thread at the Internet Archive](http://web.archive.org/web/20121128141129/http://forums.the-junkyard.net/showthread.php/8480-Cyberstorm-Single-Player-V1.2-(Now-it-actually-works!)).  You might want to save this for after you've beaten v1.0 or v1.1.  (Frustratingly, The Junkyard Forums went down a few months after I created this patch.  I had tried to gain access before they went down but got no response.)
 
@@ -87,7 +103,7 @@ Otherwise, online gaming is limited to setting up your own VPN (which is beyond 
 
 ### Outstanding Issues
 
-- The game occasionally freezes for a few seconds once in a while, depending on system.  I haven't taken any time to look into this so if you see a pattern (such as freezing on a specific event or animation) or find a solution (such as elevating the execution priority), please let us know.
+- The game occasionally freezes for a few seconds once in a while, depending on system.  Just wait it out.  I haven't taken any time to look into this so if you see a pattern (such as freezing on a specific event or animation) or find a solution (such as elevating the execution priority), please let us know.
 - The videos don't play with the proper palette switching on Windows 7 (except rarely), but play great and with 24-bit color on Windows 10 (dunno about Windows 8).  The only workaround found so far is to run CyberStorm with DxWnd as explained for the older RBXIT patch (see [[CyberStorm 1 (shim patch archive)]] for details on DxWnd and CyberStorm).  DxWnd fixes this by emulating the [GDI](https://en.wikipedia.org/wiki/Graphics_Device_Interface) through [DirectX](https://en.wikipedia.org/wiki/DirectX) (what later Windows OSs do as well, more or less).  But, DxWnd is more trouble than it's worth for just fixing the videos, in my opinion, when you can instead view the AVI files in the `CSTORM\AVI` folder, and can also turn off the intro video under Game >> Prefs >> General >> Play intro.  Other attempts to fix the video playback by re-encoding to other formats, and testing various Windows shims, have failed.  If I could find a drop-in GDI-to-DirectX wrapper that works like DxWnd or Win10, I would include it.
 - The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  There is also a lot of content in-game under Single Player >> Start Career >> Easy/Normal/Hard >> Herc Command Center >> Communications.  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]  Also, try:
   - [SierraGamers](http://www.sierragamers.com/aspx/m/660608)
@@ -190,16 +206,23 @@ If they are missing then the patch didn't finish for some reason.  Try again and
 
 ### Save/Load Still Crashing After Patching
 
-v1.0
+English v1.00A:
 
 > :no_entry: The instruction at 10019546 referenced memory at 00000000  
 > The memory could not be read from
 >
 > Click on OK to terminate the application
 
-v1.1
+English v1.10A:
 
 > :no_entry: The instruction at 10019586 referenced memory at 00000000  
+> The memory could not be read from
+>
+> Click on OK to terminate the application
+
+French and German v1.00B:
+
+> :no_entry: The instruction at 100193d6 referenced memory at 00000000  
 > The memory could not be read from
 >
 > Click on OK to terminate the application
@@ -253,9 +276,9 @@ Report any differences (but don't report the known crack from Hybrid with CYBDAT
 
 If the above RBX files appear to be correctly patched and you are still experiencing crashing, report it.
 
-### Miscellaneous Info
+### Miscellaneous Stuff
 
-Failure to set 256-color mode results in these errors:
+Failure to set 256-color mode results in these errors (varies depending on version):
 
 > #### Problem!
 >
