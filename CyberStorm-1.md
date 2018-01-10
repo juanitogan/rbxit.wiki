@@ -168,7 +168,7 @@ Regarding the above message, see the [[Random Crashing After Start|CyberStorm 1#
     xdelta3: normally this indicates that the source file is incorrect
     xdelta3: please verify the source file with sha1sum or equivalent
 
-Beware that there is an early crack by Hybrid Ripper floating around the net that causes this error on CYBDATA4.RBX.  This crack and any other crack will never be supported.
+Beware that there is an early crack by Hybrid Ripper floating around the net that causes this error on CYBDATA4.RBX.  This crack and any other crack will not be supported.
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error with WIN7FIX temp file or original file        !!!
