@@ -5,7 +5,7 @@
 - :white_check_mark: Copy the `Storm` folder from the CD to your hard drive.
   - :warning: Don't create a path with a space in it or else the AVI videos will not play.
     - For example, this is my path: `C:\Games\Sierra\Storm`
-- :white_check_mark: Download and run one of the v1.01 patchers (Sierra's or mine) from your `Storm` folder.  This patch fixes the fast-animation/fast-game-play issues -- that herc is supposed to hovering and not vibrating!
+- :white_check_mark: Download and run one of the v1.01 patchers (Sierra's or mine) from your `Storm` folder.  This patch fixes the fast-animation/fast-game-play issues -- that herc is supposed to be hovering and not vibrating!
 - :information_source: No compatibility settings needed on `Storm.exe` (as tested on Windows 7 and 10).
 
 ### Sierra Updates
