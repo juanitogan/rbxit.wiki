@@ -25,7 +25,7 @@
     - https://archive.org/details/missionforce-cyberstorm
       - At last check, this was an ISO of a Europe copy (note that ISOs include the data track only and have no multi-mode audio tracks).  The English version is the same on both the US and Europe copies.
     - https://www.myabandonware.com/game/missionforce-cyberstorm-a2q
-      - The larger "ISO" copy is supported.  The smaller "RIP" copy is not (it is a cracked version) and I don't want to hear about the patch not working on it.  The "ISO" is really a CloneCD image of a Europe copy and includes the audio tracks from the Enhanced CD.  Among the many tools that can work with CloneCD images, [Virtual CloneDrive](https://www.elby.ch/products/vcd.html) would be the de facto one for reading it.
+      - The larger "ISO" copy found here is supported.  The smaller "RIP" copy is not (it is a cracked version) and I don't want to hear about the patch not working on it.  The "ISO" is really a CloneCD image of a Europe copy and includes the audio tracks from the Enhanced CD.  Among the many tools that can work with CloneCD images, [Virtual CloneDrive](https://www.elby.ch/products/vcd.html) would be the de facto one for reading it.
     - http://www.theisozone.com/downloads/pc/windows-games/missionforce-cyberstorm/
       - This is a BIN+CUE image of a US copy and appears to include the audio tracks from the Enhanced CD.
 - :warning: Do not run the installer on the CD.
@@ -40,7 +40,7 @@
     - `CWARSDLL.DLL`
     - `CYBDATA1.RBX`
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not copies there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
-  - 32-bit Windows: `\Windows\System32\`
+  - 32-bit Windows: `\Windows\System32\` (System32 = 32-bit files)
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).  Doubtful.
 - :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm 1#sierra-updates]]) from any folder.
@@ -49,18 +49,18 @@
     - (The English 1.1 DLL can be used with both English _CyberStorm_ 1.1 and 1.0, and this patch produces the English 1.1 DLL regardless.)
 - :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
   - Expect to answer "Yes" to the [UAC](https://en.wikipedia.org/wiki/User_Account_Control "User Account Control") message box asking permission to run part of the patch (this was not seen on the YouTube video because I was running _Explorer++_ as an admin; oops).
-  - If you could not (or chose not to) answer "Yes" the the UAC prompt due to lack of admin rights, then the automatic method for setting 256-color mode was not installed and you will need to set this yourself.  (This also included the shim for the low-disk-space check, but that error message in game can be ignored on modern systems.)  Thus, open up the `CSTORM.EXE` properties and set the compatibility mode to:
-    - [x] Run in 256 colors
-      - Or, the equivalent setting for your OS.
+  - If you could not (or chose not to) answer "Yes" the the UAC prompt due to lack of admin rights, then the automatic method for setting 256-color mode was not installed and you will need to set this yourself.  (This also included the shim for the low-disk-space check, but that error message in game can be ignored on modern systems and a manual workaround to it is not available.)  Anyhow, open up the `CSTORM.EXE` properties and set the compatibility mode to:
+    - [x] Run in 256 colors -- (or the equivalent setting for your OS)
 - :small_blue_diamond: _Very optional._  After making sure the patch is working, set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
-- :information_source: But, why run in 640&nbsp;x&nbsp;480 when _CyberStorm_ can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  To take advantage of larger screens, set the in-game preferences to one of these two options (requires game restart):
-  - Run in full-screen mode (recommended):
+- :information_source: But, why run in 640&nbsp;x&nbsp;480 when _CyberStorm_ can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  To take advantage of larger screens, set the in-game preferences (Game >> Prefs >> Windows) to one of these two setups (requires game restart):
+  - For full-screen mode (recommended), make these settings:
     - [x] Game always fills entire screen
       - [x] Use extra screen real-estate for battle terrain
-  - Run in windowed mode and maximize the window before launching a mission (risky because only certain window sizes will render correctly):
+  - For windowed mode (risky because only certain window sizes will render correctly), make these settings:
     - [ ] Game always fills entire screen
       - [x] _Use extra screen real-estate for battle terrain_
+    - Be sure to maximize the window (or otherwise set your window size) before launching a mission.
 - :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 when filling the entire screen (the size of a lower-res wide-screen monitor). :-1:  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768... which is a wide-screen alternative supported by many GPUs.  (The horizontal resolution must be a multiple of 4.)
     - To automatically work around the 1366x768 caveat, [[see this|Display resolution shortcuts]].  (The latest RBXIT patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify, and which may not always work as expected.)
 
@@ -153,7 +153,7 @@ Below are the exit error messages created by the patch's script.  What needs to 
     !!! Maybe already patched, wrong version, or hack !!!
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-Regarding the above message, I don't have much to add to what it says.  The most common reason for this, I expect, will be that you are trying to patch the French or German versions, which are not yet supported.  This message also relates to [[Save/Load Still Crashing After Patching|CyberStorm 1#saveload-still-crashing-after-patching]].
+Regarding the above message, I don't have much to add to what it says.  This message also relates to [[Save/Load Still Crashing After Patching|CyberStorm 1#saveload-still-crashing-after-patching]].
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error during audio file patching                            !!!
@@ -168,7 +168,7 @@ Regarding the above message, see the [[Random Crashing After Start|CyberStorm 1#
     xdelta3: normally this indicates that the source file is incorrect
     xdelta3: please verify the source file with sha1sum or equivalent
 
-Other causes are not choosing the right patcher (USA vs Europe) or, possibly, you have another unknown print.  If other prints are indeed found, I will hopefully work up a universal patcher.
+Beware that there is an early crack by Hybrid Ripper floating around the net that causes this error on CYBDATA4.RBX.  This crack and any other crack will never be supported.
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error with WIN7FIX temp file or original file        !!!
@@ -229,7 +229,7 @@ French and German v1.00B:
 
 Chances are this is the error that drove you to seek out this patch.  If you are still getting this error after patching, it means either CSWARSDLL.DLL wasn't patched for some reason, or you have a system that is terribly unique and you should report your system's uniqueness.
 
-Also, you may be trying to patch a French or German version when I don't support those yet.  Look for the latest patch.
+Also, check that you have my latest patch.  Release 6, for example, added support for French and German versions.
 
 Also, if you previously patched CS with a patcher before Release 5, you will need to reinstall CS from your CD and start over for the patch to run fully (or just recopy all *.DLL and *.RBX files from your CD).
 
