@@ -17,7 +17,7 @@
 ----
 
 # ⚠️ This Patch is for Advanced Users
-If you do not understand everything in both the [[Installation|CyberStorm 1#Installation]] and the [[Troubleshooting|CyberStorm 1#Troubleshooting]] sections on this page, please ask a friend who does understand it all to help you.  **Some systems patch easily -- others do not.**  I do not have time to write a smart and friendly installer for less-technical users.  It has already taken a large amount of personal time to research all this and to write up all the intel I have made available here.  Please return the favor by taking the time to read and work through it carefully before asking for help.
+If you do not understand everything in both the [[Installation|CyberStorm-1-(shim-patch-archive)#Installation]] and the [[Troubleshooting|CyberStorm-1-(shim-patch-archive)#Troubleshooting]] sections on this page, please ask a friend who does understand it all to help you.  **Some systems patch easily -- others do not.**  I do not have time to write a smart and friendly installer for less-technical users.  It has already taken a large amount of personal time to research all this and to write up all the intel I have made available here.  Please return the favor by taking the time to read and work through it carefully before asking for help.
 
 ----
 
@@ -46,7 +46,7 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 
 :x: Doesn't work.
 
-:information_source: With the right settings, DxWnd can run _CyberStorm_ successfully without the RBXIT patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm 1#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether or not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
+:information_source: With the right settings, DxWnd can run _CyberStorm_ successfully without the RBXIT patch on Windows 7 (and probably Vi and 8 as well).  You will, however, eventually see an [[error message|CyberStorm-1-(shim-patch-archive)#random-crashing-after-start]] due to the audio issue but (with DxWnd) the game should continue playing after you dismiss the error.  (I have not seen the error return after the first appearance.)  Whether or not this has any impact on network gaming has not yet been tested (one thing at a time).  My slower system usually shows this error at first menu load.  My faster system shows it at some random point later.  My patch eliminates this error entirely.
 
 :warning: DxWnd-hooked _CyberStorm_ on Windows 10 is playable but only annoyingly so (as of v2.03.82).  Once a game starts, all dialog windows pop up in a bad way that can't be read or answered.  Only hitting **Esc** will get you out of them.  Thus, you can load and save games, but to quit and go back to the menus, you will have to **Alt+Tab** back to DxWnd to kill the game and restart.  Hopefully, future versions of DxWnd will bring a fix to this (or someone will find the correct DxWnd settings -- I tried them all but not all combinations).
 
@@ -56,7 +56,7 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
 
 ### Game Install
 
-**NOTE:** You should **not** go into the compatibility tab for `CSTORM.EXE` and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd hook to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, undo the settings before installing the patch and also read [[the troubleshooting section on this|CyberStorm-1#saveload-still-crashing-after-patching]].
+**NOTE:** You should **not** go into the compatibility tab for `CSTORM.EXE` and change it to "Run this program as an administrator."  **You mess with the settings in the compatibility tab at your own risk of causing this patch and/or the DxWnd hook to fail.**  Especially, if you play with "Change settings for all users."  If you've already gone down this road, undo the settings before installing the patch and also read [[the troubleshooting section on this|CyberStorm-1-(shim-patch-archive)#saveload-still-crashing-after-patching]].
 
 - :white_check_mark: Currently, you can download an ISO copy of the game at:
   - https://archive.org/details/missionforce-cyberstorm
@@ -67,15 +67,15 @@ A second solution has been discovered for running _CyberStorm_ (thanks to Hybrid
   - 32-bit Windows: `\Windows\System32\`
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).
-- :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm 1#sierra-updates]]) from any folder.  (Optional, because some players don't like the single-player strategy balance tweaks in this update.  I don't know the game well enough to comment. :scream_cat:)
-- :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
+- :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm-1-(shim-patch-archive)#sierra-updates]]) from any folder.  (Optional, because some players don't like the single-player strategy balance tweaks in this update.  I don't know the game well enough to comment. :scream_cat:)
+- :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm-1-(shim-patch-archive)#rbxit-win7-patches]]) from your `CSTORM` folder.
   - Expect to answer "Yes" to the [UAC](https://en.wikipedia.org/wiki/User_Account_Control "User Account Control") message box asking permission to run part of the patch (this was not seen on the YouTube video because I was running _Explorer++_ as an admin; oops).  Also, expect a UAC message box each time you run the game after this.
 - :white_check_mark: **Only** if you need or want to use [DxWnd](https://sourceforge.net/projects/dxwnd/) to hook the game, download it and unpack it somewhere.  (Such as `C:\Games\DxWnd`.)
   - :bangbang: Before you go any further, be sure to run or click `CSTORM-Compatibility-Unset.bat` in your `CSTORM` folder to get those settings out of the way of DxWnd.  You missed this step if DxWnd throws this error:
     - :warning: CreateProcess ERROR 740
   - Click `dxwnd.exe` to start the hook control panel.
   - In the DxWnd interface, select Edit >> Add.
-  - In the Target dialog, the minimal changes from default are ([[I will explain these elsewhere|CyberStorm 1#dxwnd-settings-explained]]):
+  - In the Target dialog, the minimal changes from default are ([[I will explain these elsewhere|CyberStorm-1-(shim-patch-archive)#dxwnd-settings-explained]]):
     - Main >> Name: CyberStorm _(or whatever)_
     - Main >> Path: _\<your path to CSTORM.EXE\>_
     - Main >> Generic >> _uncheck:_ [_] Run in Window
@@ -203,7 +203,7 @@ Below are the three exit error messages created by the patch's script.  What nee
     !!! Maybe already patched, wrong region, or unknown print !!!
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-Regarding the above message, see the [[Random Crashing After Start|CyberStorm 1#random-crashing-after-start]] section below for more details on file specs and why or why not you may be getting this message.  It could be any of the reasons the message indicates.  The most common is that you have run the patch a second time when you didn't need to and the files are already patched.  This message is typically preceded with a message like this:
+Regarding the above message, see the [[Random Crashing After Start|CyberStorm-1-(shim-patch-archive)#random-crashing-after-start]] section below for more details on file specs and why or why not you may be getting this message.  It could be any of the reasons the message indicates.  The most common is that you have run the patch a second time when you didn't need to and the files are already patched.  This message is typically preceded with a message like this:
 
     xdelta3: source C:\Games\Sierra\CSTORM\CYBDATA2.RBX source size 20.1 MiB [21107994] blksize 64.0 MiB window 64.0 MiB
     xdelta3: 0: in 941 B: out 8.00 MiB: total in 941 B: out 8.00 MiB: 347 ms
@@ -217,7 +217,7 @@ Other causes are not choosing the right patcher (USA vs Europe) or, possibly, yo
     !!! Error during file copying !!!
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-Regarding the above message, it is doubtful anyone will ever see this one.  If you do, check permissions on the CSTORM folder and such things.  This means at least one of the 5 files the patch adds to CSTORM (listed in [[Random Crashing After Start|CyberStorm 1#random-crashing-after-start]] below) failed to copy into the CSTORM folder from the temp SFX location.
+Regarding the above message, it is doubtful anyone will ever see this one.  If you do, check permissions on the CSTORM folder and such things.  This means at least one of the 5 files the patch adds to CSTORM (listed in [[Random Crashing After Start|CyberStorm-1-(shim-patch-archive)#random-crashing-after-start]] below) failed to copy into the CSTORM folder from the temp SFX location.
 
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     !!! Error during compatibility database install   !!!
@@ -345,7 +345,7 @@ Unless you need 640x480 for personal reasons, if you aren't filling the screen l
 
 ... you are missing out.
 
-Read the [[Installation|CyberStorm 1#Installation]] instructions again.
+Read the [[Installation|CyberStorm-1-(shim-patch-archive)#Installation]] instructions again.
 
 ----
 
@@ -355,7 +355,7 @@ _As of: DxWnd v2.03.82_
 
 Strangely (every good piece of tl;dr should start off with "strangely"), DxWnd doesn't even have to "hook" `CSTORM.EXE` to fix the save/load issue with it.  Simply loading DxWnd, without defining any target programs to hook, is enough to fix the save/load issue on Windows 7.  But, since we're loading it already, we might as well also use DxWnd to fix the Cinepak AVI playback on Windows 7... and maybe everything else wrong with CS if we can... which we can (pretty much).
 
-That weirdness does not quite extend to Windows 10.  Simply loading DxWnd without hooking anything in Windows 10 does change the behavior of the save/load issue: the error message does not appear... but the game still crashes.  Thus, you must hook `CSTORM.EXE` in Windows 10 to fix the save/load issue... but then you have another message-window issue that DxWnd creates in Windows 10 that you don't see in Windows 7.  Ugh. :disappointed:  That new errant behavior is already described at the [[top of this page|CyberStorm 1#which-solutions-work-on-which-os]].
+That weirdness does not quite extend to Windows 10.  Simply loading DxWnd without hooking anything in Windows 10 does change the behavior of the save/load issue: the error message does not appear... but the game still crashes.  Thus, you must hook `CSTORM.EXE` in Windows 10 to fix the save/load issue... but then you have another message-window issue that DxWnd creates in Windows 10 that you don't see in Windows 7.  Ugh. :disappointed:  That new errant behavior is already described at the [[top of this page|CyberStorm-1-(shim-patch-archive)#which-solutions-work-on-which-os]].
 
 NOTE: DxWnd is still rapidly evolving, so no guarantees on how long these settings and descriptions will make sense.  I also cover what defaults are not needed here and suggest unsetting them to simply things for future testers.
 
@@ -447,7 +447,7 @@ NOTE: DxWnd is still rapidly evolving, so no guarantees on how long these settin
   - [x] Handle Exceptions
     - This allows the game to continue after the error message related to the audio issue pops up.  Install the RBXIT patch if you want to fix the issue that generates this message so that you never see it again.  No telling when it might actually hurt something or when DxWnd might fail to recover from it.
       - The RBXIT patch takes care of this when not using DxWnd.
-    - This also allows the game to continue after saving or loading on Windows 10.  But it also comes at the cost of corrupting the game's message windows on Windows 10 after loading or saving -- making the game very difficult to use, as described at the [[top of this page|CyberStorm 1#which-solutions-work-on-which-os]].  I suspect DxWnd will eventually fix this.  I can't say I have time to poke them on it.
+    - This also allows the game to continue after saving or loading on Windows 10.  But it also comes at the cost of corrupting the game's message windows on Windows 10 after loading or saving -- making the game very difficult to use, as described at the [[top of this page|CyberStorm-1-(shim-patch-archive)#which-solutions-work-on-which-os]].  I suspect DxWnd will eventually fix this.  I can't say I have time to poke them on it.
       - `CSTORM-Compatibility-Set.bat` takes care of this when not using DxWnd... on Windows 8 and 10.
 
 ----
