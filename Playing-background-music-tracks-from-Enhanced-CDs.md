@@ -155,6 +155,7 @@ REM Use --repeat to repeat just one track.
 REM Doesn't work for me: --waveout-volume=0.7 ^
 
 START "" "%ProgramFiles%\VideoLAN\VLC\vlc.exe" ^
+  --qt-start-minimized ^
   --loop ^
   --directx-volume=0.7 ^
   --no-playlist-autostart ^
