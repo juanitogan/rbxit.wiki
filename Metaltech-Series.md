@@ -42,6 +42,7 @@ You ready for this?...  Really??
   - :black_small_square: THROTTLE: TURRET ELEVATION
   - :black_small_square: RUDDER: TURRET ROTATION
   - :black_small_square: HAT: VIEWS
+  - If you have an XInput controller (such as an Xbox 360 controller) you will likely want to find a tool to swap THROTTLE with RUDDER.  I have no suggestions on such a tool yet.
   - No comment on flying herc settings.
   - There is also a `KEYJOY.CFG` file to mess with in the `DATA` folder... but considering the game writes a copy of it to the `TAPES` folder as well... um... good luck with that.
 
