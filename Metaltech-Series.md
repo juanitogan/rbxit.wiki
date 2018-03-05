@@ -36,7 +36,7 @@ You ready for this?...  Really??
   - If you are having trouble with other video, [consider this MS KB article](https://support.microsoft.com/en-us/kb/142731), or simply enable MS RLE, MS Video 1, Autodesc RLE, and Cinepak in _ffdshow_ as well.
   - Another way to see the video is to play with the compatibility settings such as "Run this program in compatibility mode for Windows XP...."  Doing that, however, usually jacks with other things worse -- especially the game play.  If you can find Nirvana here, I would love to hear about it... maybe.  (The demo also runs better in some of these modes, but that's another story.)
 - :large_blue_diamond: _Optional._  If the help program does not load (and it likely will not on Window Vi and later) try using one of the `WinHlp32.exe` installers from Microsoft.  Attempting to open the help system in-game should take you to the appropriate MS page but, if it does not, [look here](https://support.microsoft.com/en-us/kb/917607).  Currently, `WinHelp32.exe` installers are available for Windows Vista through Windows 8.1.  Windows 10 appears out of luck so far.
-- :small_blue_diamond: _Very optional._  The `SOUND.CFG` file has a setting for Multimedia (MME) versus DirectSound.  It claims MME is faster but DirectSound is more responsive.  I can't tell a difference on a modern system.  Maybe you can.
+- :small_blue_diamond: _Very optional._  The `SOUND.CFG` file has a setting for Multimedia (MME) versus DirectSound.  It claims MME is faster but DirectSound is more responsive.  I can't tell a difference on a modern system.  :eight_spoked_asterisk: Note, however, that if you wan't to play your own background music, you must leave this at MME.  (I also doubled the buffers to 10 just to be extra sure no sounds were cut from play.)  The DirectSound option blocks all other audio sources from play.
 - :large_blue_diamond: _Optional._  The default joystick setup favors flight sticks.  If you are using a dual-analog gamepad (such as a PS2-style controller) you will likely want to hit **F12** in the game to show the Preference menu (ignore the wacky pirouetting herc, showoff!), click Controls, and set the joystick as follows (for a land herc, not a flying herc):
   - :black_small_square: JOYSTICK: MOVEMENT
   - :black_small_square: THROTTLE: TURRET ELEVATION
@@ -81,6 +81,7 @@ Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the audio 
     - `SourceDir=D:\`
   - Otherwise, see this guide for more ideas on ripping and what to do next:
     - [[Playing background music tracks from Enhanced CDs]]
+    - Also, see the note on `SOUND.CFG` above under Game Install.
 
 ### Outstanding Issues
 
