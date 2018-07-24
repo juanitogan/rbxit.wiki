@@ -29,7 +29,7 @@
     - http://www.theisozone.com/downloads/pc/windows-games/missionforce-cyberstorm/
       - This is a BIN+CUE image of a US copy and appears to include the audio tracks from the Enhanced CD.
 - :warning: Do not run the installer on the CD.
-- :white_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
+- :heavy_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
   - With all older games like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to a DOS-like path instead such as `C:\Games` (short folder names, no spaces).
   - :fr: For the French language version (found on Europe copies only), also copy the following files from the `FRENCH` folder to the `CSTORM` folder on your hard drive (overwriting the English version of these files):
     - `CSTORM.EXE`
@@ -47,7 +47,7 @@
   - Optional, because some players don't like the single-player strategy balance tweaks in this update, even though it comes with other features as well.
   - If upgrading to v1.1, you must do so before installing the RBXIT Win7 Patch because they both modify `CWARSDLL.DLL`.
     - (The English 1.1 DLL can be used with both English _CyberStorm_ 1.1 and 1.0, and this patch produces the English 1.1 DLL regardless.)
-- :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
+- :heavy_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
   - Expect to answer "Yes" to the [UAC](https://en.wikipedia.org/wiki/User_Account_Control "User Account Control") message box asking permission to run part of the patch (this was not seen on the YouTube video because I was running _Explorer++_ as an admin; oops).
   - If you could not (or chose not to) answer "Yes" the the UAC prompt due to lack of admin rights, then the automatic method for setting 256-color mode was not installed and you will need to set this yourself.  (This also included the shim for the low-disk-space check, but that error message in game can be ignored on modern systems and a manual workaround to it is not available.)  Anyhow, open up the `CSTORM.EXE` properties and set the compatibility mode to:
     - [x] Run in 256 colors -- (or the equivalent setting for your OS)
@@ -76,7 +76,7 @@ Which leaves the French and German versions lacking in the new networking featur
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r6.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r6/CyberStorm-10-11-Win7fix.r6.exe) :us: + :eu: (:gb::fr::de:)
+:heavy_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r6.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r6/CyberStorm-10-11-Win7fix.r6.exe) :us: + :eu: (:gb::fr::de:)
 
 ### Homebrew Mods
 
