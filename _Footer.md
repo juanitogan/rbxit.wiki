@@ -6,4 +6,4 @@ Please do not _steal_ these game patches by hosting them on your own site :troll
 
 ### Saying "Thanks!"
 
-Please try out my game, _[Landing Party of Legend](https://juanitogan.itch.io/landing-party-of-legend)_, which will be in alpha test mode until I can get back to it.
+Watch for the release of my indie game, _[GRITS Racing](https://gritsracing.com)_, a strange party game that involves something that looks a bit like traditional auto racing... but isn't.
