@@ -4,11 +4,17 @@
 
 ----
 
-# 😮 NEWS FLASH 💥 06 December 2017 😮
+## 😮 NEWS FLASH 💥 06 December 2017 😮
 
-### New patch released with better support for more versions of Windows!
+### Patch 5 released with better support for more versions of Windows!  (Patch 6 adds all languages.)
 
 ### Users of my earlier patch releases (releases 0 through 4) are recommended to reinstall _CyberStorm_ and switch to the newest patch, even if that earlier patch is working well for you.  This newer fix to the Save/Load issue will be less trouble for everyone in the long run.
+
+## 😮 NEWS FLASH 💥 08 May 2019 😮
+
+### Patch 7 released with recompiled help files of the manuals for modern Windows!
+
+### Users of release 6 can just unzip the MANUAL folder instead of re-installing, if wanted.
 
 ----
 
@@ -76,7 +82,7 @@ Which leaves the French and German versions lacking in the new networking featur
 
 ### RBXIT Win7 Patches
 
-:heavy_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r6.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r6/CyberStorm-10-11-Win7fix.r6.exe) :us: + :eu: (:gb::fr::de:)
+:heavy_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r7.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r7/CyberStorm-10-11-Win7fix.r7.exe) :us: + :eu: (:gb::fr::de:)
 
 ### Homebrew Mods
 
@@ -105,7 +111,7 @@ Otherwise, online gaming is limited to setting up your own VPN (which is beyond 
 
 - The game occasionally freezes for a few seconds once in a while, depending on system.  Just wait it out.  I haven't taken any time to look into this so if you see a pattern (such as freezing on a specific event or animation) or find a solution (such as elevating the execution priority), please let us know.
 - The videos don't play with the proper palette switching on Windows 7 (except very rarely), but play great and with 24-bit color on Windows 10 (dunno about Windows 8).  The only Win7 workaround found so far is to run CyberStorm with DxWnd as explained for the older RBXIT patch (see [[CyberStorm 1 (shim patch archive)]] for details on DxWnd and CyberStorm).  DxWnd fixes this by emulating the [GDI](https://en.wikipedia.org/wiki/Graphics_Device_Interface) through [DirectX](https://en.wikipedia.org/wiki/DirectX) (what later Windows OSs do as well, more or less).  But, DxWnd is more trouble than it's worth for just fixing the videos, in my opinion, when you can instead view the AVI files alone in the `CSTORM\AVI` folder, and can also turn off the intro video under Game >> Prefs >> General >> Play intro.  Other attempts to fix the video playback by re-encoding to other formats, and testing various Windows shims, have failed (I haven't tried to encode to paletted 8-bit video yet because it hasn't been worth trying to find both a Windows encoder and a VFW decoder for those obscure formats, plus a low hope of success regardless).  If I could find a drop-in GDI-to-DirectX wrapper that works like DxWnd or Win10, I might include it.
-- The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  There is also a lot of content in-game under Single Player >> Start Career >> Easy/Normal/Hard >> Herc Command Center >> Communications.  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]  Also, try:
+- ~~The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  There is also a lot of content in-game under Single Player >> Start Career >> Easy/Normal/Hard >> Herc Command Center >> Communications.  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]  Also, try:~~
   - [SierraGamers](http://www.sierragamers.com/aspx/m/660608)
   - [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335)
   - [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html)
@@ -181,7 +187,7 @@ Beware that there is an early crack by Hybrid Ripper floating around the net tha
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ```
 
-Regarding the above messages, it is doubtful anyone will ever see them.  If you do, check permissions on the CSTORM folder and such things.  The latter one means at least one of the 5 auxiliary files the patch adds to CSTORM (listed below) failed to copy into the CSTORM folder from the temp SFX location.
+Regarding the above messages, it is doubtful anyone will ever see them.  If you do, check permissions on the CSTORM folder and such things.  The latter one means at least one of the 5 auxiliary files the patch adds to CSTORM (listed below) failed to copy into the CSTORM folder from the temp SFX location.  The latter one can now also appear if copying of the new help files in MANUAL fails.
 
     ************************************************************************
     *** NOTE: Issue during compatibility database install.               ***
