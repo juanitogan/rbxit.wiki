@@ -103,26 +103,34 @@ CS1 ran well on a LAN between a Windows XP machine and a Windows 10 machine (ach
 
 CS1 v1.0 did not support internet gaming (such as Sierra Network/SIGS/[WON](https://en.wikipedia.org/wiki/World_Opponent_Network)) but SIGS support was added to v1.1.  SIGS later became WON which later became Steam (which does not support CS1) and a splinter group created [WON2](https://won2.net/) (which no one has bothered supporting CS1 on... yet).
 
-[Kali.net](http://www.kali.net/) support was also added to v1.1 (see `CSTORM\DOC\KALI.TXT`).  Kali doesn't currently list CS1 as supported (presumably because Sierra's "CyberStation" server is long gone [so feel free to host one yourself and tell us about it]).  Kali is currently all but dead... but not dead yet as far as I can tell.
+[Kali.net](http://www.kali.net/) support was also added to v1.1 (see `CSTORM\DOC\KALI.TXT`).  Kali doesn't currently list CS1 as supported (presumably because Sierra's "CyberStation" server is long gone -- so feel free to host one yourself and tell us about it 📣).  Kali is currently all but dead... but not dead yet as far as I can tell. 😱
 
 Otherwise, online gaming is limited to setting up your own VPN (which is beyond the scope of this wiki).
+
+### Custom Hercs
+
+Custom Hercs are just variations on existing chassis of the base Hercs.  Don't expect to find any new graphics here.  Sierra released 89 custom Herc files for Christmas 1996.  Save these HRC files anywhere that makes sense to you.  Load them when on the Purchase Herc screen.  Specs for these Hercs can be viewed and printed with Madaxe's HercView tool.  Create your own custom Hercs by saving configurations when on the Herc Upgrade Menu screen.  There is a guide to hacking HRC files at [Herc Base Alpha](https://web.archive.org/web/19991007062427/http://www.uncg.edu/%7Ejsrobard/CS_Hacking.htm).
+
+:small_blue_diamond: Sierra's 89 custom Hercs: [herc.zip](https://github.com/juanitogan/rbxit/releases/download/cs1.other.r1/herc.zip)
+
+:small_blue_diamond: Madaxe's HercView v1.1: [hview11.zip](https://github.com/juanitogan/rbxit/releases/download/cs1.other.r1/hview11.zip)
 
 ### Strategy Guides
 
 Sierra published a couple strategy guides with some additional story content through Computer Games magazine:
 
-* [Cybrid Incursion: The Gehenna Campaign, by Phil Thé](https://web.archive.org/web/19961019145610/http://www.cdmag.com/strategy_vault/missionforce_cyberstorm_hints/page1.html)
-* [Tips From the Top: CyberStorm multiplayer strategies and tactics, by Cindy Vanous](https://web.archive.org/web/19961019151255/http://www.cdmag.com/strategy_vault/missionforce_cyberstorm_hints_2/page1.html)
+- [Cybrid Incursion: The Gehenna Campaign, by Phil Thé](https://web.archive.org/web/19961019145610/http://www.cdmag.com/strategy_vault/missionforce_cyberstorm_hints/page1.html)
+- [Tips From the Top: CyberStorm multiplayer strategies and tactics, by Cindy Vanous](https://web.archive.org/web/19961019151255/http://www.cdmag.com/strategy_vault/missionforce_cyberstorm_hints_2/page1.html)
 
 ### Easter Eggs and Cheat Codes
 
-Wiki page: [[CyberStorm 1 - Easter eggs and cheat codes]].
+Wiki page: [[CyberStorm 1 - Easter eggs and cheat codes]]
 
 ### Outstanding Issues
 
 - The game occasionally freezes for a few seconds once in a while, depending on system.  Just wait it out.  I haven't taken any time to look into this so if you see a pattern (such as freezing on a specific event or animation) or find a solution (such as elevating the execution priority), please let us know.
 - The videos don't play with the proper palette switching on Windows 7 (except very rarely), but play great and with 24-bit color on Windows 10 (dunno about Windows 8).  The only Win7 workaround found so far is to run CyberStorm with DxWnd as explained for the older RBXIT patch (see [[CyberStorm 1 (shim patch archive)]] for details on DxWnd and CyberStorm).  DxWnd fixes this by emulating the [GDI](https://en.wikipedia.org/wiki/Graphics_Device_Interface) through [DirectX](https://en.wikipedia.org/wiki/DirectX) (what later Windows OSs do as well, more or less).  But, DxWnd is more trouble than it's worth for just fixing the videos, in my opinion, when you can instead view the AVI files alone in the `CSTORM\AVI` folder, and can also turn off the intro video under Game >> Prefs >> General >> Play intro.  Other attempts to fix the video playback by re-encoding to other formats, and testing various Windows shims, have failed (I haven't tried to encode to paletted 8-bit video yet because it hasn't been worth trying to find both a Windows encoder and a VFW decoder for those obscure formats, plus a low hope of success regardless).  If I could find a drop-in GDI-to-DirectX wrapper that works like DxWnd or Win10, I might include it.
-- (Resolved by rebuilding the help files.)  ~~The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  There is also a lot of content in-game under Single Player >> Start Career >> Easy/Normal/Hard >> Herc Command Center >> Communications.  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]  Also, try:~~
+- ___(Resolved by rebuilding the help files.)___  ~~The help program is 16-bit and will not run on modern Windows.  It is Microsoft Multimedia Viewer and the content is in an MVB file (Multimedia Viewer Book).  There are several files in the `CSTORM\DOC` folder and you can try looking online for additional help.  There is also a lot of content in-game under Single Player >> Start Career >> Easy/Normal/Hard >> Herc Command Center >> Communications.  [I have tested and plan on printing the whole thing out on XP to a PDF but I don't know if such a thing would qualify as a legal patch.]  Also, try:~~
   - [SierraGamers](http://www.sierragamers.com/aspx/m/660608)
   - [The Sierra Chest](http://sierrachest.com/index.php?a=g&fld=s&id=335)
   - [The Sierra Help Pages](http://www.sierrahelp.com/Documents/Manuals.html)
