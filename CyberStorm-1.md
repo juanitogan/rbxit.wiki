@@ -107,6 +107,13 @@ CS1 v1.0 did not support internet gaming (such as Sierra Network/SIGS/[WON](http
 
 Otherwise, online gaming is limited to setting up your own VPN (which is beyond the scope of this wiki).
 
+### Strategy Guides
+
+Sierra published a couple strategy guides with some additional story content through Computer Games magazine:
+
+* [Cybrid Incursion: The Gehenna Campaign, by Phil Thé](https://web.archive.org/web/19961019145610/http://www.cdmag.com/strategy_vault/missionforce_cyberstorm_hints/page1.html)
+* [Tips From the Top: CyberStorm multiplayer strategies and tactics, by Cindy Vanous](https://web.archive.org/web/19961019151255/http://www.cdmag.com/strategy_vault/missionforce_cyberstorm_hints_2/page1.html)
+
 ### Easter Eggs and Cheat Codes
 
 Wiki page: [[CyberStorm 1 - Easter eggs and cheat codes]].
