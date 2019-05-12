@@ -55,7 +55,7 @@
     - (The English 1.1 DLL can be used with both English _CyberStorm_ 1.1 and 1.0, and this patch produces the English 1.1 DLL regardless.)
 - :heavy_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
   - Expect to answer "Yes" to the [UAC](https://en.wikipedia.org/wiki/User_Account_Control "User Account Control") message box asking permission to run part of the patch (this was not seen on the YouTube video because I was running _Explorer++_ as an admin; oops).
-  - If you could not (or chose not to) answer "Yes" the the UAC prompt due to lack of admin rights, then the automatic method for setting 256-color mode was not installed and you will need to set this yourself.  (This also included the shim for the low-disk-space check, but that error message in game can be ignored on modern systems and a manual workaround to it is not available.)  Anyhow, open up the `CSTORM.EXE` properties and set the compatibility mode to:
+  - If you could not (or chose not to) answer "Yes" to the UAC prompt due to lack of admin rights, then the automatic method for setting 256-color mode was not installed and you will need to set this yourself.  (This also included the shim for the low-disk-space check, but that error message in game can be ignored on modern systems and a manual workaround to it is not available.)  Anyhow, open up the `CSTORM.EXE` properties and set the compatibility mode to:
     - [x] Run in 256 colors -- (or the equivalent setting for your OS)
 - :small_blue_diamond: _Very optional._  After making sure the patch is working, set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
@@ -67,8 +67,9 @@
     - [ ] Game always fills entire screen
       - [x] _Use extra screen real-estate for battle terrain_
     - Be sure to maximize the window (or otherwise set your window size) before launching a mission.
-- :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 when filling the entire screen (the size of a lower-res wide-screen monitor). :-1:  Yet, it _can_ do 136**0**&nbsp;x&nbsp;768... which is a wide-screen alternative supported by many GPUs.  (The horizontal resolution must be a multiple of 4.)
-    - To automatically work around the 1366x768 caveat, [[see this|Display resolution shortcuts]].  (The latest RBXIT patches include `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and/or modify, and which may not always work as expected.)
+- :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 :-1: when filling the entire screen (the size of a medium-res wide-screen monitor).  The horizontal resolution must be a multiple of 4.  Thus, it _can_ do <u>136**0**</u>&nbsp;x&nbsp;768 :+1:... which is a near-wide-screen alternative supported by many GPUs.
+    - To automatically work around the 1366x768 caveat, [[see this|Display resolution shortcuts]].  (The latest RBXIT patch includes `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and modify, and which may not always work as expected.  Expect to at least edit the resolution you want to return to after the game exits.)
+    - :mega: In my opinion, 1360&nbsp;x&nbsp;768 offers the best balance between map space and readability on 16:9 monitors.  In 1996, the intended max resolution was 1024&nbsp;x&nbsp;768.
 
 ### Sierra Updates
 
