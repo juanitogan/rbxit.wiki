@@ -2,17 +2,17 @@
 
 ### Game Install
 
-- :white_check_mark: Copy the `Storm` folder from the CD to your hard drive.
+- :heavy_check_mark: Copy the `Storm` folder from the CD to your hard drive.
   - :warning: Don't create a path with a space in it or else the AVI videos will not play.
     - For example, this is my path: `C:\Games\Sierra\Storm`
-- :white_check_mark: Download and run one of the v1.01 patchers (Sierra's or mine) from your `Storm` folder.  This patch fixes the fast-animation/fast-game-play issues -- that herc is supposed to be hovering and not vibrating!
+- :heavy_check_mark: Download and run one of the v1.01 patchers (Sierra's or mine) from your `Storm` folder.  This patch fixes the fast-animation/fast-game-play issues -- that herc is supposed to be hovering and not vibrating!
 - :information_source: No compatibility settings needed on `Storm.exe` (as tested on Windows 7 and 10).
 
 ### Sierra Updates
 
 :x: v1.0 to v1.01 (16-bit program for Windows XP and earlier): [The Sierra Help Pages - Cyberstorm Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/CyberstormSeriesUpdates.html)
 
-:white_check_mark: v1.0 to v1.01 (my own 32-bit version of Sierra's patch): [CyberStorm2-101-Patch.exe](https://github.com/juanitogan/rbxit/releases/download/cs2.patch.r1/CyberStorm2-101-Patch.exe)
+:heavy_check_mark: v1.0 to v1.01 (my own 32-bit version of Sierra's patch): [CyberStorm2-101-Patch.exe](https://github.com/juanitogan/rbxit/releases/download/cs2.patch.r1/CyberStorm2-101-Patch.exe)
 
 ### RBXIT Win7 Patches
 
