@@ -14,7 +14,7 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
     - :de: ?
     - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=843
 - :warning: Do not run the installer on the CD.
-- :white_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
+- :heavy_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
   - :warning: Don't create a path with a space in it or else the MIDI music will not play (among other issues).
     - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
 - :large_blue_diamond: _Optional._  Download and run Sierra's v1.1 update ([[below|3D Ultra MiniGolf Series#sierra-updates]]) from any folder.
@@ -27,7 +27,7 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
         - [x] DirectPlay
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `MINIGOLF.EXE` to:
   - [x] Run in 640 x 480 screen resolution
-- :white_check_mark: Download and run the RBXIT Win7 Patch ([[below|3D Ultra MiniGolf Series#rbxit-win7-patches]]) from your `MINIGOLF` folder.
+- :heavy_check_mark: Download and run the RBXIT Win7 Patch ([[below|3D Ultra MiniGolf Series#rbxit-win7-patches]]) from your `MINIGOLF` folder.
 
 ### Sierra Updates
 
@@ -37,11 +37,11 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v1.0 and v1.1, **English**: [3DUltraMiniGolf-English-10-11-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r4/3DUltraMiniGolf-English-10-11-Win7fix.r4.exe) :us:
+:heavy_check_mark: v1.0 and v1.1, **English**: [3DUltraMiniGolf-English-10-11-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r4/3DUltraMiniGolf-English-10-11-Win7fix.r4.exe) :us:
 
-:white_check_mark: v1.0 and v1.1, **German**: [3DUltraMiniGolf-German-10-11-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r4/3DUltraMiniGolf-German-10-11-Win7fix.r4.exe) :de:
+:heavy_check_mark: v1.0 and v1.1, **German**: [3DUltraMiniGolf-German-10-11-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.patch.r4/3DUltraMiniGolf-German-10-11-Win7fix.r4.exe) :de:
 
-:white_check_mark: v1.0 only! **French**: [3DUltraMiniGolf-French-10-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.f.patch.r4/3DUltraMiniGolf-French-10-Win7fix.r4.exe) :fr:
+:heavy_check_mark: v1.0 only! **French**: [3DUltraMiniGolf-French-10-Win7fix.r4.exe](https://github.com/juanitogan/rbxit/releases/download/3dumg.f.patch.r4/3DUltraMiniGolf-French-10-Win7fix.r4.exe) :fr:
 
 ### Outstanding Issues
 
@@ -71,7 +71,7 @@ a.k.a. _Family Fun Minigolf Fantasy_
     - :de: ?
     - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=1958
 - :warning: Do not run the installer on the CD.
-- :white_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
+- :heavy_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
   - :warning: Don't create long paths or folder names (23 chars appears to be the max folder name length) or nearly all of the graphics will display as black.
     - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
   - :warning: European English and French copies include too many files in too many places when you copy the `Minigolf` folder from the CD.  Therefor, delete the following files from your `Minigolf` folder after copying:
@@ -88,15 +88,15 @@ a.k.a. _Family Fun Minigolf Fantasy_
       - [x] DirectPlay
 - :large_blue_diamond: _Optional._  Set the compatibility mode for `minigolf.exe` to:
   - [x] Run in 640 x 480 screen resolution
-- :white_check_mark: Download and run the RBXIT Win7 Patch (below) from your `MiniGolf` folder.
+- :heavy_check_mark: Download and run the RBXIT Win7 Patch (below) from your `MiniGolf` folder.
 
 ### RBXIT Win7 Patches
 
-:white_check_mark: v2.0, **English (USA & Europe)**: [3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe) :us: + :uk:
+:heavy_check_mark: v2.0, **English (USA & Europe)**: [3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe) :us: + :uk:
 
-:white_check_mark: v2.0, **German**: [3DUltraMiniGolfDeluxe-German-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-German-20-Win7fix.r5.exe) :de:
+:heavy_check_mark: v2.0, **German**: [3DUltraMiniGolfDeluxe-German-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-German-20-Win7fix.r5.exe) :de:
 
-:white_check_mark: v2.0, **French**: [3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.f.patch.r5/3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe) :fr:
+:heavy_check_mark: v2.0, **French**: [3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.f.patch.r5/3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe) :fr:
 
 ### Outstanding Issues
 
@@ -120,8 +120,8 @@ a.k.a. _Family Fun Minigolf Fantasy_
 
 ### Install Game
 
-- :white_check_mark: We have the whole thing here already unpacked (not easy to do) and patched:
+- :heavy_check_mark: We have the whole thing here already unpacked (not easy to do) and patched:
     - :point_right: [3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-complete-Win7fixed.zip)
-- :white_check_mark: Unzip it on your hard drive and play.
+- :heavy_check_mark: Unzip it on your hard drive and play.
 
 :small_blue_diamond: We have the original installer here if you really really want it: [3DUltraMiniGolfDeluxeDemo-original-installer.zip](https://github.com/juanitogan/rbxit/releases/download/1.0.0.3d-ultra-minigolf-deluxe-demo.0/3DUltraMiniGolfDeluxeDemo-original-installer.zip)
