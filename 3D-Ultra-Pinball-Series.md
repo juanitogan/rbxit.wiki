@@ -3,7 +3,7 @@
 ### Game Install
 
 - :warning: Do not run the installer on the CD.
-- :white_check_mark: Copy the `UPINBALL` folder from the CD to your hard drive.
+- :heavy_check_mark: Copy the `UPINBALL` folder from the CD to your hard drive.
 - :large_blue_diamond: _Optional._  If you want to see the intro and finale videos (instead of just hear them) you have a few options:
   - _(Easiest)_ Set the compatibility mode for `PINBALL.EXE` to:
     - [x] Run this program in compatibility mode for: `Windows 98` (or earlier)
@@ -37,7 +37,7 @@ _(none needed)_ :+1:
 ### Game Install
 
 - :warning: Do not run the installer on the CD.
-- :white_check_mark: There are two options for installing for play without the CD:
+- :heavy_check_mark: There are two options for installing for play without the CD:
   - **1.** (_Favorite_) Copy the `UPBALL2` folder from the CD to your hard drive.
     - Then, copy the `ENGLISH\HELP` folder from the CD to the `UPBALL2` folder on your hard drive so that you now have a `UPBALL2\HELP` folder (it does not need to be under an `ENGLISH` folder).
   - **2.** (_Not my favorite_) Download and run this 3rd-party installer from any folder (Windows XP and later):
@@ -86,7 +86,7 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: There are two options for installing for play without the CD:
+- :heavy_check_mark: There are two options for installing for play without the CD:
   - **1.** Copy the `UPBALL3` folder from the CD to your hard drive.
     - Crazy simple, huh?
   - **2.** Run Sierra's installer on the CD:
@@ -138,7 +138,7 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: There are two options for installing for play without the CD:
+- :heavy_check_mark: There are two options for installing for play without the CD:
   - **1.** Copy the `NASCAR Pinball` folder from the CD to your hard drive.
   - **2.** Run Sierra's installer on the CD:
     - Run `Autorun.exe`.  Some hints:
@@ -201,7 +201,7 @@ _(none needed)_ :+1:
 
 ### Game Install
 
-- :white_check_mark: Presented are two options for installing and both require the CD (or CD ISO) to play:
+- :heavy_check_mark: Presented are two options for installing and both require the CD (or CD ISO) to play:
   - **1.** Copy the `Thrillride` folder from the CD to your hard drive.
     - You can delete the `*.avi` and `*.mov` files from `Thrillride\data` if you want.  The game looks for these files on the CD and will not check your hard drive.
   - **2.** Run Sierra's installer on the CD:
@@ -238,7 +238,7 @@ _(none needed)_ :+1:
 
 ### Sierra Updates
 
-:white_check_mark: v1.0 to v1.0.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
+:heavy_check_mark: v1.0 to v1.0.1: [The Sierra Help Pages - 3-D Ultra Series Updates](http://sierrahelp.com/Patches-Updates/Patches-Updates-Games/3-DUltraSeriesUpdates.html)
 
 ### RBXIT Win7 Patches
 
