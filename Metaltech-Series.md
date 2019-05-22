@@ -4,22 +4,22 @@
 
 You ready for this?...  Really??
 
-- :white_check_mark: Download a **free copy** of the game from Hi-Rez Studios, the current property owners of the TRIBES universe. :+1:
+- :heavy_check_mark: Download a **free copy** of the game from Hi-Rez Studios, the current property owners of the TRIBES universe. :+1:
   - 7-ish free TRIBES games here: www.tribesuniverse.com
   - Don't forget the quick reference card and/or manual at one of these locations:
     - [SierraGamers](http://www.sierragamers.com/aspx/Blob2/BlobPage.aspx?msgid=660487)
     - [The Sierra Chest](http://sierrachest.com/index.php?a=g&id=220)
     - [The Sierra Help Pages](http://www.sierrahelp.com/Games/MetalTech/EarthSiege2Help.html)
-- :white_check_mark: Mount the ISO image (or put the CD in the drive if you have a CD).
+- :heavy_check_mark: Mount the ISO image (or put the CD in the drive if you have a CD).
 - :warning: Do not run the installer on the CD.
-- :white_check_mark: On your hard drive, create the folder where you want to install the game.
+- :heavy_check_mark: On your hard drive, create the folder where you want to install the game.
   - For example, this is the folder I created: `C:\Games\Sierra\ES2`
-- :white_check_mark: Download and unzip the RBXIT Win7 Tools ([[below|Metaltech Series#rbxit-win7-tools]]) to the game folder you just created (`ES2`).
-- :white_check_mark: Run the `CopyFromCDToHere.bat` batch command file from the command line or by clicking on it.
+- :heavy_check_mark: Download and unzip the RBXIT Win7 Tools ([[below|Metaltech Series#rbxit-win7-tools]]) to the game folder you just created (`ES2`).
+- :heavy_check_mark: Run the `CopyFromCDToHere.bat` batch command file from the command line or by clicking on it.
   - When prompted, enter the letter of your drive with the game CD or the mounted ISO.
   - As the name of the file implies, this will then copy all the needed game files from your CD into the current folder.  It will also create a couple of needed configuration files in the `DATA` folder.
 - :large_blue_diamond: _Optional._  If you want to change the language the help system loads, edit `DATA\language.cfg` and change the `E` (for English) to an `F` or `G` (for French or German).
-- :white_check_mark: Run the `ES-Compatibility-Set.bat` batch command file from the command line or by clicking on it.
+- :heavy_check_mark: Run the `ES-Compatibility-Set.bat` batch command file from the command line or by clicking on it.
   - This sets the following compatibility settings in the Windows Registry for `ES.EXE`, `VSHELL.EXE`, and `DBSIM.EXE`:
     - `EmulateJoystick` - only required for joystick use
     - `GlobalMemoryStatusLie` - various systems show a memory error at various times
@@ -52,7 +52,7 @@ _(There are no official Sierra updates for EarthSiege 2.)_
 
 ### RBXIT Win7 Tools
 
-:white_check_mark: Installation and Compatibility Tools: [EarthSiege2-Tools.zip](https://github.com/juanitogan/rbxit/releases/download/es2.tools.r1/EarthSiege2-Tools.zip)
+:heavy_check_mark: Installation and Compatibility Tools: [EarthSiege2-Tools.zip](https://github.com/juanitogan/rbxit/releases/download/es2.tools.r1/EarthSiege2-Tools.zip)
 - I suppose I did all this work of providing an alternative to the below tools because I wanted to make something simpler, lower level, more future proof, more transparent, and more flexible with changes to the compatibility settings.  Was it worth all the research I have here?  I have no idea. ... It turns out, the tools below don't work for me on Windows 10.  So, there you go -- maybe not wasted effort after all. :grin:
 
 ### RBXIT Win7 Patches
