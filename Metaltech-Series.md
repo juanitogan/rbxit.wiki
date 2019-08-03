@@ -4,8 +4,12 @@
 
 You ready for this?...  Really??
 
-- :heavy_check_mark: Download a **free copy** of the game from Hi-Rez Studios, the current property owners of the TRIBES universe. :+1:
-  - 7-ish free TRIBES games here: www.tribesuniverse.com
+- :heavy_check_mark: Download a **free legal copy** of the game from Hi-Rez Studios, the current property owners of the Tribes Universe. :+1:
+  - 7 free Tribes games here: ~www.tribesuniverse.com~
+    - Now archived here: [web.archive.org](https://web.archive.org/web/20190721091845/https://www.tribesuniverse.com/)
+    - Downloads are still live from Hi-Rez (last checked on 03 August 2019) and all but _Tribes: Vengeance_ appear to be downloadable from archive.org as well.
+      - _Tribes 2_ patch is still on Hi-Rez's Google Drive: [drive.google.com](https://drive.google.com/file/d/0B_nHyoAf-wZ9YThmNUFrd3ZGTkE/view)
+    - The 8th game, _Tribes: Ascend_, is now "Free to Play" on Steam (unlisted): [store.steampowered.com](https://store.steampowered.com/app/17080/Tribes_Ascend/)
   - Don't forget the quick reference card and/or manual at one of these locations:
     - [SierraGamers](http://www.sierragamers.com/aspx/Blob2/BlobPage.aspx?msgid=660487)
     - [The Sierra Chest](http://sierrachest.com/index.php?a=g&id=220)
@@ -15,7 +19,7 @@ You ready for this?...  Really??
 - :heavy_check_mark: On your hard drive, create the folder where you want to install the game.
   - For example, this is the folder I created: `C:\Games\Sierra\ES2`
 - :heavy_check_mark: Download and unzip the RBXIT Win7 Tools ([[below|Metaltech Series#rbxit-win7-tools]]) to the game folder you just created (`ES2`).
-- :heavy_check_mark: Run the `CopyFromCDToHere.bat` batch command file from the command line or by clicking on it.
+- :heavy_check_mark: Run the `CopyFromCDToHere.bat` batch command file from the command line or by clicking on it (if clicking, DO NOT choose to run as admin, as this will set the current folder to `\Windows\System32` which is probably not where you want to copy to).
   - When prompted, enter the letter of your drive with the game CD or the mounted ISO.
   - As the name of the file implies, this will then copy all the needed game files from your CD into the current folder.  It will also create a couple of needed configuration files in the `DATA` folder.
 - :large_blue_diamond: _Optional._  If you want to change the language the help system loads, edit `DATA\language.cfg` and change the `E` (for English) to an `F` or `G` (for French or German).
