@@ -72,7 +72,7 @@ You ready for this?...  Really??
       - RotationY (right stick Y) to Z
     - Map the left stick, the POV, and 8 buttons straight through (which is a bunch of boring busy work).
     - Finally, in Windows' Game Controllers tool ([Win Key] + "game controllers") use the Advanced button to set your preferred controller to vJoy Device.
-    - 📣 Don't forget to reset your preferred controller and/or disable vJoy after playing your retro game (unless you want to play every game with vJoy as your primary controller).  (TODO: maybe share my batch file that automates this; vJoyConfig must be run as Admin.)
+    - 📣 Don't forget to reset your preferred controller and/or disable vJoy after playing your retro game (unless you want to play every game with vJoy as your primary controller).  (TODO: maybe share my batch file that automates this; vJoyConfig must be run as Admin, which means this is not for everybody; so, maybe not.)
   - There is also a `KEYJOY.CFG` file to mess with in the `DATA` folder but it appears that it's only purpose is to reverse the direction of controls if you prefer to reverse the type of steering.  Note that the game also writes a copy of this file to the `TAPES` folder (for whatever reason; I haven't looked into it yet).
   - For keyboard issues with the Razor, see the note in Outstanding Issues below.
 
