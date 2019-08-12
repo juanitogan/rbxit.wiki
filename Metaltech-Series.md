@@ -40,11 +40,11 @@ You ready for this?...  Really??
   - If you are having trouble with other video, [consider this MS KB article](https://support.microsoft.com/en-us/kb/142731), or simply enable MS RLE, MS Video 1, Autodesc RLE, and Cinepak in _ffdshow_ as well.
   - Another way to see the video is to play with the compatibility settings such as "Run this program in compatibility mode for Windows XP...."  Doing that, however, usually jacks with other things worse -- especially the game play.  If you can find Nirvana here, I would love to hear about it... maybe.  (The demo also runs better in some of these modes, but that's another story.)
 - :large_blue_diamond: _Optional._  If the help program does not load (and it likely will not on Window Vi and later) try using one of the `WinHlp32.exe` installers from Microsoft.  Attempting to open the help system in-game should take you to the appropriate MS page but, if it does not, [look here](https://support.microsoft.com/en-us/kb/917607).  Currently, `WinHelp32.exe` installers are available for Windows Vista through Windows 8.1.  Windows 10 appears out of luck so far.
-- :small_blue_diamond: _Very optional._  The `SOUND.CFG` file has a setting for Multimedia (MME) versus DirectSound.  It claims MME is faster but DirectSound is more responsive.  I can't tell a difference on a modern system.  :eight_spoked_asterisk: Note, however, that if you wan't to play your own background music, you must leave this at MME.  (I also doubled the buffers to 10 just to be extra sure no sounds were cut from play.)  The DirectSound option blocks all other audio sources from play.
-- :large_blue_diamond: _Optional._  The default joystick setup favors flight sticks.  If you are using a dual-analog gamepad (such as a DualShock-style or Xbox controller) you will likely want to hit **F12** in the game to show the Preference menu (ignore the wacky pirouetting herc, showoff!) and click Controls to change things.  Note that your setup options are limited and you won't find a great setup without a programmable controller.
+- :small_blue_diamond: _Very optional._  The `SOUND.CFG` file has a setting for Multimedia (MME) versus DirectSound.  It claims MME is faster but DirectSound is more responsive.  I can't tell a difference on a modern system.  :musical_note: Note, however, that if you wan't to play your own background music, you must leave this at MME.  (I also doubled the buffers to 10 just to be extra sure no sounds were cut from play.)  The DirectSound option blocks all other audio sources from play.
+- :large_blue_diamond: _Optional._  The default joystick setup favors flight sticks.  **Without one, you will probably be happiest on just the keyboard.**  But, if you must... if you are using a dual-analog gamepad (such as a DualShock-style or Xbox controller) you will likely want to hit **F12** in the game to show the Preference menu (ignore the wacky pirouetting herc, showoff!) and click Controls to change things.  Note that your setup options are limited and you won't find a great setup without a programmable controller.
   - This is the best I have found for the land hercs (not flying hercs):
 
-    | HERC     | default flightstick | suggested dual-stick |
+    | HERC     | default flightstick | suggested dual-analog |
     |:--------:|:-----------------|:-----------------|
     | JOYSTICK | MOVEMENT         | MOVEMENT         |
     | THROTTLE | NO THROTTLE      | TURRET ELEVATION |
@@ -53,14 +53,14 @@ You ready for this?...  Really??
 
   - For the Razor (the flying herc), you may prefer the default or, maybe, this:
 
-    | RAZOR    | default flightstick | alternate dual-stick |
+    | RAZOR    | default flightstick | alternate dual-analog |
     |:--------:|:-----------------|:-----------------|
     | JOYSTICK | PITCH / ROLL     | PITCH / ROLL     |
     | THROTTLE | NO THROTTLE      | THROTTLE         |
     | RUDDER   | YAW              | YAW              |
     | HAT      | THROTTLE / YAW   | VIEWS            |
 
-  - If you have an XInput controller (such as an Xbox controller) you will likely want to find a tool to remap THROTTLE and RUDDER.  Again, a programmable controller would be easiest for this but, if your controller does not come with remapping software, I have tested [UCR](https://github.com/Snoothy/UCR) with [vJoy](http://vjoystick.sourceforge.net/site/index.php) and it works well.  UCR with vJoy is a bit of a pain to setup and manage, so here are some hints:
+  - **For crazy and advanced users only:** If you have a dual-analog gamepad (such as an Xbox controller) you will likely want to find a tool to remap THROTTLE and RUDDER.  Again, a programmable controller would be easiest for this but, if your controller does not come with remapping software, I have tested [UCR](https://github.com/Snoothy/UCR) with [vJoy](http://vjoystick.sourceforge.net/site/index.php) and it works well.  UCR with vJoy is a bit of a pain to setup and manage, so here are some hints:
     - Before setting up UCR, download and setup vJoy with a device that has:
       - Axes: X, Y, Z, Rz (any R will do but Rz seems to be most popular)
       - Buttons: 8
