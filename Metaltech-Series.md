@@ -41,14 +41,40 @@ You ready for this?...  Really??
   - Another way to see the video is to play with the compatibility settings such as "Run this program in compatibility mode for Windows XP...."  Doing that, however, usually jacks with other things worse -- especially the game play.  If you can find Nirvana here, I would love to hear about it... maybe.  (The demo also runs better in some of these modes, but that's another story.)
 - :large_blue_diamond: _Optional._  If the help program does not load (and it likely will not on Window Vi and later) try using one of the `WinHlp32.exe` installers from Microsoft.  Attempting to open the help system in-game should take you to the appropriate MS page but, if it does not, [look here](https://support.microsoft.com/en-us/kb/917607).  Currently, `WinHelp32.exe` installers are available for Windows Vista through Windows 8.1.  Windows 10 appears out of luck so far.
 - :small_blue_diamond: _Very optional._  The `SOUND.CFG` file has a setting for Multimedia (MME) versus DirectSound.  It claims MME is faster but DirectSound is more responsive.  I can't tell a difference on a modern system.  :eight_spoked_asterisk: Note, however, that if you wan't to play your own background music, you must leave this at MME.  (I also doubled the buffers to 10 just to be extra sure no sounds were cut from play.)  The DirectSound option blocks all other audio sources from play.
-- :large_blue_diamond: _Optional._  The default joystick setup favors flight sticks.  If you are using a dual-analog gamepad (such as a PS2-style controller) you will likely want to hit **F12** in the game to show the Preference menu (ignore the wacky pirouetting herc, showoff!), click Controls, and set the joystick as follows (for a land herc, not a flying herc):
-  - :black_small_square: JOYSTICK: MOVEMENT
-  - :black_small_square: THROTTLE: TURRET ELEVATION
-  - :black_small_square: RUDDER: TURRET ROTATION
-  - :black_small_square: HAT: VIEWS
-  - If you have an XInput controller (such as an Xbox 360 controller) you will likely want to find a tool to swap THROTTLE with RUDDER.  I have no suggestions on such a tool yet.
-  - No comment on flying herc settings.
-  - There is also a `KEYJOY.CFG` file to mess with in the `DATA` folder... but considering the game writes a copy of it to the `TAPES` folder as well... um... good luck with that.
+- :large_blue_diamond: _Optional._  The default joystick setup favors flight sticks.  If you are using a dual-analog gamepad (such as a DualShock-style or Xbox controller) you will likely want to hit **F12** in the game to show the Preference menu (ignore the wacky pirouetting herc, showoff!) and click Controls to change things.  Note that your setup options are limited and you won't find a great setup without a programmable controller.
+  - This is the best I have found for the land hercs (not flying hercs):
+
+    | HERC     | default flightstick | suggested dual-stick |
+    |:--------:|:-----------------|:-----------------|
+    | JOYSTICK | MOVEMENT         | MOVEMENT         |
+    | THROTTLE | NO THROTTLE      | TURRET ELEVATION |
+    | RUDDER   | TURRET ROTATION  | TURRET ROTATION  |
+    | HAT      | TURRET           | VIEWS            |
+
+  - For the Razor (the flying herc), you may prefer the default or, maybe, this:
+
+    | RAZOR    | default flightstick | alternate dual-stick |
+    |:--------:|:-----------------|:-----------------|
+    | JOYSTICK | PITCH / ROLL     | PITCH / ROLL     |
+    | THROTTLE | NO THROTTLE      | THROTTLE         |
+    | RUDDER   | YAW              | YAW              |
+    | HAT      | THROTTLE / YAW   | VIEWS            |
+
+  - If you have an XInput controller (such as an Xbox controller) you will likely want to find a tool to remap THROTTLE and RUDDER.  Again, a programmable controller would be easiest for this but, if your controller does not come with remapping software, I have tested [UCR](https://github.com/Snoothy/UCR) with [vJoy](http://vjoystick.sourceforge.net/site/index.php) and it works well.  UCR with vJoy is a bit of a pain to setup and manage, so here are some hints:
+    - Before setting up UCR, download and setup vJoy with a device that has:
+      - Axes: X, Y, Z, Rz (any R will do but Rz seems to be most popular)
+      - Buttons: 8
+      - POV: 1 Continuous (currently, UCR can't find a 4-dir POV)
+    - In UCR, add a profile (call it "Flightstick Emulator" or "ES2" or whatever).
+    - I suggest ignoring the XInput/Xbox options if you can.  Instead, I chose the DirectInput version of my Xbox controller for the input device and vJoy Stick 1 (that I just created with vJoy) for the output.
+    - In the profile, map 2 Axes to 2 Axes like so:
+      - RotationX (right stick X) to Rz
+      - RotationY (right stick Y) to Z
+    - Map the left stick, the POV, and 8 buttons straight through (which is a bunch of boring busy work).
+    - Finally, in Windows' Game Controllers tool ([Win Key] + "game controllers") use the Advanced button to set your preferred controller to vJoy Device.
+    - 📣 Don't forget to reset your preferred controller and/or disable vJoy after playing your retro game (unless you want to play every game with vJoy as your primary controller).  (TODO: maybe share my batch file that automates this; vJoyConfig must be run as Admin.)
+  - There is also a `KEYJOY.CFG` file to mess with in the `DATA` folder but it appears that it's only purpose is to reverse the direction of controls if you prefer to reverse the type of steering.  Note that the game also writes a copy of this file to the `TAPES` folder (for whatever reason; I haven't looked into it yet).
+  - For keyboard issues with the Razor, see the note in Outstanding Issues below.
 
 ### Sierra Updates
 
@@ -86,14 +112,17 @@ Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the audio 
     - `SourceDir=D:\`
   - Otherwise, see this guide for more ideas on ripping and what to do next:
     - [[Playing background music tracks from Enhanced CDs]]
+    - Also, [see this discussion for my AHK script for ES2](https://github.com/juanitogan/rbxit/issues/12#issuecomment-379871804).
     - Also, see the note on `SOUND.CFG` above under Game Install.
 
 ### Outstanding Issues
 
+- The game can crash in Luna Mission 4 with this message: `Assert: Line 69 in "objlist.cpp": ObjList: drawTable full`.  This appears to happen when you blow up too much stuff in that level.  Thus, the best workaround appears to be to save before the level, have your fun in the level until it crashes, then go back and just fly through all the way points without blowing anything up.  More on this is in [Issue #19](https://github.com/juanitogan/rbxit/issues/19).
 - You can crash the game menu (`VSHELL.EXE`) every time by starting a new game, go to Mission, wait or click through the videos, then keep moving the mouse around while the "Alpha Sector" splash screen is trying load.  This goes back to at least Windows XP and I suspect it goes back all the way.  There is probably and old Windows programmer out there that knows exactly what this means but the odds are astronomical that they'll ever read this.  Patient: "It hurts when I do this."  Doctor: "Then don't do that."
+- Running the game with a joystick plugged in seems to kill the keyboard-only setup for the Razor.  To get the default keyboard setup back replace the `DATA\PREFS.CFG` file with the original from the CD.  Alternatively, you can just delete it and the game will recreate it, except with all features turned off, which you will want to turn back on.
 - The demo feature is broken... as are the other "tape" playback features (if they exists, don't know, haven't tried).  If you're lucky, you might get through a demo without crashing `DBSIM.EXE`.  Playing with the compatibility settings can bring some stability and normal play speed here... but at the cost of bringing jerkiness to the game play.  Which would you rather have?  Perhaps someday I'll dig into ACT and DxWnd and find ES2's world peace settings... but I've go so many other things to fix first.
 - Similar to the clock problems with demo, other automated cameras and/or movement run too fast, such as when you hit F12 to open the Preferences menu in game and the camera around your herc spins way too fast.
-- No help system under Windows 10 (as addressed under Game Install above).
+- No help system under Windows 10 (as addressed under Game Install above)... until I get around to recompiling the help file.
 
 ### Extraordinarily Useless Information
 
