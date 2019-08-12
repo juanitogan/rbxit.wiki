@@ -34,7 +34,9 @@
       - The larger "ISO" copy found here is supported.  The smaller "RIP" copy is not (it is a cracked version) and I don't want to hear about the patch not working on it.  The "ISO" is really a CloneCD image of a Europe copy and includes the audio tracks from the Enhanced CD.  Among the many tools that can work with CloneCD images, [Virtual CloneDrive](https://www.elby.ch/products/vcd.html) would be the de facto one for reading it.
     - http://www.theisozone.com/downloads/pc/windows-games/missionforce-cyberstorm/
       - This is a BIN+CUE image of a US copy and appears to include the audio tracks from the Enhanced CD.
+
 - :warning: Do not run the installer on the CD.
+
 - :heavy_check_mark: Copy the `CSTORM` folder from the CD to your hard drive.
   - With all older games like this, do not copy to a Windows-controlled folder such as `Program Files`, copy to a DOS-like path instead such as `C:\Games` (short folder names, no spaces).
   - :fr: For the French language version (found on Europe copies only), also copy the following files from the `FRENCH` folder to the `CSTORM` folder on your hard drive (overwriting the English version of these files):
@@ -45,20 +47,25 @@
     - `CSTORM.EXE`
     - `CWARSDLL.DLL`
     - `CYBDATA1.RBX`
+
 - :large_blue_diamond: _Optional._ :+1:  If you want to play networked games, copy the DirectPlay DLLs to the 32-bit system folder for your system (if there are not copies there already).  From your CD's `DIRECTX` folder copy `DPLAY.DLL, DPSERIAL.DLL, DPWSOCK.DLL` to:
   - 32-bit Windows: `\Windows\System32\` (System32 = 32-bit files)
   - 64-bit Windows: `\Windows\SysWOW64\` (System32 = 64-bit files, SysWOW64 = 32-bit files)
   - Not yet sure if you also need to turn on Windows Features >> Legacy Components >> DirectPlay (as that seems to install the `dp*x.dll` files which don't work for this game).  Doubtful.
+
 - :large_blue_diamond: _Optional._  Download and run Sierra's CSTORM11 update ([[below|CyberStorm 1#sierra-updates]]) from any folder.
   - Optional, because some players don't like the single-player strategy balance tweaks in this update, even though it comes with other features as well.
   - If upgrading to v1.1, you must do so before installing the RBXIT Win7 Patch because they both modify `CWARSDLL.DLL`.
     - (The English 1.1 DLL can be used with both English _CyberStorm_ 1.1 and 1.0, and this patch produces the English 1.1 DLL regardless.)
+
 - :heavy_check_mark: Download and run the RBXIT Win7 Patch ([[below|CyberStorm 1#rbxit-win7-patches]]) from your `CSTORM` folder.
   - Expect to answer "Yes" to the [UAC](https://en.wikipedia.org/wiki/User_Account_Control "User Account Control") message box asking permission to run part of the patch (this was not seen on the YouTube video because I was running _Explorer++_ as an admin; oops).
   - If you could not (or chose not to) answer "Yes" to the UAC prompt due to lack of admin rights, then the automatic method for setting 256-color mode was not installed and you will need to set this yourself.  (This also included the shim for the low-disk-space check, but that error message in game can be ignored on modern systems and a manual workaround to it is not available.)  Anyhow, open up the `CSTORM.EXE` properties and set the compatibility mode to:
     - [x] Run in 256 colors -- (or the equivalent setting for your OS)
+
 - :small_blue_diamond: _Very optional._  After making sure the patch is working, set the compatibility mode for `CSTORM.EXE` to:
   - [x] Run in 640 x 480 screen resolution
+
 - :information_source: But, why run in 640&nbsp;x&nbsp;480 when _CyberStorm_ can take advantage of most larger screen sizes to draw the in-game play field larger?  Even full 1080p at 1920&nbsp;x&nbsp;1080! :+1:  To take advantage of larger screens, set the in-game preferences (Game >> Prefs >> Windows) to one of these two setups (requires game restart):
   - For full-screen mode (recommended), make these settings:
     - [x] Game always fills entire screen
@@ -67,6 +74,7 @@
     - [ ] Game always fills entire screen
       - [x] _Use extra screen real-estate for battle terrain_
     - Be sure to maximize the window (or otherwise set your window size) before launching a mission.
+
 - :warning: **NOTE:** The game can't handle 1366&nbsp;x&nbsp;768 :-1: when filling the entire screen (the size of a medium-res wide-screen monitor).  The horizontal resolution must be a multiple of 4.  Thus, it _can_ do <u>136**0**</u>&nbsp;x&nbsp;768 :+1:... which is a near-wide-screen alternative supported by many GPUs.
     - To automatically work around the 1366x768 caveat, [[see this|Display resolution shortcuts]].  (The latest RBXIT patch includes `SetRes.ps1` and `CSTORM-1360x768.bat` for your convenience to use and modify, and which may not always work as expected.  Expect to at least edit the resolution you want to return to after the game exits.)
     - :mega: In my opinion, 1360&nbsp;x&nbsp;768 offers the best balance between map space and readability on 16:9 monitors.  In 1996, the intended max resolution was 1024&nbsp;x&nbsp;768.
