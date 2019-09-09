@@ -26,8 +26,9 @@
 
 ### Game Install
 
-- :information_source: Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies:
-  - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
+- :information_source: Finding a copy of the game:
+  - [GOG.com](https://www.gog.com/game/missionforce_cyberstorm) re-released the game in the summer of 2019.  Theirs is the only place to get a legal copy of the game if you cannot find an old CD.  **:warning: Note, however, that the RBXIT patch here will not repatch GOG's patched copies.**  If you don't like how GOG's patch runs (and I can see why), get GOG to fix GOG's patch.  I don't want to get in the middle of trying to make unhappy GOG customers happy.
+  - Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies.  The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
     - https://archive.org/details/missionforce-cyberstorm
       - At last check, this was an ISO of a Europe copy (note that ISOs include the data track only and have no multi-mode audio tracks).  The English version is the same on both the US and Europe copies.
     - https://www.myabandonware.com/game/missionforce-cyberstorm-a2q
