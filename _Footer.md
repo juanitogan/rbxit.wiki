@@ -6,4 +6,4 @@ Please do not _steal_ these game patches by hosting them on your own site :troll
 
 ### Saying "Thanks!"
 
-Watch for the release of my indie game, _[GRITS Racing](https://gritsracing.com)_, a strange party game that involves something that looks a bit like traditional auto racing... but isn't.
+Check out the early-access release of my indie game, _[GRITS Racing](http://gritsracing.com)_, a crazy party game that involves something that looks a bit like auto racing... but can get more messy than race-like.
