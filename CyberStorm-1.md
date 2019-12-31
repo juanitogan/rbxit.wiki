@@ -92,11 +92,11 @@ Which leaves the French and German versions lacking in the new networking featur
 
 ### RBXIT Win7 Patches
 
-:heavy_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r7.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r7/CyberStorm-10-11-Win7fix.r7.exe) :us: + :eu: (:gb::fr::de:)
+:heavy_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r7.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r7/CyberStorm-10-11-Win7fix.r7.exe) :us: + :eu: (:gb::fr::de:) *
 
 Previous patch release, R6:
 
-:heavy_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r6.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r6/CyberStorm-10-11-Win7fix.r6.exe) :us: + :eu: (:gb::fr::de:) *
+:heavy_check_mark: v1.0 and v1.1: [CyberStorm-10-11-Win7fix.r6.exe](https://github.com/juanitogan/rbxit/releases/download/cs1.patch.r6/CyberStorm-10-11-Win7fix.r6.exe) :us: + :eu: (:gb::fr::de:)
 
 \* Use release R6 if Windows Defender is flagging R7 with a trojan.  More info on this can be found in [Issue #20](https://github.com/juanitogan/rbxit/issues/20).  R6 is the same as R7 minus the recompiled help files.
 
