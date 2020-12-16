@@ -10,7 +10,7 @@ Before you can escape from your CD you must, of course, rip the audio tracks fro
 
 :boom:**FOR SEMI-ADVANCED USERS**:boom:
 
-**\_inmm.dll** is more than a file but also the name of a [set of tools by Irori](http://www.geocities.co.jp/Playtown-Domino/8282) for modding your game's EXE to play and loop local media files instead of files or CD-DA tracks off of the CD.  It does this by replacing calls to Microsoft's standard DLL, `WINMM.DLL`, with calls to their own `_inmm.dll`.  Hence, the strange name.
+**\_inmm.dll** is more than a file but also the name of a [set of tools by Irori](https://web.archive.org/web/20190331010509/http://www.geocities.co.jp/Playtown-Domino/8282/) for modding your game's EXE to play and loop local media files instead of files or CD-DA tracks off of the CD.  It does this by replacing calls to Microsoft's standard DLL, `WINMM.DLL`, with calls to their own `_inmm.dll`.  Hence, the strange name.
 
 Here's a guide in English by Play-Old-PC-Games.com:
 
