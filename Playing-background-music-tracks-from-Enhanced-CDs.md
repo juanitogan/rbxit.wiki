@@ -18,7 +18,7 @@ Here's a guide in English by Play-Old-PC-Games.com:
 
 I don't know much about this tool yet and will post more as I learn more.
 
-It may help to know that "Collector" of [The Sierra Help Pages](http://www.sierrahelp.com) has created some new installers that not only rip (or download) the CD-DA tracks for you, but also use this tool to modify the game for you.  In particular, I know his [Metaltech: Earthsiege II 32-bit Installer](www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html) does this.  So, look there for any solutions he may already have or, perhaps, [ask him to create one](http://www.sierrahelp.com/forums/).
+It may help to know that "Collector" of [The Sierra Help Pages](http://www.sierrahelp.com) has created some new installers that not only rip (or download from his server) the CD-DA tracks for you, but also use this tool to modify the game for you.  In particular, I know his [Metaltech: Earthsiege II 32-bit Installer](www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html) does this.  So, look there for any solutions he may already have or, perhaps, [ask him to create one](http://www.sierrahelp.com/forums/).
 
 ## Batch Files for BGM and Game Launching
 
