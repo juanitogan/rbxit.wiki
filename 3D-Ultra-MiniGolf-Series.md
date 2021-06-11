@@ -2,6 +2,8 @@ This underrated game fills a niche shared by few other games: broad appeal (as i
 
 Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World_Opponent_Network) and v2.0 supported the later version of the same service, called WON.  WON later became Steam (which does not support MiniGolf) and a splinter group created [WON2](https://won2.net/) (which no one has bothered supporting MiniGolf on... yet).  Thus, the only current option seems to be to set up your own VPN for online play (which I have succeeded at doing with MiniGolf -- and was my main motivation for fixing MiniGolf -- but which is also beyond the scope of this wiki).
 
+3·D Ultra MiniGolf includes 18 holes; and Deluxe includes 27 holes.
+
 ----
 
 ## ![3D Ultra MiniGolf icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) [3·D Ultra MiniGolf](http://sierrachest.com/index.php?a=g&id=108&fld=s)
@@ -61,7 +63,8 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 ## ![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png) [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
 
 a.k.a. _Family Fun 3D Minigolf deLuxe_<br>
-a.k.a. _Family Fun Minigolf Fantasy_
+a.k.a. _Family Fun Minigolf Fantasy_<br>
+a.k.a. _Big Fun MaxiMiniGolf_
 
 ### Game Install
 
