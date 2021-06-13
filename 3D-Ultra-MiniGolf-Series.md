@@ -56,12 +56,13 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 
 > Thank you to Timo Salmen for helping to get the German-language edition included in this patch.
 >
-> Thank you to Cyril Martin for helping to get the French-language edition included here as well as for taking the time to learn the RBXIT tools to patch his own copy.
+> Thank you to Cyril Martin for helping to get the French-language edition included here, as well as for taking the time to learn the RBXIT tools to patch his own copy.
 
 ----
 
 ## ![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png) [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
 
+a.k.a. _3D MiniGolf deLuxe_ (English re-release by Family Fun Software)<br>
 a.k.a. _MiniGolf Fantasy_ (French re-release by Family Fun Software)<br>
 a.k.a. _MaxiMiniGolf_ (German re-release by Big Fun Software)
 
@@ -76,12 +77,12 @@ a.k.a. _MaxiMiniGolf_ (German re-release by Big Fun Software)
 - :heavy_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
   - :warning: Don't create long paths or folder names (23 chars appears to be the max folder name length) or nearly all of the graphics will display as black.
     - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
-  - :warning: European English, French, and some German copies include too many files in too many places when you copy the `Minigolf` folder from the CD.  Therefor, delete the following files from your `Minigolf` folder after copying:
+  - :warning: The re-releases by Family Fun and Big Fun include too many files in too many places when you copy the `Minigolf` folder from the CD.  Therefor, delete the following files from your `Minigolf` folder after copying:
     - `*.rbx` (actually, it is just `main.rbx` -- the patcher patches `DATA\main.rbx`, not this copy)
     - `*.mid`
     - `*.tap` _(the American copies don't have tape files ???)_
 - :large_blue_diamond: _Optional._ :+1:  Copy the `mp3play.exe` program from the CD root to your `MiniGolf` folder if you want to hear the MP3 background music instead of the MIDI background music.  (Same music but better rendered.)
-  - :information_source: European English and French copies already have this in the right place.  Remove it if you don't want it.
+  - :information_source: The re-releases by Family Fun already have this in the right place.  Remove it if you don't want it.
 - :large_blue_diamond: _Optional._  Windows 10.  Install DirectPlay for network gaming:
   - Hit the Windows key
   - Start typing "Turn Windows features on or off" and select it when the Start menu finds it
@@ -100,6 +101,8 @@ a.k.a. _MaxiMiniGolf_ (German re-release by Big Fun Software)
 
 :heavy_check_mark: v2.0, **French**: [3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.f.patch.r5/3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe) :fr:
 
+:exclamation::exclamation::exclamation: **WANTED:** The original :fr:French:fr: release by Sierra (not MiniGolf Fantasy by Family Fun). :exclamation::exclamation::exclamation:
+
 ### Outstanding Issues
 
 - Using a folder name of greater than 23 characters causes nearly all of the graphics to display as black.
@@ -110,11 +113,13 @@ a.k.a. _MaxiMiniGolf_ (German re-release by Big Fun Software)
 
 ### Acknowledgments
 
-> Thank you to Max for helping to get the European English-language edition included in this patch.
+> Thank you to Max for helping to get the European, English-language edition by Family Fun included in this patch.
 >
-> Thank you to lones710 for helping to get the German-language edition included in this patch.
+> Thank you to lones710 for helping to get the German-language edition by Sierra included in this patch.
 >
-> Thank you to Cyril Martin for helping to get the French-language edition included here as well as for taking the time to learn the RBXIT tools to patch his own copy.
+> Thank you to Cyril Martin for helping to get the French-language edition by Family Fun included here, as well as for taking the time to learn the RBXIT tools to patch his own copy.
+>
+> Thank you to Joerg "Nafcom" Droege for helping to get the German-language edition by Big Fun included in this patch.
 
 ----
 
