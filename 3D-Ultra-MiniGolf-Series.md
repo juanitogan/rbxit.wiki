@@ -77,7 +77,7 @@ a.k.a. _Big Fun MaxiMiniGolf_
 - :heavy_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
   - :warning: Don't create long paths or folder names (23 chars appears to be the max folder name length) or nearly all of the graphics will display as black.
     - For example, this is my path: `C:\Games\Sierra\MINIGOLF`
-  - :warning: European English and French copies include too many files in too many places when you copy the `Minigolf` folder from the CD.  Therefor, delete the following files from your `Minigolf` folder after copying:
+  - :warning: European English, French, and some German copies include too many files in too many places when you copy the `Minigolf` folder from the CD.  Therefor, delete the following files from your `Minigolf` folder after copying:
     - `*.rbx` (actually, it is just `main.rbx` -- the patcher patches `DATA\main.rbx`, not this copy)
     - `*.mid`
     - `*.tap` _(the American copies don't have tape files ???)_
