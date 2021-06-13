@@ -62,9 +62,8 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 
 ## ![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png) [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
 
-a.k.a. _Family Fun 3D Minigolf deLuxe_<br>
-a.k.a. _Family Fun Minigolf Fantasy_<br>
-a.k.a. _Big Fun MaxiMiniGolf_
+a.k.a. _MiniGolf Fantasy_ (French re-release by Family Fun Software)<br>
+a.k.a. _MaxiMiniGolf_ (German re-release by Big Fun Software)
 
 ### Game Install
 
