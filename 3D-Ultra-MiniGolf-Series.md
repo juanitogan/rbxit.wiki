@@ -12,7 +12,8 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 
 - :information_source: Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies:
   - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
-    - :us: ?
+    - :us: v1.0 https://archive.org/details/3-d-ultra-minigolf
+    - :us: v1.1 https://archive.org/details/best-buy-presents-3-d-ultra-minigolf (copy the `minigolf\Minigolf` folder)
     - :de: ?
     - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=843
 - :warning: Do not run the installer on the CD.
@@ -56,7 +57,7 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 
 > Thank you to Timo Salmen for helping to get the German-language edition included in this patch.
 >
-> Thank you to Cyril Martin for helping to get the French-language edition included here, as well as for taking the time to learn the RBXIT tools to patch his own copy.
+> Thank you to Cyril Martin for helping to get the French-language edition included in this patch, as well as for taking the time to learn the RBXIT tools to patch his own copy.
 
 ----
 
@@ -70,9 +71,11 @@ a.k.a. _MiniGolf Fantasy_ (French re-release by Family Fun Software)
 
 - :information_source: Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies:
   - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
-    - :us: ?
+    - :us: original version: https://archive.org/details/3DUltraMinigolfDeluxe_201809
     - :de: ?
-    - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=1958
+    - :fr: original version ISO: https://archive.org/details/Sierra_3D_Ultra_Deluxe_Minigolf_and_Flipper_French_Version_Win95Mac_1998
+    - :fr: original version BIN/CUE: https://archive.org/details/3D_Ultra_Deluxe_Minigolf-Pinball_-_French_Versions_Win3.1-95-Mac_SierraFRE
+    - :fr: Family Fun version: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=1958
 - :warning: Do not run the installer on the CD.
 - :heavy_check_mark: Copy the `MiniGolf` folder from the CD to your hard drive.
   - :warning: Don't create long paths or folder names (23 chars appears to be the max folder name length) or nearly all of the graphics will display as black.
@@ -95,13 +98,11 @@ a.k.a. _MiniGolf Fantasy_ (French re-release by Family Fun Software)
 
 ### RBXIT Win7 Patches
 
-:heavy_check_mark: v2.0, **English** (Sierra and Family Fun): [3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe) :us::uk:
+:heavy_check_mark: v2.0, **English**: [3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe) :us::uk:
 
-:heavy_check_mark: v2.0, **German** (Sierra and Big Fun): [3DUltraMiniGolfDeluxe-German-20-Win7fix.r6.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.g.patch.r6/3DUltraMiniGolfDeluxe-German-20-Win7fix.r6.exe) :de:
+:heavy_check_mark: v2.0, **German**: [3DUltraMiniGolfDeluxe-German-20-Win7fix.r6.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.g.patch.r6/3DUltraMiniGolfDeluxe-German-20-Win7fix.r6.exe) :de:
 
-:heavy_check_mark: v2.0, **French** (Family Fun only): [3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.f.patch.r5/3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe) :fr:
-
-:exclamation::exclamation::exclamation: **WANTED:** The original :fr:French:fr: release by Sierra (not MiniGolf Fantasy by Family Fun). :exclamation::exclamation::exclamation:
+:heavy_check_mark: v2.0, **French**: [3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.f.patch.r5/3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe) :fr:
 
 ### Outstanding Issues
 
@@ -117,7 +118,7 @@ a.k.a. _MiniGolf Fantasy_ (French re-release by Family Fun Software)
 >
 > Thank you to lones710 for helping to get the German-language edition by Sierra included in this patch.
 >
-> Thank you to Cyril Martin for helping to get the French-language edition by Family Fun included here, as well as for taking the time to learn the RBXIT tools to patch his own copy.
+> Thank you to Cyril Martin for helping to get the French-language edition by Family Fun included in this patch, as well as for taking the time to learn the RBXIT tools to patch his own copy.
 >
 > Thank you to Joerg "Nafcom" Droege for helping to get the German-language edition by Big Fun included in this patch.
 
