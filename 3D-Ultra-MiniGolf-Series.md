@@ -63,8 +63,8 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 ## ![3D Ultra MiniGolf Deluxe icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMGD.png) [3·D Ultra MiniGolf Deluxe](http://sierrachest.com/index.php?a=g&id=249&fld=s)
 
 a.k.a. _3D MiniGolf deLuxe_ (English re-release by Family Fun Software)<br>
-a.k.a. _MiniGolf Fantasy_ (French re-release by Family Fun Software)<br>
-a.k.a. _MaxiMiniGolf_ (German re-release by Big Fun Software)
+a.k.a. _MaxiMiniGolf_ (German re-release by Big Fun Software)<br>
+a.k.a. _MiniGolf Fantasy_ (French re-release by Family Fun Software)
 
 ### Game Install
 
@@ -95,11 +95,11 @@ a.k.a. _MaxiMiniGolf_ (German re-release by Big Fun Software)
 
 ### RBXIT Win7 Patches
 
-:heavy_check_mark: v2.0, **English (USA & Europe)**: [3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe) :us: + :uk:
+:heavy_check_mark: v2.0, **English** (Sierra and Family Fun): [3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-English-20-Win7fix.r5.exe) :us::uk:
 
-:heavy_check_mark: v2.0, **German**: [3DUltraMiniGolfDeluxe-German-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.patch.r5/3DUltraMiniGolfDeluxe-German-20-Win7fix.r5.exe) :de:
+:heavy_check_mark: v2.0, **German** (Sierra and Big Fun): [3DUltraMiniGolfDeluxe-German-20-Win7fix.r6.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.g.patch.r6/3DUltraMiniGolfDeluxe-German-20-Win7fix.r6.exe) :de:
 
-:heavy_check_mark: v2.0, **French**: [3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.f.patch.r5/3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe) :fr:
+:heavy_check_mark: v2.0, **French** (Family Fun only): [3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe](https://github.com/juanitogan/rbxit/releases/download/3dumgd.f.patch.r5/3DUltraMiniGolfDeluxe-French-20-Win7fix.r5.exe) :fr:
 
 :exclamation::exclamation::exclamation: **WANTED:** The original :fr:French:fr: release by Sierra (not MiniGolf Fantasy by Family Fun). :exclamation::exclamation::exclamation:
 
