@@ -8,6 +8,8 @@ Regarding online play, v1.1 supported [SIGS](https://en.wikipedia.org/wiki/World
 
 ## ![3D Ultra MiniGolf icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUMG.png) [3·D Ultra MiniGolf](http://sierrachest.com/index.php?a=g&id=108&fld=s)
 
+Includes the Family MegaHits print (English re-release by Encore Software).
+
 ### Game Install
 
 - :information_source: Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies:
