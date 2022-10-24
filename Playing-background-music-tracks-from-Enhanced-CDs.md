@@ -6,7 +6,7 @@ Presented below are some workarounds to this situation :boom:**FOR DARING USERS 
 
 Before you can escape from your CD you must, of course, rip the audio tracks from it to your preferred audio file format.  This wiki does not cover how to rip.  Most readers probably already know exactly what to do here but, if you don't, there are plenty of other resources out there for that.  If you don't have your favorite ripper already installed, Windows Media Player can rip Enhanced CDs just fine.  There are a jillion rippers out there so, if you want some other ripper suggestions, I use [Exact Audio Copy](http://exactaudiocopy.de) when I'm feeling dweeby about audio and/or disc purity, and [foobar2000](http://www.foobar2000.org) the rest of the time.  All free.  I prefer well-built appliances over pretty gizmos even though some of those gizmos are friendlier to novice users.
 
-## Mod Tool: \_inmm.dll
+## Mod Tools: \_inmm.dll and ogg-winmm
 
 :boom:**FOR SEMI-ADVANCED USERS**:boom:
 
@@ -16,9 +16,13 @@ Here's a guide in English by Play-Old-PC-Games.com:
 
 - https://www.play-old-pc-games.com/compatibility-tools/_inmm-dll-tutorial
 
-I don't know much about this tool yet and will post more as I learn more.
+I don't know much about this tool yet and will post more as I learn more.  @blam has reported that \_inmm.dll breaks joystick support in EarthSiege II.
 
 It may help to know that "Collector" of [The Sierra Help Pages](http://www.sierrahelp.com) has created some new installers that not only rip (or download from his server) the CD-DA tracks for you, but also use this tool to modify the game for you.  In particular, I know his [Metaltech: Earthsiege II 32-bit Installer](www.sierrahelp.com/Patches-Updates/NewSierraInstallers.html) does this.  So, look there for any solutions he may already have or, perhaps, [ask him to create one](http://www.sierrahelp.com/forums/).
+
+**ogg-winmm** is based on the same idea as \_inmm.dll but instead provides a modded `WINMM.DLL` file for playing music tracks ripped to [OGG](https://en.wikipedia.org/wiki/Vorbis) files.  Maximilien Noal appears to have [the latest fork of ogg-winmm](https://github.com/maximilien-noal/ogg-winmm) and has reported that at least one of his later versions works with CyberStorm.  @blam has also reported that Maximilien's ogg-winmm v18.09 works with EarthSiege II.
+
+Thus, ogg-winmm appears to be the best bet with Sierra/Dynamix games.  I have yet to test the latest versions myself.  Take note of Maximilien's "PROTIP" in his readme.  Thus far, it appears Sierra EXE files need to be modified to find `WINMM.DLL` under a different name (such as the suggested rename of `WINMX.DLL`).  This would be due to a program's preference to load the system `WINMM.DLL` instead of the local one.  And, thus, the need to rename the DLL and to mod the EXE.  **Hint:** Use a hex editor to search for "WINMM.DLL" and change it to "WINMX.DLL" (or something else of the same length -- I would go with "OGGMM.DLL" personally).
 
 ## Batch Files for BGM and Game Launching
 
