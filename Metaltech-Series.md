@@ -117,7 +117,7 @@ _(n/a)_
 
 Music?  What about music?  Oh, that!
 
-Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the audio tracks from Enhanced CDs.  That would require an image of the CD.  That was either an oversight, an attempt to keep it simple, or a licensing issue with the artists.  Thus, I don't have an example CD to work from regarding this.  The Sierra Help Pages has an installer that can do this ripping for you and mod the game files to play them (using a tool called [\_inmm.dll](https://www.play-old-pc-games.com/compatibility-tools/_inmm-dll-tutorial)).  See above under [[Other Third-party Tools|Metaltech Series#other-third-party-tools]] in case you missed it.  Use if it works for you and if this matters to you.  That installer will also download MP3s of the tracks for you if you don't have them.  I have no idea of the legality of that and take no responsibility for what you do there.  Aside from all that...
+Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the audio tracks from mixed-mode CDs.  That would require a _raw image_ of the CD.  That was either an oversight, an attempt to keep it simple, or a licensing issue with the artists.  Thus, I don't have an example CD to work from regarding this.  The Sierra Help Pages has an installer that can do this ripping for you and mod the game files to play them (using a tool called [\_inmm.dll](https://www.play-old-pc-games.com/compatibility-tools/_inmm-dll-tutorial)).  See above under [[Other Third-party Tools|Metaltech Series#other-third-party-tools]] in case you missed it.  Use if it works for you and if this matters to you.  That installer will also download MP3s of the tracks for you if you don't have them.  I have no idea of the legality of that and take no responsibility for what you do there.  Aside from all that...
   - If you have the CD and want to fiddle with trying to play the music from the CD in-game, in theory it should work if you change the first line of `DATA\drive.cfg` to your CD drive.  For example:
     - `D:`
     - `C:\Games\Sierra\ES2`
@@ -125,7 +125,7 @@ Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the audio 
     - `[Misc]`
     - `SourceDir=D:\`
   - Otherwise, see this guide for more ideas on ripping and what to do next:
-    - [[Playing background music tracks from Enhanced CDs]]
+    - [[Playing background music tracks from Enhanced CDs]] (recommend trying the ogg-winmm solution here)
     - Also, [see this discussion for my AHK script for ES2](https://github.com/juanitogan/rbxit/issues/12#issuecomment-379871804).
     - Also, see the step on `SOUND.CFG` under [[Game Install|Metaltech Series#game-install]] above.
 
@@ -137,7 +137,7 @@ Hi-Rez Studios only provides an ISO of the game.  ISOs do not include the audio 
 - The demo feature is broken... as are the other "tape" playback features (if they exists, don't know, haven't tried).  If you're lucky, you might get through a demo without crashing `DBSIM.EXE`.  Playing with the compatibility settings can bring some stability and normal play speed here... but at the cost of bringing jerkiness to the game play.  Which would you rather have?  Perhaps someday I'll dig into ACT and DxWnd and find ES2's world peace settings... but I've go so many other things to fix first.
 - Similar to the clock problems with demo, other automated cameras and/or movement run too fast, such as when you hit F12 to open the Preferences menu in game and the camera around your herc spins way too fast.
 - No help system under Windows 10 (as addressed under [[Game Install|Metaltech Series#game-install]] above)... until I get around to recompiling the help file like I did for CyberStorm.
-  - Until then, blam did us the favor of making a [PDF of the help file](https://github.com/juanitogan/rbxit/issues/12#issuecomment-368940088).
+  - Until then, @blam did us the favor of making a [PDF of the help file](https://github.com/juanitogan/rbxit/issues/12#issuecomment-368940088).
   - There are some sites that describe hacks/patches for getting a version of `WinHelp32.exe` to work on Windows 10.  I have not explored them and that work is up to you.
 
 ### Extraordinarily Useless Information
