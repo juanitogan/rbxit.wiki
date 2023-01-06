@@ -14,9 +14,9 @@ Includes the Family MegaHits print (English re-release by Encore Software).
 
 - :information_source: Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies:
   - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
-    - :us: v1.0 https://archive.org/details/3-d-ultra-minigolf
-    - :us: v1.1 https://archive.org/details/best-buy-presents-3-d-ultra-minigolf (copy the `minigolf\Minigolf` folder)
-    - :de: ?
+    - :us: v1.0 BIN/CUE & ISO: https://archive.org/details/3-d-ultra-minigolf
+    - :us: v1.1 BIN/CUE & ISO: https://archive.org/details/best-buy-presents-3-d-ultra-minigolf (copy the `minigolf\Minigolf` folder)
+    - :de: BIN/CUE: https://archive.org/details/3d_ultra_minigolf_german
     - :fr: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=843
 - :warning: Do not run the installer on the CD.
 - :heavy_check_mark: Copy the `MINIGOLF` folder from the CD to your hard drive.
@@ -73,8 +73,8 @@ a.k.a. _MiniGolf Fantasy_ (French re-release by Family Fun Software)
 
 - :information_source: Current "[abandonware](https://en.wikipedia.org/wiki/Abandonware)" copies:
   - The legality and safety of these is up to you to determine.  I recommend buying the CD and resorting to these only when the CD fails.
-    - :us: original version: https://archive.org/details/3DUltraMinigolfDeluxe_201809
-    - :de: ?
+    - :us: original version ISO: https://archive.org/details/3DUltraMinigolfDeluxe_201809
+    - :de: original version ISO: https://archive.org/details/3d-ultra-minigolf-deluxe-ger (JPG shows Big Fun version, but ISO is from original)
     - :fr: original version ISO: https://archive.org/details/Sierra_3D_Ultra_Deluxe_Minigolf_and_Flipper_French_Version_Win95Mac_1998
     - :fr: original version BIN/CUE: https://archive.org/details/3D_Ultra_Deluxe_Minigolf-Pinball_-_French_Versions_Win3.1-95-Mac_SierraFRE
     - :fr: Family Fun version: http://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=1958
