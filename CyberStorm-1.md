@@ -117,9 +117,9 @@ On Windows 10, the game will play one track of BGM in game and then quit playing
 
 CS1 ran well on a LAN between a Windows XP machine and a Windows 10 machine (achieved via the optional install steps noted above).  The connection did timeout when left idle for a while, so be sure to test the durability of your idles before committing to a game.
 
-CS1 v1.0 did not support internet gaming (such as Sierra Network/SIGS/[WON](https://en.wikipedia.org/wiki/World_Opponent_Network)) but SIGS support was added to v1.1.  SIGS later became WON which later became Steam (which does not support CS1) and a splinter group created [WON2](https://won2.net/) (which no one has bothered supporting CS1 on... yet).
+CS1 v1.0 did not support internet gaming (such as Sierra Network/SIGS/[WON](https://en.wikipedia.org/wiki/World_Opponent_Network)) but SIGS support was added to v1.1.  WON died after Valve reneged on their WON support and secretly built Steam on their own. A splinter group created [WON2](https://won2.net/) but it only supports Half-Life and its mods thus far.  NeuWon/NuWON sprung up for a while with much more support for more games, but that seems dead now.
 
-[Kali.net](http://www.kali.net/) support was also added to v1.1 (see `CSTORM\DOC\KALI.TXT`).  Kali doesn't currently list CS1 as supported (presumably because Sierra's "CyberStation" server is long gone -- so feel free to host one yourself and tell us about it 📣).  Kali is currently all but dead... but not dead yet as far as I can tell. 😱
+[Kali.net](http://www.kali.net/) support was also added to v1.1 (see `CSTORM\DOC\KALI.TXT`).  Kali doesn't currently list CS1 as supported (presumably because Sierra's "CyberStation" group is long gone -- so feel free to host one yourself and tell us about it 📣).  Look up the kali.net fan server (called "Retro Gaming" and/or "Retro PCs and Game Development") on Discord (find the link at kali's helpful YouTube video) and see if any there are game. 😱
 
 Otherwise, online gaming is limited to setting up your own VPN (which is beyond the scope of this wiki).
 
