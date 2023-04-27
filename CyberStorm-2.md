@@ -29,7 +29,11 @@ On Windows 10, the game will play one track of BGM in game and then quit playing
 
 Network gaming not yet tested.  See [[CyberStorm 1|CyberStorm 1#game-install]] for possible hints.
 
-Regarding online play, CS2 supported [WON](https://en.wikipedia.org/wiki/World_Opponent_Network).  WON later became Steam (which does not support CS2) and a splinter group created [WON2](https://won2.net/) (which no one has bothered supporting CS2 on... yet).  Thus, the only current option seems to be to set up your own VPN for online play (which is beyond the scope of this wiki).
+Regarding online play, CS2 supported [WON](https://en.wikipedia.org/wiki/World_Opponent_Network).  WON died after Valve reneged on their WON support and secretly built Steam on their own. A splinter group created [WON2](https://won2.net/) but it only supports Half-Life and its mods thus far.  NeuWon/NuWON sprung up for a while with much more support for more games, but that seems dead now.
+
+Kali doesn't currently list CS2 as supported but it might be worth a try given that it used to support CS1.  Look up the kali.net fan server (called "Retro Gaming" and/or "Retro PCs and Game Development") on Discord (find the link at kali's helpful YouTube video) and see if any there are game. 😱
+
+Otherwise, the only current option seems to be to set up your own VPN for online play (which is beyond the scope of this wiki).
 
 ### Outstanding Issues
 
