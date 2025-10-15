@@ -8,7 +8,7 @@ _(the X x's itself out)_
 ### ![3D Ultra Pinball icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.3DUPinball.png) [[3·D Ultra Pinball Series|3D Ultra Pinball Series]] (install info, no patches needed)
 
 ### ![Birthright icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.Birthright1.png) Birthright: The Gorgon's Alliance
-- [Birthright Preservation Patch](https://github.com/Shiryou/birp) (a project I helped a bit in the launch of)
+- [Birthright Preservation Patch](https://github.com/Shiryou/birp) (a project I [helped a bit](https://github.com/juanitogan/rbxit/issues/13) in the launch of)
 
 ### ![MissionForce: CyberStorm icon](https://github.com/juanitogan/rbxit/blob/master/wiki-images/icon.CyberStorm.png) CyberStorm Series
 - [[MissionForce: CyberStorm|CyberStorm 1]]
